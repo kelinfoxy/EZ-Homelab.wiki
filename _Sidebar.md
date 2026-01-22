@@ -11,9 +11,9 @@
 
 ## 🏗️ Architecture & Design
 - [[System Architecture]] - High-level component overview
-- [[Network Architecture]] - Service communication patterns
-- [[Security Model]] - Authentication and access control
-- [[Storage Strategy]] - Data persistence and organization
+- [[System Architecture#Network Architecture]] - Service communication patterns
+- [[System Architecture#Security Model]] - Authentication and access control
+- [[System Architecture#Storage Strategy]] - Data persistence and organization
 - [[Docker Guidelines]] - Service management patterns
 - [[Ports in Use]] - Complete port mapping reference
 
