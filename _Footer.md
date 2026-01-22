@@ -16,7 +16,7 @@
 - **Management**: Dockge web UI
 - **Security**: Authelia SSO with VPN routing
 
-## 🤝 Contributing
+## � AI & Development
 - [[AI Management Guide]] - AI-assisted development
 - [[Copilot Instructions]] - AI assistant configuration
 - [[Docker Guidelines]] - Development best practices
