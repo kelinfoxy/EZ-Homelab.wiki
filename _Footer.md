@@ -17,9 +17,9 @@
 - **Security**: Authelia SSO with VPN routing
 
 ## 🤝 Contributing
-- [[Contributing Guide]] - How to contribute
-- [[Development Notes]] - Technical details
-- [[Code Standards]] - Development best practices
+- [[AI Management Guide]] - AI-assisted development
+- [[Copilot Instructions]] - AI assistant configuration
+- [[Docker Guidelines]] - Development best practices
 
 ## 📜 License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/kelinfoxy/EZ-Homelab/blob/main/LICENSE) file for details.
