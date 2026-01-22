@@ -72,26 +72,19 @@ sudo ./scripts/deploy-homelab.sh
 
 ### 🏗️ Architecture & Design
 - [[System Architecture]] - High-level component overview
-- [[Network Architecture]] - Service communication patterns
-- [[Security Model]] - Authentication and access control
-- [[Storage Strategy]] - Data persistence and organization
+- [[System Architecture#Network Architecture]] - Service communication patterns
+- [[System Architecture#Security Model]] - Authentication and access control
+- [[System Architecture#Storage Strategy]] - Data persistence and organization
 - [[Docker Guidelines]] - Service management patterns
 
 ### 💾 Backup & Recovery
 - [[Backup Strategy]] - Restic + Backrest comprehensive guide
-- [[Backrest Service]] - Web UI backup management
 
 ### 📦 Services & Stacks
 - [[Services Overview]] - All 70+ available services
 - [[Core Infrastructure]] - Essential services (deploy first)
 - [[Infrastructure Services]] - Management and monitoring
-- [[Media Services]] - Streaming and automation
-- [[Media Management]] - *Arr stack services
-- [[Home Automation]] - Smart home integration
-- [[Productivity Tools]] - Collaboration and organization
-- [[Development Tools]] - Coding and deployment
-- [[Monitoring Stack]] - Observability and alerting
-- [[Utilities]] - Additional helpful services
+- [[Service Documentation]] - Individual service guides
 
 ### 🛠️ Operations & Management
 - [[Quick Reference]] - Command cheat sheet
@@ -99,26 +92,24 @@ sudo ./scripts/deploy-homelab.sh
 - [[Troubleshooting]] - Common issues and solutions
 - [[SSL Certificates]] - HTTPS and certificate management
 - [[Proxying External Hosts]] - Connect non-Docker services
-- [[Resource Limits]] - Performance optimization
+- [[Resource Limits Template]] - Performance optimization
 
 ### 🤖 AI & Automation
 - [[AI Management Guide]] - Using AI for homelab management
 - [[Copilot Instructions]] - AI assistant configuration
-- [[VS Code Setup]] - Development environment
-- [[AI Prompt Examples]] - Sample AI interactions
+- [[AI VS Code Setup]] - Development environment
+- [[AI Management Prompts]] - Sample AI interactions
 
 ### 📋 Reference Materials
 - [[Service Documentation]] - Individual service guides
-- [[Configuration Templates]] - Ready-to-use configs
-- [[Script Reference]] - Automation scripts
-- [[Action Reports]] - Deployment logs and reports
+- [[Quick Reference]] - Command cheat sheet
+- [[Resource Limits Template]] - Performance optimization
 
 ## 🔧 Development & Contribution
 
 ### For Contributors
-- [[Development Notes]] - Technical implementation details
-- [[Contributing Guide]] - How to contribute to the project
-- [[Code Standards]] - Development best practices
+- [[Copilot Instructions]] - AI assistant configuration
+- [[AI Management Guide]] - Development best practices
 
 ### Repository Structure
 ```
