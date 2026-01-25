@@ -54,6 +54,9 @@ The EZ-Homelab uses docker compsoe stacks:
 - VS Code with GitHub Copilot (recommended)
 
 ### Automated Deployment
+
+   >See [[env-configuration]] for details  
+
 ```bash
 git clone https://github.com/kelinfoxy/EZ-Homelab.git
 cd EZ-Homelab
