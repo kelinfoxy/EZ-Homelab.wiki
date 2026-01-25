@@ -1,4 +1,4 @@
-# Plex - Media Server
+﻿# Plex - Media Server
 
 ## Table of Contents
 - [Overview](#overview)
@@ -57,16 +57,16 @@ Plex is a comprehensive media server platform that organizes your personal media
 ## How It Works
 
 ```
-Media Files → Plex Server (scans and organizes)
-                    ↓
+Media Files â†’ Plex Server (scans and organizes)
+                    â†“
           Metadata Enrichment
           (posters, info, etc.)
-                    ↓
-         ┌──────────┴──────────┐
-         ↓                     ↓
+                    â†“
+         â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+         â†“                     â†“
     Local Network         Remote Access
     (Direct Play)         (Transcoding)
-         ↓                     ↓
+         â†“                     â†“
     Plex Apps            Plex Apps
     (All Devices)       (Outside Home)
 ```
@@ -88,10 +88,10 @@ Media Files → Plex Server (scans and organizes)
 ```
 /opt/stacks/media/plex/config/    # Plex configuration
 /mnt/media/
-├── movies/                        # Movie files
-├── tv/                           # TV show files
-├── music/                        # Music files
-└── photos/                       # Photo files
+â”œâ”€â”€ movies/                        # Movie files
+â”œâ”€â”€ tv/                           # TV show files
+â”œâ”€â”€ music/                        # Music files
+â””â”€â”€ photos/                       # Photo files
 ```
 
 ### Environment Variables
@@ -243,19 +243,19 @@ plex:
 ### Adding Libraries
 
 **Add Movie Library:**
-1. Settings → Libraries → Add Library
+1. Settings â†’ Libraries â†’ Add Library
 2. Type: Movies
 3. Add folder: `/movies`
-4. Advanced → Scanner: Plex Movie
-5. Advanced → Agent: Plex Movie
+4. Advanced â†’ Scanner: Plex Movie
+5. Advanced â†’ Agent: Plex Movie
 6. Add Library
 
 **Add TV Show Library:**
-1. Settings → Libraries → Add Library
+1. Settings â†’ Libraries â†’ Add Library
 2. Type: TV Shows
 3. Add folder: `/tv`
-4. Advanced → Scanner: Plex Series
-5. Advanced → Agent: Plex TV Series
+4. Advanced â†’ Scanner: Plex Series
+5. Advanced â†’ Agent: Plex TV Series
 6. Add Library
 
 **Add Music Library:**
@@ -297,48 +297,48 @@ Example:
 ### Scanning Libraries
 
 **Manual Scan:**
-- Settings → Libraries → Select library → Scan Library Files
+- Settings â†’ Libraries â†’ Select library â†’ Scan Library Files
 
 **Auto-Scan:**
-- Settings → Library → "Scan my library automatically"
+- Settings â†’ Library â†’ "Scan my library automatically"
 - "Run a partial scan when changes are detected"
 
 **Force Refresh:**
-- Select library → ... → Refresh All
+- Select library â†’ ... â†’ Refresh All
 
 ### Metadata Management
 
 **Fix Incorrect Match:**
 1. Find incorrectly matched item
-2. ... menu → Fix Match
+2. ... menu â†’ Fix Match
 3. Search for correct title
 4. Select correct match
 
 **Edit Metadata:**
-- ... menu → Edit
+- ... menu â†’ Edit
 - Change title, poster, summary, etc.
 - Unlock fields to override fetched data
 
 **Refresh Metadata:**
-- ... menu → Refresh Metadata
+- ... menu â†’ Refresh Metadata
 - Re-fetches from online sources
 
 ### Collections
 
 **Auto Collections:**
-- Settings → Libraries → Select library
-- Advanced → Collections
+- Settings â†’ Libraries â†’ Select library
+- Advanced â†’ Collections
 - Enable "Use collection info from The Movie Database"
 
 **Manual Collections:**
-1. Select movies → Edit → Tags → Collection
+1. Select movies â†’ Edit â†’ Tags â†’ Collection
 2. Add collection name
 3. Collection appears automatically
 
 ### Optimize Media
 
 **Optimize Versions:**
-- Settings → Convert automatically (Plex Pass)
+- Settings â†’ Convert automatically (Plex Pass)
 - Creates optimized versions for specific devices
 - Saves transcoding resources
 
@@ -353,7 +353,7 @@ plex:
     - /dev/dri:/dev/dri
 ```
 
-Settings → Transcoder → Hardware acceleration:
+Settings â†’ Transcoder â†’ Hardware acceleration:
 - Enable: "Use hardware acceleration when available"
 - Select: Intel QuickSync
 
@@ -366,38 +366,38 @@ plex:
     - NVIDIA_DRIVER_CAPABILITIES=compute,video,utility
 ```
 
-Settings → Transcoder:
+Settings â†’ Transcoder:
 - Enable: "Use hardware acceleration when available"
 
 **Verify:**
-- Dashboard → Now Playing
+- Dashboard â†’ Now Playing
 - Check if "transcode (hw)" appears
 
 ### Remote Access
 
 **Enable:**
-1. Settings → Network → Remote Access
+1. Settings â†’ Network â†’ Remote Access
 2. Click "Enable Remote Access"
 3. Plex sets up automatically (UPnP)
 
 **Manual Port Forward:**
 - Router: Forward port 32400 to Plex server IP
-- Settings → Network → Manually specify public port: 32400
+- Settings â†’ Network â†’ Manually specify public port: 32400
 
 **Custom Domain:**
-- Settings → Network → Custom server access URLs
+- Settings â†’ Network â†’ Custom server access URLs
 - Add: `https://plex.yourdomain.com:443`
 
 ### User Management
 
 **Add Users:**
-1. Settings → Users & Sharing → Add Friend
+1. Settings â†’ Users & Sharing â†’ Add Friend
 2. Enter email or username
 3. Select libraries to share
 4. Set restrictions (if any)
 
 **Managed Users (Home Users):**
-- Settings → Users & Sharing → Plex Home
+- Settings â†’ Users & Sharing â†’ Plex Home
 - Create profiles for family members
 - PIN protection
 - Content restrictions
@@ -438,7 +438,7 @@ Features:
 ### Plugins and Extras
 
 **Plugins:**
-- Settings → Plugins
+- Settings â†’ Plugins
 - Available plugins (deprecated by Plex)
 - Use Sonarr/Radarr instead for acquisition
 
@@ -476,7 +476,7 @@ ls -la /mnt/media/movies/
 sudo chown -R 1000:1000 /mnt/media/
 
 # Force scan
-# Settings → Libraries → Scan Library Files
+# Settings â†’ Libraries â†’ Scan Library Files
 
 # Check logs
 docker logs plex | grep -i scan
@@ -492,10 +492,10 @@ ls -la /tmp/plex-transcode/
 df -h /tmp
 
 # Disable transcoding temporarily
-# Settings → Transcoder → Transcoder quality: Maximum
+# Settings â†’ Transcoder â†’ Transcoder quality: Maximum
 
 # Check hardware acceleration
-# Dashboard → Now Playing → Look for (hw)
+# Dashboard â†’ Now Playing â†’ Look for (hw)
 ```
 
 ### Buffering/Playback Issues
@@ -517,13 +517,13 @@ df -h /tmp
 
 ```bash
 # Check port forwarding
-# Router should forward 32400 → Plex server
+# Router should forward 32400 â†’ Plex server
 
 # Check Plex status
-# Settings → Network → Remote Access → Test
+# Settings â†’ Network â†’ Remote Access â†’ Test
 
 # Manually specify port
-# Settings → Network → Manually specify: 32400
+# Settings â†’ Network â†’ Manually specify: 32400
 
 # Check firewall
 sudo ufw allow 32400/tcp
@@ -536,13 +536,13 @@ sudo ufw allow 32400/tcp
 docker exec plex ping -c 3 metadata.provider.plex.tv
 
 # Refresh metadata
-# Select library → Refresh All
+# Select library â†’ Refresh All
 
 # Check agents
-# Settings → Agents → Make sure agents are enabled
+# Settings â†’ Agents â†’ Make sure agents are enabled
 
 # Force re-match
-# Item → Fix Match → Search again
+# Item â†’ Fix Match â†’ Search again
 ```
 
 ### Database Corruption
@@ -589,12 +589,12 @@ docker start plex
 ### Quality Settings
 
 **Streaming Quality:**
-- Settings → Network → Internet streaming quality
+- Settings â†’ Network â†’ Internet streaming quality
 - Set based on upload bandwidth
 - Lower = less transcoding
 
 **Direct Play:**
-- Settings → Network → Treat WAN IP As LAN Bandwidth
+- Settings â†’ Network â†’ Treat WAN IP As LAN Bandwidth
 - Reduces unnecessary transcoding
 
 ## Security Best Practices
@@ -664,3 +664,4 @@ Plex is the industry-leading media server offering:
 - Regular backups recommended
 - Consider Plex Pass for full features
 - Plex + Sonarr/Radarr = Perfect combo
+

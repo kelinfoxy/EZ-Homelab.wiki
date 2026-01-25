@@ -1,4 +1,4 @@
-# Gitea - Git Server
+﻿# Gitea - Git Server
 
 ## Table of Contents
 - [Overview](#overview)
@@ -104,7 +104,7 @@ gitea:
    - SSH Port: 222
 
 4. **Create Repository:**
-   - "+" button → New Repository
+   - "+" button â†’ New Repository
    - Name, description, visibility
    - Initialize with README if desired
 
@@ -158,3 +158,4 @@ Gitea is your self-hosted Git server offering:
 - Port 222 for SSH (avoid 22 conflict)
 
 Gitea puts your code under your control!
+

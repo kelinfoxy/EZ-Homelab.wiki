@@ -1,4 +1,4 @@
-# Promtail - Log Shipper
+﻿# Promtail - Log Shipper
 
 ## Table of Contents
 - [Overview](#overview)
@@ -132,3 +132,4 @@ Promtail ships logs to Loki offering:
 - Works seamlessly with Loki
 
 Promtail sends logs to Loki!
+

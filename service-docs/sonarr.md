@@ -1,4 +1,4 @@
-# Sonarr - TV Show Automation
+﻿# Sonarr - TV Show Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,25 +55,25 @@ Sonarr is a PVR (Personal Video Recorder) for Usenet and BitTorrent users. It wa
 
 ```
 New Episode Airs
-       ↓
+       â†“
 Sonarr Checks RSS Feeds (Prowlarr)
-       ↓
+       â†“
 Evaluates Releases (Quality, Size, etc.)
-       ↓
+       â†“
 Sends Best Release to Downloader
 (qBittorrent via Gluetun VPN)
-       ↓
+       â†“
 Monitors Download Progress
-       ↓
+       â†“
 Download Completes
-       ↓
+       â†“
 Sonarr Imports File
-       ↓
+       â†“
 Renames & Moves to Library
 (/mnt/media/tv/)
-       ↓
+       â†“
 Plex/Jellyfin Auto-Scans
-       ↓
+       â†“
 Episode Available for Watching
 ```
 
@@ -194,17 +194,17 @@ volumes:
    - Domain: `https://sonarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Media Management
-   - Settings → Profiles
-   - Settings → Indexers (via Prowlarr)
-   - Settings → Download Clients
+   - Settings â†’ Media Management
+   - Settings â†’ Profiles
+   - Settings â†’ Indexers (via Prowlarr)
+   - Settings â†’ Download Clients
 
 ### Media Management Settings
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 
-1. **Rename Episodes:** ✓ Enable
-2. **Replace Illegal Characters:** ✓ Enable
+1. **Rename Episodes:** âœ“ Enable
+2. **Replace Illegal Characters:** âœ“ Enable
 3. **Standard Episode Format:**
    ```
    {Series Title} - S{season:00}E{episode:00} - {Episode Title} {Quality Full}
@@ -237,21 +237,21 @@ volumes:
    - This is where shows will be stored
 
 **File Management:**
-- ✓ Unmonitor Deleted Episodes
-- ✓ Download Propers and Repacks: Prefer and Upgrade
-- ✓ Analyze video files
-- ✓ Use Hardlinks instead of Copy: Important for space saving!
+- âœ“ Unmonitor Deleted Episodes
+- âœ“ Download Propers and Repacks: Prefer and Upgrade
+- âœ“ Analyze video files
+- âœ“ Use Hardlinks instead of Copy: Important for space saving!
 - Minimum Free Space: 100 MB
 
 ### Quality Profiles
 
-**Settings → Profiles → Quality Profiles:**
+**Settings â†’ Profiles â†’ Quality Profiles:**
 
 Default profile is fine, but recommended setup:
 
 **HD-1080p Profile:**
 1. Create new profile: "HD-1080p"
-2. Upgrades Allowed: ✓
+2. Upgrades Allowed: âœ“
 3. Upgrade Until: Bluray-1080p
 4. Qualities (in order):
    - Bluray-1080p
@@ -270,37 +270,37 @@ https://trash-guides.info/Sonarr/Sonarr-Setup-Quality-Profiles/
 
 ### Download Client Setup
 
-**Settings → Download Clients → Add → qBittorrent:**
+**Settings â†’ Download Clients â†’ Add â†’ qBittorrent:**
 
 1. **Name:** qBittorrent
-2. **Enable:** ✓
+2. **Enable:** âœ“
 3. **Host:** `gluetun` (container name, if qBittorrent behind VPN)
 4. **Port:** `8080`
 5. **Username:** `admin` (default)
 6. **Password:** `adminadmin` (default, change this!)
 7. **Category:** `tv-sonarr`
 8. **Priority:** Normal
-9. **Test → Save**
+9. **Test â†’ Save**
 
 **Important Settings:**
-- ✓ Remove Completed: Download completed and seeding
-- ✓ Remove Failed: Downloads that fail
+- âœ“ Remove Completed: Download completed and seeding
+- âœ“ Remove Failed: Downloads that fail
 
 ### Indexer Setup (via Prowlarr)
 
 Sonarr should get indexers automatically from Prowlarr (Sync):
 
 **Manual Check:**
-1. Settings → Indexers
+1. Settings â†’ Indexers
 2. Should see synced indexers from Prowlarr
 3. Each should show "Test: Successful"
 
 **If Not Synced:**
-- Go to Prowlarr → Settings → Apps
+- Go to Prowlarr â†’ Settings â†’ Apps
 - Add Sonarr application
 - Prowlarr Server: `http://prowlarr:9696`
 - Sonarr Server: `http://sonarr:8989`
-- API Key: From Sonarr → Settings → General → API Key
+- API Key: From Sonarr â†’ Settings â†’ General â†’ API Key
 
 ### Adding Your First Show
 
@@ -312,7 +312,7 @@ Sonarr should get indexers automatically from Prowlarr (Sync):
    - Quality Profile: HD-1080p
    - Series Type: Standard (or Daily/Anime)
    - Season: All or specific seasons
-   - ✓ Start search for missing episodes
+   - âœ“ Start search for missing episodes
 5. **Add Series**
 
 Sonarr will:
@@ -327,7 +327,7 @@ Sonarr will:
 
 Custom Formats allow advanced filtering of releases:
 
-**Settings → Custom Formats:**
+**Settings â†’ Custom Formats:**
 
 Common custom formats:
 - **HDR:** Prefer HDR versions
@@ -369,7 +369,7 @@ Set when adding series.
 
 ### Auto-Tagging
 
-**Settings → Import Lists:**
+**Settings â†’ Import Lists:**
 
 Automatically add shows from:
 - **Trakt Lists:** Your watchlist, popular shows
@@ -378,7 +378,7 @@ Automatically add shows from:
 - **MyAnimeList:** For anime
 
 **Example: Trakt Watchlist**
-1. Settings → Import Lists → Add → Trakt Watchlist
+1. Settings â†’ Import Lists â†’ Add â†’ Trakt Watchlist
 2. Authenticate with Trakt
 3. Configure:
    - Quality Profile: HD-1080p
@@ -391,7 +391,7 @@ Shows added to your Trakt watchlist auto-import to Sonarr!
 
 ### Notifications
 
-**Settings → Connect → Add Notification:**
+**Settings â†’ Connect â†’ Add Notification:**
 
 Popular options:
 - **Plex:** Update libraries on import
@@ -402,16 +402,16 @@ Popular options:
 - **Email:** SMTP notifications
 
 **Example: Plex**
-1. Add → Plex Media Server
+1. Add â†’ Plex Media Server
 2. Host: `plex`
 3. Port: `32400`
 4. Auth Token: Get from Plex
 5. Triggers: On Import, On Upgrade
-6. Test → Save
+6. Test â†’ Save
 
 ### Custom Scripts
 
-**Settings → Connect → Custom Script:**
+**Settings â†’ Connect â†’ Custom Script:**
 
 Run scripts on events:
 - On Download
@@ -455,7 +455,7 @@ sonarr-4k:
 
 ### Season Pack Handling
 
-**Settings → Indexers → Edit Indexer:**
+**Settings â†’ Indexers â†’ Edit Indexer:**
 - Prefer Season Pack: Yes
 - Season Pack Only: No
 
@@ -488,13 +488,13 @@ sonarr-4k:
 
 ```bash
 # Check indexers
-# Settings → Indexers → Test All
+# Settings â†’ Indexers â†’ Test All
 
 # Check Prowlarr sync
 docker logs prowlarr | grep sonarr
 
 # Check search
-# Series → Manual Search → View logs
+# Series â†’ Manual Search â†’ View logs
 
 # Common causes:
 # - No indexers configured
@@ -507,7 +507,7 @@ docker logs prowlarr | grep sonarr
 
 ```bash
 # Check download client connection
-# Settings → Download Clients → Test
+# Settings â†’ Download Clients â†’ Test
 
 # Check permissions
 ls -la /mnt/downloads/
@@ -531,7 +531,7 @@ docker logs sonarr | grep -i import
 
 ```bash
 # Edit series
-# Series → Select Show → Edit
+# Series â†’ Select Show â†’ Edit
 
 # Fix match
 # Search for correct series
@@ -552,7 +552,7 @@ docker logs sonarr | grep -i import
 # May be scoring releases incorrectly
 
 # Check file already exists
-# Series → Select Episode → Delete file
+# Series â†’ Select Episode â†’ Delete file
 # Sonarr may think existing file doesn't meet requirements
 ```
 
@@ -594,7 +594,7 @@ docker start sonarr
 
 ### RSS Sync Interval
 
-**Settings → Indexers → Options:**
+**Settings â†’ Indexers â†’ Options:**
 - RSS Sync Interval: 15 minutes (default)
 - Lower for faster new episode detection
 - Higher to reduce indexer load
@@ -609,14 +609,14 @@ docker stop sonarr
 sqlite3 /opt/stacks/media/sonarr/config/sonarr.db "VACUUM;"
 
 # Remove old history
-# Settings → General → History Cleanup: 30 days
+# Settings â†’ General â†’ History Cleanup: 30 days
 
 docker start sonarr
 ```
 
 ### Optimize Scanning
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 - Analyze video files: No (if not needed)
 - Rescan Series Folder after Refresh: Only if Changed
 
@@ -625,14 +625,14 @@ Reduces I/O on library scans.
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required
    - Username and password
 
 2. **API Key:**
    - Keep API key secure
    - Regenerate if compromised
-   - Settings → General → API Key
+   - Settings â†’ General â†’ API Key
 
 3. **Reverse Proxy:**
    - Use Traefik + Authelia
@@ -690,7 +690,7 @@ docker start sonarr
 
 ### Sonarr + Plex/Jellyfin
 - Auto-update library on import
-- Settings → Connect → Plex/Jellyfin
+- Settings â†’ Connect â†’ Plex/Jellyfin
 
 ### Sonarr + Prowlarr
 - Automatic indexer management
@@ -747,3 +747,4 @@ Sonarr is the essential TV show automation tool offering:
 - Test indexers regularly
 
 Sonarr + Radarr + Prowlarr + qBittorrent = Perfect media automation stack!
+

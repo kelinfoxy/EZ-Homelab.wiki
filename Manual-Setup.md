@@ -1,4 +1,4 @@
-# Manual Setup Guide
+﻿# Manual Setup Guide
 
 If you prefer manual control or the automated script fails, follow these steps for manual installation.
 
@@ -214,3 +214,4 @@ sudo ./scripts/ez-homelab.sh
 ```
 
 The deploy script is idempotent - it won't break existing configurations.
+

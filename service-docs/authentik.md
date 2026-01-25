@@ -1,4 +1,4 @@
-# Authentik - Identity Provider & SSO Platform
+﻿# Authentik - Identity Provider & SSO Platform
 
 ## Table of Contents
 - [Overview](#overview)
@@ -50,21 +50,21 @@ Authentik is an open-source Identity Provider (IdP) focused on flexibility and v
 ### Authentik vs Authelia
 
 **Use Authentik if you want:**
-- ✅ GUI-based configuration (no YAML editing)
-- ✅ SAML support (not in Authelia)
-- ✅ LDAP server functionality
-- ✅ User self-service portal
-- ✅ Visual flow designer
-- ✅ More complex authentication flows
-- ✅ OAuth2/OIDC provider for external apps
-- ✅ Enterprise features (groups, roles, policies)
+- âœ… GUI-based configuration (no YAML editing)
+- âœ… SAML support (not in Authelia)
+- âœ… LDAP server functionality
+- âœ… User self-service portal
+- âœ… Visual flow designer
+- âœ… More complex authentication flows
+- âœ… OAuth2/OIDC provider for external apps
+- âœ… Enterprise features (groups, roles, policies)
 
 **Use Authelia if you want:**
-- ✅ Simpler, lighter weight
-- ✅ File-based configuration (GitOps friendly)
-- ✅ Minimal resource usage
-- ✅ Faster setup for basic use cases
-- ✅ No database required
+- âœ… Simpler, lighter weight
+- âœ… File-based configuration (GitOps friendly)
+- âœ… Minimal resource usage
+- âœ… Faster setup for basic use cases
+- âœ… No database required
 
 ### Common Use Cases
 
@@ -79,54 +79,54 @@ Authentik is an open-source Identity Provider (IdP) focused on flexibility and v
 ## How It Works
 
 ```
-User → Browser → Authentik (SSO Portal)
-                     ↓
+User â†’ Browser â†’ Authentik (SSO Portal)
+                     â†“
               Authentication Flow
            (Password + 2FA + Policies)
-                     ↓
+                     â†“
               Token/Session Issued
-                     ↓
-         ┌──────────────┴──────────────┐
-         ↓                              ↓
+                     â†“
+         â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+         â†“                              â†“
     Forward Auth                    OAuth/SAML
     (Traefik)                       (Applications)
-         ↓                              ↓
+         â†“                              â†“
     Your Services              External Applications
 ```
 
 ### Component Architecture
 
 ```
-┌─────────────────────────────────────────────┐
-│         Authentik Server (Port 9000)        │
-│  - Web UI                                   │
-│  - API                                      │
-│  - Auth endpoints                           │
-│  - Forward auth provider                    │
-└───────────┬─────────────────────────────────┘
-            ↓
-┌───────────┴─────────────────────────────────┐
-│      Authentik Worker (Background)          │
-│  - Scheduled tasks                          │
-│  - Email notifications                      │
-│  - Policy evaluation                        │
-│  - LDAP sync                                │
-└───────────┬─────────────────────────────────┘
-            ↓
-┌───────────┴─────────────────────────────────┐
-│      PostgreSQL Database                    │
-│  - User accounts                            │
-│  - Applications                             │
-│  - Flows and stages                         │
-│  - Policies and rules                       │
-└───────────┬─────────────────────────────────┘
-            ↓
-┌───────────┴─────────────────────────────────┐
-│           Redis Cache                       │
-│  - Sessions                                 │
-│  - Cache                                    │
-│  - Rate limiting                            │
-└─────────────────────────────────────────────┘
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚         Authentik Server (Port 9000)        â”‚
+â”‚  - Web UI                                   â”‚
+â”‚  - API                                      â”‚
+â”‚  - Auth endpoints                           â”‚
+â”‚  - Forward auth provider                    â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+            â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚      Authentik Worker (Background)          â”‚
+â”‚  - Scheduled tasks                          â”‚
+â”‚  - Email notifications                      â”‚
+â”‚  - Policy evaluation                        â”‚
+â”‚  - LDAP sync                                â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+            â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚      PostgreSQL Database                    â”‚
+â”‚  - User accounts                            â”‚
+â”‚  - Applications                             â”‚
+â”‚  - Flows and stages                         â”‚
+â”‚  - Policies and rules                       â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+            â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚           Redis Cache                       â”‚
+â”‚  - Sessions                                 â”‚
+â”‚  - Cache                                    â”‚
+â”‚  - Rate limiting                            â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 ### Authentication Flow
@@ -151,10 +151,10 @@ User → Browser → Authentik (SSO Portal)
 
 ```
 /opt/stacks/infrastructure/authentik/
-├── media/              # User-uploaded files, branding
-├── custom-templates/   # Custom email templates
-├── certs/             # Custom SSL certificates (optional)
-└── backups/           # Database backups
+â”œâ”€â”€ media/              # User-uploaded files, branding
+â”œâ”€â”€ custom-templates/   # Custom email templates
+â”œâ”€â”€ certs/             # Custom SSL certificates (optional)
+â””â”€â”€ backups/           # Database backups
 ```
 
 ### Environment Variables
@@ -393,22 +393,22 @@ myservice:
 ### Initial Configuration Steps
 
 1. **Configure Branding:**
-   - System → Settings → Branding
+   - System â†’ Settings â†’ Branding
    - Upload logo
    - Set colors and theme
 
 2. **Configure Email (Recommended):**
-   - System → Settings → Email
+   - System â†’ Settings â†’ Email
    - SMTP settings
    - Test email delivery
 
 3. **Create Default Outpost:**
-   - Applications → Outposts
+   - Applications â†’ Outposts
    - Should have one called "authentik Embedded Outpost"
    - This handles forward auth
 
 4. **Create Application:**
-   - Applications → Applications → Create
+   - Applications â†’ Applications â†’ Create
    - Name: Your service name
    - Slug: your-service
    - Provider: Create new provider
@@ -418,7 +418,7 @@ myservice:
 ### Creating Users
 
 **Via Admin Interface:**
-1. Directory → Users → Create
+1. Directory â†’ Users â†’ Create
 2. Fill in details:
    - Username (required)
    - Email (required)
@@ -434,7 +434,7 @@ myservice:
 
 ### Creating Groups
 
-1. Directory → Groups → Create
+1. Directory â†’ Groups â†’ Create
 2. Name and optional parent group
 3. Add users
 4. Assign to applications
@@ -443,18 +443,18 @@ myservice:
 
 ```
 All Users
-├── Admins
-│   ├── System Admins
-│   └── Application Admins
-├── Users
-│   ├── Family
-│   └── Friends
-└── Guests
+â”œâ”€â”€ Admins
+â”‚   â”œâ”€â”€ System Admins
+â”‚   â””â”€â”€ Application Admins
+â”œâ”€â”€ Users
+â”‚   â”œâ”€â”€ Family
+â”‚   â””â”€â”€ Friends
+â””â”€â”€ Guests
 ```
 
 ### Password Policies
 
-1. Policies → Create → Password Policy
+1. Policies â†’ Create â†’ Password Policy
 2. Configure:
    - Minimum length
    - Uppercase/lowercase requirements
@@ -469,14 +469,14 @@ All Users
 **For most homelab services:**
 
 1. **Create Provider:**
-   - Applications → Providers → Create
+   - Applications â†’ Providers â†’ Create
    - Type: Proxy Provider
    - Name: `my-service-proxy`
    - Authorization flow: Default
    - Forward auth: External host: `https://myservice.yourdomain.com`
 
 2. **Create Application:**
-   - Applications → Applications → Create
+   - Applications â†’ Applications â†’ Create
    - Name: `My Service`
    - Slug: `my-service`
    - Provider: Select provider created above
@@ -524,7 +524,7 @@ All Users
    - Link to LDAP provider
 
 3. **Create Outpost:**
-   - Applications → Outposts → Create
+   - Applications â†’ Outposts â†’ Create
    - Type: LDAP
    - Providers: Select LDAP provider
    - Port: 389 or 636 (LDAPS)
@@ -556,7 +556,7 @@ All Users
 
 **Create Custom Login Flow:**
 
-1. **Flows → Create:**
+1. **Flows â†’ Create:**
    - Name: `Custom Login`
    - Designation: Authentication
    - Authentication: User/Password
@@ -573,7 +573,7 @@ All Users
    - Flow order
 
 4. **Assign to Applications:**
-   - Applications → Select app → Authentication flow
+   - Applications â†’ Select app â†’ Authentication flow
 
 ### Policy Engine
 
@@ -598,15 +598,15 @@ return request.context.get("ip") not in blocked_ips
 ```
 
 **Bind Policy:**
-1. Applications → Select app
-2. Policy Bindings → Create
+1. Applications â†’ Select app
+2. Policy Bindings â†’ Create
 3. Select policy
 4. Set order and action (allow/deny)
 
 ### Custom Branding
 
 **Custom Theme:**
-1. System → Settings → Branding
+1. System â†’ Settings â†’ Branding
 2. Upload logo
 3. Set background image
 4. Custom CSS:
@@ -625,17 +625,17 @@ return request.context.get("ip") not in blocked_ips
 ### Events and Monitoring
 
 **Event Logging:**
-- Events → Event Logs
+- Events â†’ Event Logs
 - Filter by user, action, app
 - Export for analysis
 
 **Notifications:**
-- Events → Notification Rules
+- Events â†’ Notification Rules
 - Trigger on specific events
 - Send to email, webhook, etc.
 
 **Monitoring:**
-- System → System Tasks
+- System â†’ System Tasks
 - Worker status
 - Database connections
 - Cache status
@@ -645,7 +645,7 @@ return request.context.get("ip") not in blocked_ips
 Sync users from external LDAP:
 
 1. **Create LDAP Source:**
-   - Directory → Federation & Social Login → Create
+   - Directory â†’ Federation & Social Login â†’ Create
    - Type: LDAP Source
    - Server URI: `ldaps://ldap.example.com`
    - Bind CN and password
@@ -657,7 +657,7 @@ Sync users from external LDAP:
    - Attribute mapping
 
 3. **Manual Sync:**
-   - Directory → Sources → Select source → Sync
+   - Directory â†’ Sources â†’ Select source â†’ Sync
 
 ## Troubleshooting
 
@@ -727,7 +727,7 @@ curl -I -H "Host: service.yourdomain.com" \
   http://authentik:9000/outpost.goauthentik.io/auth/traefik
 
 # Check outpost status
-# Admin Interface → Applications → Outposts → Status should be "healthy"
+# Admin Interface â†’ Applications â†’ Outposts â†’ Status should be "healthy"
 ```
 
 ### Login Not Working
@@ -737,13 +737,13 @@ curl -I -H "Host: service.yourdomain.com" \
 docker logs authentik | grep -i error
 
 # Verify flows are configured
-# Admin Interface → Flows → Should have default flows
+# Admin Interface â†’ Flows â†’ Should have default flows
 
 # Check browser console
-# F12 → Console → Look for errors
+# F12 â†’ Console â†’ Look for errors
 
 # Clear cookies and try again
-# Browser → DevTools → Application → Clear cookies
+# Browser â†’ DevTools â†’ Application â†’ Clear cookies
 
 # Test with incognito/private window
 ```
@@ -761,7 +761,7 @@ docker logs authentik-worker
 docker restart authentik-worker
 
 # Check scheduled tasks
-# Admin Interface → System → System Tasks
+# Admin Interface â†’ System â†’ System Tasks
 ```
 
 ### High Memory Usage
@@ -784,7 +784,7 @@ docker exec authentik-redis redis-cli FLUSHALL
 
 ```bash
 # Test email configuration
-# Admin Interface → System → Settings → Email → Test
+# Admin Interface â†’ System â†’ Settings â†’ Email â†’ Test
 
 # Check worker logs (worker handles emails)
 docker logs authentik-worker | grep -i email
@@ -943,3 +943,4 @@ Authentik is a powerful, flexible identity provider that offers:
 - Gradually add complexity
 - Test thoroughly before production use
 - Authentik and Authelia can coexist during migration
+

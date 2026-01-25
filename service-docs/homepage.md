@@ -1,4 +1,4 @@
-# Homepage - Application Dashboard
+﻿# Homepage - Application Dashboard
 
 ## Table of Contents
 - [Overview](#overview)
@@ -57,13 +57,13 @@ Homepage is a modern, highly customizable application dashboard designed for hom
 ## How It Works
 
 ```
-User → Browser → Homepage Dashboard
-                      ↓
-            ┌─────────┴─────────┐
-            ↓                   ↓
+User â†’ Browser â†’ Homepage Dashboard
+                      â†“
+            â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+            â†“                   â†“
      Service Cards          Widgets
      (with icons)         (live data)
-            ↓                   ↓
+            â†“                   â†“
      Click to access     API integrations
      service URL        (Plex, Sonarr, etc.)
 ```
@@ -73,12 +73,12 @@ User → Browser → Homepage Dashboard
 **Configuration Structure:**
 ```
 /config/
-├── settings.yaml    # Global settings
-├── services.yaml    # Service definitions
-├── widgets.yaml     # Dashboard widgets
-├── bookmarks.yaml   # Quick links
-├── docker.yaml      # Docker integration
-└── custom.css       # Custom styling (optional)
+â”œâ”€â”€ settings.yaml    # Global settings
+â”œâ”€â”€ services.yaml    # Service definitions
+â”œâ”€â”€ widgets.yaml     # Dashboard widgets
+â”œâ”€â”€ bookmarks.yaml   # Quick links
+â”œâ”€â”€ docker.yaml      # Docker integration
+â””â”€â”€ custom.css       # Custom styling (optional)
 ```
 
 **Data Flow:**
@@ -95,11 +95,11 @@ User → Browser → Homepage Dashboard
 
 ```
 /opt/stacks/dashboards/homepage/config/
-├── settings.yaml
-├── services.yaml
-├── widgets.yaml
-├── bookmarks.yaml
-└── docker.yaml
+â”œâ”€â”€ settings.yaml
+â”œâ”€â”€ services.yaml
+â”œâ”€â”€ widgets.yaml
+â”œâ”€â”€ bookmarks.yaml
+â””â”€â”€ docker.yaml
 ```
 
 ### Environment Variables
@@ -385,7 +385,7 @@ Then add to services.yaml:
 widget:
   type: plex
   url: http://plex:32400
-  key: your-plex-token  # Get from Plex Web → Settings → Network → Show Advanced
+  key: your-plex-token  # Get from Plex Web â†’ Settings â†’ Network â†’ Show Advanced
 ```
 
 **Sonarr/Radarr:**
@@ -393,7 +393,7 @@ widget:
 widget:
   type: sonarr
   url: http://sonarr:8989
-  key: your-api-key  # Settings → General → API Key
+  key: your-api-key  # Settings â†’ General â†’ API Key
 ```
 
 **qBittorrent:**
@@ -410,7 +410,7 @@ widget:
 widget:
   type: pihole
   url: http://pihole:80
-  key: your-api-key  # Settings → API → Show API token
+  key: your-api-key  # Settings â†’ API â†’ Show API token
 ```
 
 **Traefik:**
@@ -543,9 +543,9 @@ layout:
 Place icons in `/config/icons/`:
 ```
 /config/icons/
-├── custom-icon1.png
-├── custom-icon2.svg
-└── custom-icon3.jpg
+â”œâ”€â”€ custom-icon1.png
+â”œâ”€â”€ custom-icon2.svg
+â””â”€â”€ custom-icon3.jpg
 ```
 
 Reference in services:
@@ -835,3 +835,4 @@ Homepage provides a beautiful, functional dashboard for your homelab. It offers:
 - Customize colors and themes to preference
 - Start simple, add complexity gradually
 - Homepage is your homelab's front door - make it welcoming!
+

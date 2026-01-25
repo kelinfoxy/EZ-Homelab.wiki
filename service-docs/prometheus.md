@@ -1,4 +1,4 @@
-# Prometheus - Metrics Database
+﻿# Prometheus - Metrics Database
 
 ## Table of Contents
 - [Overview](#overview)
@@ -144,7 +144,7 @@ prometheus:
 2. **Access UI:** `http://SERVER_IP:9090`
 
 3. **Check Targets:**
-   - Status → Targets
+   - Status â†’ Targets
    - Verify exporters are "UP"
 
 4. **Test Query:**
@@ -206,3 +206,4 @@ Prometheus is your metrics database offering:
 - Regular backups
 
 Prometheus powers your monitoring infrastructure!
+

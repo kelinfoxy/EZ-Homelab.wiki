@@ -1,4 +1,4 @@
-# Core Infrastructure
+﻿# Core Infrastructure
 
 ## Overview
 
@@ -6,7 +6,7 @@ The **Core Infrastructure** stack contains the essential services that must be d
 
 ## Services Included
 
-### 🦆 DuckDNS
+### ðŸ¦† DuckDNS
 **Purpose**: Dynamic DNS updates with wildcard SSL certificate support
 
 - **URL**: No web interface (background service)
@@ -14,7 +14,7 @@ The **Core Infrastructure** stack contains the essential services that must be d
 - **SSL**: Enables `*.yourdomain.duckdns.org` wildcard certificates
 - **Configuration**: Requires `DUCKDNS_TOKEN` and subdomain list
 
-### 🌐 Traefik
+### ðŸŒ Traefik
 **Purpose**: Reverse proxy with automatic HTTPS termination
 
 - **URL**: `https://traefik.yourdomain.duckdns.org`
@@ -22,7 +22,7 @@ The **Core Infrastructure** stack contains the essential services that must be d
 - **SSL**: Automatic Let's Encrypt certificates via DNS challenge
 - **Configuration**: Label-based routing, middleware support
 
-### 🔐 Authelia
+### ðŸ” Authelia
 **Purpose**: Single Sign-On (SSO) authentication service
 
 - **URL**: `https://auth.yourdomain.duckdns.org`
@@ -30,7 +30,7 @@ The **Core Infrastructure** stack contains the essential services that must be d
 - **Features**: 2FA support, user management, access rules
 - **Configuration**: File-based users, auto-generated secrets
 
-### 🔒 Gluetun
+### ðŸ”’ Gluetun
 **Purpose**: VPN client for secure download routing
 
 - **URL**: No web interface (background service)
@@ -38,7 +38,7 @@ The **Core Infrastructure** stack contains the essential services that must be d
 - **Providers**: Surfshark WireGuard/OpenVPN support
 - **Configuration**: `SURFSHARK_PRIVATE_KEY` required
 
-### ⚡ Sablier
+### âš¡ Sablier
 **Purpose**: Lazy loading service for on-demand container startup
 
 - **URL**: `http://sablier.yourdomain.duckdns.org:10000`

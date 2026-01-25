@@ -1,4 +1,4 @@
-# WordPress - Content Management System
+﻿# WordPress - Content Management System
 
 ## Table of Contents
 - [Overview](#overview)
@@ -137,3 +137,4 @@ WordPress is the world's leading CMS offering:
 - Performance plugins help
 
 WordPress powers your website with endless possibilities!
+

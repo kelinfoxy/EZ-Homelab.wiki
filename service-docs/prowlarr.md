@@ -1,4 +1,4 @@
-# Prowlarr - Indexer Manager
+﻿# Prowlarr - Indexer Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,22 +55,22 @@ Prowlarr is an indexer manager and proxy for Sonarr, Radarr, Readarr, and Lidarr
 
 ```
 Prowlarr (Central Hub)
-       ↓
+       â†“
 Manages 500+ Indexers
 (1337x, RARBG, YTS, etc.)
-       ↓
+       â†“
 Automatically Syncs To:
 - Sonarr (TV)
 - Radarr (Movies)
 - Readarr (Books)
 - Lidarr (Music)
-       ↓
+       â†“
 *arr Apps Search via Prowlarr
-       ↓
+       â†“
 Prowlarr Queries All Indexers
-       ↓
+       â†“
 Returns Aggregated Results
-       ↓
+       â†“
 *arr Apps Download Best Match
 ```
 
@@ -205,13 +205,13 @@ flaresolverr:
    - Domain: `https://prowlarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Apps (connect *arr apps)
-   - Indexers → Add Indexers
-   - Settings → General (authentication)
+   - Settings â†’ Apps (connect *arr apps)
+   - Indexers â†’ Add Indexers
+   - Settings â†’ General (authentication)
 
 ### Connecting *arr Applications
 
-**Settings → Apps → Add Application:**
+**Settings â†’ Apps â†’ Add Application:**
 
 #### Add Sonarr
 
@@ -219,9 +219,9 @@ flaresolverr:
 2. **Sync Level:** Add and Remove Only (recommended)
 3. **Prowlarr Server:** `http://prowlarr:9696`
 4. **Sonarr Server:** `http://sonarr:8989`
-5. **API Key:** From Sonarr → Settings → General → API Key
+5. **API Key:** From Sonarr â†’ Settings â†’ General â†’ API Key
 6. **Sync Categories:** TV/SD, TV/HD, TV/UHD
-7. **Test → Save**
+7. **Test â†’ Save**
 
 #### Add Radarr
 
@@ -229,9 +229,9 @@ flaresolverr:
 2. **Sync Level:** Add and Remove Only
 3. **Prowlarr Server:** `http://prowlarr:9696`
 4. **Radarr Server:** `http://radarr:7878`
-5. **API Key:** From Radarr → Settings → General → API Key
+5. **API Key:** From Radarr â†’ Settings â†’ General â†’ API Key
 6. **Sync Categories:** Movies/SD, Movies/HD, Movies/UHD
-7. **Test → Save**
+7. **Test â†’ Save**
 
 #### Add Readarr (if using)
 
@@ -249,7 +249,7 @@ flaresolverr:
 
 ### Adding Indexers
 
-**Indexers → Add Indexer:**
+**Indexers â†’ Add Indexer:**
 
 #### Popular Public Trackers
 
@@ -259,19 +259,19 @@ flaresolverr:
 3. Base URL: (default)
 4. API Key: (none for public)
 5. Categories: Select relevant
-6. Test → Save
+6. Test â†’ Save
 
 **YTS:**
 1. Search: "YTS"
 2. Select: YTS
 3. Configure categories
-4. Test → Save
+4. Test â†’ Save
 
 **EZTV:**
 1. Search: "EZTV"
 2. Select: EZTV (TV shows)
 3. Configure
-4. Test → Save
+4. Test â†’ Save
 
 **Common Public Indexers:**
 - 1337x (General)
@@ -288,7 +288,7 @@ flaresolverr:
 1. Register on tracker website
 2. Get API key or credentials
 3. Add in Prowlarr with credentials
-4. Test → Save
+4. Test â†’ Save
 
 **Popular Private Trackers:**
 - BroadcastHe.Net (TV)
@@ -309,17 +309,17 @@ flaresolverr:
 **After adding indexers:**
 
 1. **Check Sonarr:**
-   - Settings → Indexers
+   - Settings â†’ Indexers
    - Should see all indexers from Prowlarr
    - Each with "(Prowlarr)" suffix
 
 2. **Check Radarr:**
-   - Settings → Indexers
+   - Settings â†’ Indexers
    - Should see same indexers
    - Auto-synced from Prowlarr
 
 3. **Test Search:**
-   - Sonarr → Add Series → Search
+   - Sonarr â†’ Add Series â†’ Search
    - Should find results from all indexers
 
 ## Advanced Topics
@@ -343,13 +343,13 @@ Some indexers use Cloudflare protection. FlareSolverr bypasses this.
    ```
 
 2. **Configure in Prowlarr:**
-   - Settings → Indexers → Scroll down
+   - Settings â†’ Indexers â†’ Scroll down
    - FlareSolverr Host: `http://flaresolverr:8191`
    - Test
 
 3. **Tag Indexers:**
    - Edit indexer
-   - Tags → Add "flaresolverr"
+   - Tags â†’ Add "flaresolverr"
    - Indexers with tag will use FlareSolverr
 
 **When to Use:**
@@ -359,7 +359,7 @@ Some indexers use Cloudflare protection. FlareSolverr bypasses this.
 
 ### Sync Profiles
 
-**Settings → Apps → Sync Profiles:**
+**Settings â†’ Apps â†’ Sync Profiles:**
 
 Control what syncs where:
 
@@ -391,7 +391,7 @@ Control what syncs where:
 
 ### Statistics & History
 
-**System → Status:**
+**System â†’ Status:**
 - Indexer response times
 - Success rates
 - Error counts
@@ -402,7 +402,7 @@ Control what syncs where:
 - Debug issues
 
 **Indexer Stats:**
-- Indexers → View stats column
+- Indexers â†’ View stats column
 - Grab count
 - Query count
 - Failure rate
@@ -412,7 +412,7 @@ Control what syncs where:
 **Add Unlisted Indexers:**
 
 1. **Find Indexer Definition:**
-   - Prowlarr GitHub → Definitions
+   - Prowlarr GitHub â†’ Definitions
    - Or community-submitted
 
 2. **Add Definition File:**
@@ -428,7 +428,7 @@ Control what syncs where:
 
 **Prowlarr can send directly to download clients:**
 
-**Settings → Download Clients → Add:**
+**Settings â†’ Download Clients â†’ Add:**
 
 Example: qBittorrent
 - Host: `gluetun` (if via VPN)
@@ -441,7 +441,7 @@ Example: qBittorrent
 
 ### Notifications
 
-**Settings → Connect:**
+**Settings â†’ Connect:**
 
 Get notified about:
 - Indexer health issues
@@ -477,7 +477,7 @@ docker network inspect traefik-network
 
 ```bash
 # Check app connection
-# Settings → Apps → Test
+# Settings â†’ Apps â†’ Test
 
 # Check API keys match
 # Prowlarr API key vs app's API key
@@ -487,7 +487,7 @@ docker exec prowlarr ping -c 3 sonarr
 docker exec prowlarr ping -c 3 radarr
 
 # Force sync
-# Settings → Apps → Select app → Sync App Indexers
+# Settings â†’ Apps â†’ Select app â†’ Sync App Indexers
 
 # View logs
 docker logs prowlarr | grep -i sync
@@ -497,7 +497,7 @@ docker logs prowlarr | grep -i sync
 
 ```bash
 # Test indexer
-# Indexers → Select indexer → Test
+# Indexers â†’ Select indexer â†’ Test
 
 # Common issues:
 # - Indexer down
@@ -524,7 +524,7 @@ curl http://localhost:8191/health
 docker exec prowlarr curl http://flaresolverr:8191/health
 
 # Verify indexer tagged
-# Indexer → Edit → Tags → flaresolverr
+# Indexer â†’ Edit â†’ Tags â†’ flaresolverr
 
 # Check FlareSolverr logs during indexer test
 docker logs -f flaresolverr
@@ -534,16 +534,16 @@ docker logs -f flaresolverr
 
 ```bash
 # Check indexers enabled
-# Indexers → Ensure not disabled
+# Indexers â†’ Ensure not disabled
 
 # Test indexers
-# Indexers → Test All
+# Indexers â†’ Test All
 
 # Check categories
 # Indexer categories must match app needs
 
 # Manual search
-# Prowlarr → Search → Test query
+# Prowlarr â†’ Search â†’ Test query
 # Should return results
 
 # Check app logs
@@ -574,7 +574,7 @@ docker start prowlarr
 
 ### Rate Limiting
 
-**Settings → Indexers → Options:**
+**Settings â†’ Indexers â†’ Options:**
 - Indexer download limit: 60 per day (per indexer)
 - Prevents IP bans
 - Adjust based on indexer limits
@@ -582,7 +582,7 @@ docker start prowlarr
 ### Query Limits
 
 **Per Indexer:**
-- Edit indexer → Query Limit
+- Edit indexer â†’ Query Limit
 - Requests per day
 - Prevents abuse
 
@@ -609,14 +609,14 @@ docker start prowlarr
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required
    - Username and password
 
 2. **API Key Security:**
    - Keep API keys secret
    - Regenerate if compromised
-   - Settings → General → API Key
+   - Settings â†’ General â†’ API Key
 
 3. **Use Reverse Proxy:**
    - Traefik + Authelia
@@ -723,12 +723,13 @@ Prowlarr is the essential indexer manager for *arr stacks offering:
 **Essential Stack:**
 ```
 Prowlarr (Indexer Manager)
-    ↓
+    â†“
 Sonarr (TV) + Radarr (Movies)
-    ↓
+    â†“
 qBittorrent (via Gluetun VPN)
-    ↓
+    â†“
 Plex/Jellyfin (Media Server)
 ```
 
 Prowlarr is the glue that makes the *arr stack work seamlessly!
+

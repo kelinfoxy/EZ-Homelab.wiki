@@ -1,4 +1,4 @@
-# Ports in Use
+﻿# Ports in Use
 
 This document tracks all ports used by services in the AI-Homelab. Update this document whenever services are added or ports are changed.
 

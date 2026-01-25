@@ -1,4 +1,4 @@
-# AI-Assisted VS Code Setup
+﻿# AI-Assisted VS Code Setup
 
 This guide shows you how to use VS Code with GitHub Copilot on your local PC to set up and manage your homelab server remotely. The AI assistant will help you configure your server from scratch.
 
@@ -133,8 +133,8 @@ You can deploy multiple servers for different purposes:
 1. Log into your router's admin interface
 2. Find the port forwarding section
 3. Forward:
-   - **Port 80** (HTTP) → Your server's IP address
-   - **Port 443** (HTTPS) → Your server's IP address
+   - **Port 80** (HTTP) â†’ Your server's IP address
+   - **Port 443** (HTTPS) â†’ Your server's IP address
 4. Save changes and test connectivity
 
 ### Why This Matters

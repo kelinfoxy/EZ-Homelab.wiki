@@ -1,4 +1,4 @@
-# AI Management Prompts
+﻿# AI Management Prompts
 
 This guide provides example prompts you can use with GitHub Copilot to manage your homelab. These prompts leverage the AI assistant's knowledge of your infrastructure to perform common tasks.
 

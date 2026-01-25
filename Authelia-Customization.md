@@ -1,4 +1,4 @@
-# Authelia Customization Guide
+﻿# Authelia Customization Guide
 
 This guide covers how to customize Authelia for your specific needs.
 
@@ -92,7 +92,7 @@ notifier:
 
 ## No Web UI for Configuration
 
-⚠️ **Important**: Authelia does **not** have a configuration web UI. All configuration is done via YAML files:
+âš ï¸ **Important**: Authelia does **not** have a configuration web UI. All configuration is done via YAML files:
 - `/opt/stacks/core/authelia/configuration.yml` - Main settings
 - `/opt/stacks/core/authelia/users_database.yml` - User accounts
 
@@ -254,3 +254,4 @@ Check access control rules - service domain may be blocked by default_policy: de
 - [Authelia Documentation](https://www.authelia.com/docs/)
 - [Authelia Service Docs](service-docs/authelia.md)
 - [Getting Started Guide](getting-started.md)
+

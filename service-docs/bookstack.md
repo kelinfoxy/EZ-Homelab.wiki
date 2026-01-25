@@ -1,4 +1,4 @@
-# BookStack - Knowledge Base
+﻿# BookStack - Knowledge Base
 
 ## Table of Contents
 - [Overview](#overview)
@@ -19,10 +19,10 @@
 
 ## What is BookStack?
 
-BookStack is a beautiful, easy-to-use platform for organizing and storing information. It uses a Books → Chapters → Pages hierarchy, making it perfect for documentation, wikis, and knowledge bases. Think of it as a self-hosted alternative to Notion or Confluence.
+BookStack is a beautiful, easy-to-use platform for organizing and storing information. It uses a Books â†’ Chapters â†’ Pages hierarchy, making it perfect for documentation, wikis, and knowledge bases. Think of it as a self-hosted alternative to Notion or Confluence.
 
 ### Key Features
-- **Book Organization:** Books → Chapters → Pages
+- **Book Organization:** Books â†’ Chapters â†’ Pages
 - **WYSIWYG Editor:** Rich text editing
 - **Markdown Support:** Alternative editor
 - **Page Revisions:** Version history
@@ -125,7 +125,7 @@ BookStack is your organized knowledge base offering:
 
 **Key Points:**
 - Requires MariaDB database
-- Book → Chapter → Page hierarchy
+- Book â†’ Chapter â†’ Page hierarchy
 - Default login: admin@admin.com / password
 - Change default credentials!
 - WYSIWYG or Markdown editing
@@ -143,3 +143,4 @@ BookStack is your organized knowledge base offering:
 - Search is very powerful
 
 BookStack makes documentation beautiful and organized!
+

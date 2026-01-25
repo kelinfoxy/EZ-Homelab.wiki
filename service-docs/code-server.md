@@ -1,4 +1,4 @@
-# Code Server - VS Code in Browser
+﻿# Code Server - VS Code in Browser
 
 ## Table of Contents
 - [Overview](#overview)
@@ -118,3 +118,4 @@ Code Server brings VS Code to your browser offering:
 - Save work regularly
 
 Code Server puts VS Code everywhere!
+

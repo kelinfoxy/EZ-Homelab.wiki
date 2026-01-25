@@ -1,4 +1,4 @@
-# ESPHome - ESP Device Firmware
+﻿# ESPHome - ESP Device Firmware
 
 ## Table of Contents
 - [Overview](#overview)
@@ -130,3 +130,4 @@ switch:
 ```
 
 ESPHome turns cheap ESP modules into powerful smart home devices!
+

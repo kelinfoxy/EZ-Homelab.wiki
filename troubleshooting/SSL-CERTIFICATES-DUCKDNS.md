@@ -1,4 +1,4 @@
-# SSL Certificate Issues with DuckDNS DNS Challenge
+﻿# SSL Certificate Issues with DuckDNS DNS Challenge
 
 ## Issue Summary
 Wildcard SSL certificate acquisition via DuckDNS DNS-01 challenge consistently fails due to network connectivity issues with DuckDNS authoritative nameservers.
@@ -40,9 +40,9 @@ traceroute 99.79.143.35
 
 **Why This Matters**: 
 Traefik's ACME client (lego library) requires verification against authoritative nameservers after setting TXT records. Even though:
-- DuckDNS API successfully sets TXT records ✅
-- TXT records propagate to public DNS (8.8.8.8, 1.1.1.1) ✅
-- Recursive DNS queries work ✅
+- DuckDNS API successfully sets TXT records âœ…
+- TXT records propagate to public DNS (8.8.8.8, 1.1.1.1) âœ…
+- Recursive DNS queries work âœ…
 
 The lego library **must** also query the authoritative nameservers directly to verify propagation, and this step fails due to network unreachability.
 
@@ -97,11 +97,11 @@ unexpected response for 'kelin-hass.duckdns.org.'
 ## Working Configuration (Self-Signed Certificates)
 
 Current deployment is **fully functional** with self-signed certificates:
-- All services accessible via HTTPS ✅
-- Can proceed through browser certificate warnings ✅
-- Traefik routing works correctly ✅
-- Authelia SSO functional ✅
-- All stacks deployed successfully ✅
+- All services accessible via HTTPS âœ…
+- Can proceed through browser certificate warnings âœ…
+- Traefik routing works correctly âœ…
+- Authelia SSO functional âœ…
+- All stacks deployed successfully âœ…
 
 ## Recommended Solutions for Next Test Run
 
@@ -148,7 +148,7 @@ Current deployment is **fully functional** with self-signed certificates:
 - No external nameserver queries required
 
 **Cons**:
-- ❌ No wildcard certificate (must specify each subdomain)
+- âŒ No wildcard certificate (must specify each subdomain)
 - Requires port 80 accessible from internet
 - Separate certificate for each subdomain
 
@@ -221,3 +221,4 @@ Add troubleshooting section for DuckDNS DNS challenge issues.
 **Recommendation**: **Switch to Cloudflare DNS** for next test run. This is the most reliable solution and is the industry standard for automated certificate management with Traefik.
 
 **Alternative**: If staying with DuckDNS is required, investigate network connectivity issues with ISP and consider using HTTP-01 challenge (losing wildcard capability).
+

@@ -1,4 +1,4 @@
-# Uptime Kuma - Uptime Monitoring
+﻿# Uptime Kuma - Uptime Monitoring
 
 ## Table of Contents
 - [Overview](#overview)
@@ -92,13 +92,13 @@ uptime-kuma:
    - Save
 
 5. **Setup Notifications:**
-   - Settings → Notifications
+   - Settings â†’ Notifications
    - Add notification (Discord, Telegram, Email, etc.)
    - Test notification
    - Apply to monitors
 
 6. **Create Status Page:**
-   - Status Pages → "+ New Status Page"
+   - Status Pages â†’ "+ New Status Page"
    - Add monitors to display
    - Customize theme
    - Make public or private
@@ -153,3 +153,4 @@ Uptime Kuma provides uptime monitoring offering:
 - Test notifications work
 
 Uptime Kuma keeps your services monitored!
+

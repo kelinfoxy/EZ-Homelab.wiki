@@ -1,4 +1,4 @@
-# Dozzle - Real-Time Docker Log Viewer
+﻿# Dozzle - Real-Time Docker Log Viewer
 
 ## Table of Contents
 - [Overview](#overview)
@@ -56,14 +56,14 @@ Dozzle is a lightweight, web-based Docker log viewer that provides real-time log
 ## How It Works
 
 ```
-Docker Containers → Docker Engine (logging driver)
-                         ↓
+Docker Containers â†’ Docker Engine (logging driver)
+                         â†“
                    Docker Socket (/var/run/docker.sock)
-                         ↓
+                         â†“
                     Dozzle Container
-                         ↓
+                         â†“
                     Web Interface (Real-time streaming)
-                         ↓
+                         â†“
                     Browser (You)
 ```
 
@@ -243,12 +243,12 @@ HTTP/[0-9]\.[0-9]" [45][0-9]{2}
 ### Interface Features
 
 **Toolbar:**
-- 🔍 Search box
-- ⏸️ Pause auto-scroll
-- ⬇️ Download logs
-- 🕐 Toggle timestamps
-- ⚙️ Settings
-- 🌙 Dark/Light mode toggle
+- ðŸ” Search box
+- â¸ï¸ Pause auto-scroll
+- â¬‡ï¸ Download logs
+- ðŸ• Toggle timestamps
+- âš™ï¸ Settings
+- ðŸŒ™ Dark/Light mode toggle
 
 **Keyboard Shortcuts:**
 - `/` - Focus search
@@ -387,11 +387,11 @@ docker exec dozzle docker ps
 docker logs container-name
 
 # Verify WebSocket connection
-# Open browser console: F12 → Network → WS
+# Open browser console: F12 â†’ Network â†’ WS
 # Should see WebSocket connection
 
 # Check browser console for errors
-# F12 → Console
+# F12 â†’ Console
 
 # Try different browser
 # Some corporate firewalls block WebSockets
@@ -705,3 +705,4 @@ Dozzle is a simple, lightweight tool for viewing Docker container logs. It provi
 - Monitor disk space
 - Logs are ephemeral (not stored by Dozzle)
 - Great complement to Grafana/Loki for detailed analysis
+

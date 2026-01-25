@@ -1,4 +1,4 @@
-# Infrastructure Services
+﻿# Infrastructure Services
 
 ## Overview
 
@@ -6,7 +6,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 
 ## Services Included
 
-### 🐳 Dockge
+### ðŸ³ Dockge
 **Purpose**: Primary stack management interface
 
 - **URL**: `https://dockge.yourdomain.duckdns.org`
@@ -14,7 +14,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: Web UI for deploying/managing stacks
 - **Authentication**: Protected by Authelia SSO
 
-### 🐳 Portainer
+### ðŸ³ Portainer
 **Purpose**: Advanced container management
 
 - **URL**: `https://portainer.yourdomain.duckdns.org`
@@ -22,7 +22,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: Container logs, exec, resource monitoring
 - **Authentication**: Protected by Authelia SSO
 
-### 🛡️ Authentik (Alternative SSO)
+### ðŸ›¡ï¸ Authentik (Alternative SSO)
 **Purpose**: Advanced identity management system
 
 - **URL**: `https://authentik.yourdomain.duckdns.org`
@@ -30,7 +30,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Components**: Server, Worker, PostgreSQL, Redis
 - **Features**: User groups, policies, integrations
 
-### 🛡️ Pi-hole
+### ðŸ›¡ï¸ Pi-hole
 **Purpose**: Network-wide ad blocking and DNS
 
 - **URL**: `http://pihole.yourdomain.duckdns.org`
@@ -38,7 +38,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: Query logging, client management
 - **Authentication**: Protected by Authelia SSO
 
-### 👁️ Dozzle
+### ðŸ‘ï¸ Dozzle
 **Purpose**: Real-time Docker log viewer
 
 - **URL**: `https://dozzle.yourdomain.duckdns.org`
@@ -46,7 +46,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: Multi-container log viewing, search
 - **Authentication**: Protected by Authelia SSO
 
-### 👁️ Glances
+### ðŸ‘ï¸ Glances
 **Purpose**: System monitoring dashboard
 
 - **URL**: `https://glances.yourdomain.duckdns.org`
@@ -54,7 +54,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: CPU, memory, disk, network stats
 - **Authentication**: Protected by Authelia SSO
 
-### 🔄 Watchtower
+### ðŸ”„ Watchtower
 **Purpose**: Automatic container updates
 
 - **URL**: No web interface (background service)
@@ -62,7 +62,7 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 - **Features**: Scheduled updates, notifications
 - **Configuration**: Cron-based update scheduling
 
-### 🔌 Docker Proxy
+### ðŸ”Œ Docker Proxy
 **Purpose**: Secure Docker socket access
 
 - **URL**: No web interface (background service)
@@ -82,13 +82,13 @@ The **Infrastructure Services** stack provides the management, monitoring, and o
 ### Stack Location
 ```
 /opt/stacks/infrastructure/
-├── docker-compose.yml
-├── dockge/
-├── portainer/
-├── pihole/
-├── dozzle/
-├── glances/
-└── .env
+â”œâ”€â”€ docker-compose.yml
+â”œâ”€â”€ dockge/
+â”œâ”€â”€ portainer/
+â”œâ”€â”€ pihole/
+â”œâ”€â”€ dozzle/
+â”œâ”€â”€ glances/
+â””â”€â”€ .env
 ```
 
 ## Configuration

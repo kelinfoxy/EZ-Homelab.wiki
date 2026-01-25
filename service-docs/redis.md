@@ -1,4 +1,4 @@
-# Redis - In-Memory Cache
+﻿# Redis - In-Memory Cache
 
 ## Table of Contents
 - [Overview](#overview)
@@ -211,3 +211,4 @@ Redis provides in-memory storage offering:
 - Not a full database replacement
 
 Redis accelerates your applications with caching!
+

@@ -1,4 +1,4 @@
-# MediaWiki - Wiki Platform
+﻿# MediaWiki - Wiki Platform
 
 ## Table of Contents
 - [Overview](#overview)
@@ -141,3 +141,4 @@ MediaWiki is the enterprise wiki platform offering:
 - Regular backups important
 
 MediaWiki brings Wikipedia's power to your wiki!
+

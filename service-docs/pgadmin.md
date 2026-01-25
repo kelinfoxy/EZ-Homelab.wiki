@@ -1,4 +1,4 @@
-# pgAdmin - PostgreSQL Management
+﻿# pgAdmin - PostgreSQL Management
 
 ## Table of Contents
 - [Overview](#overview)
@@ -94,7 +94,7 @@ pgadmin:
    - Password: (from PGADMIN_PASSWORD env)
 
 4. **Add Server:**
-   - Right-click "Servers" → Register → Server
+   - Right-click "Servers" â†’ Register â†’ Server
    - General tab:
      - Name: `PostgreSQL Dev`
    - Connection tab:
@@ -103,13 +103,13 @@ pgadmin:
      - Maintenance database: `postgres`
      - Username: `admin`
      - Password: (from PostgreSQL)
-     - Save password: ✓
+     - Save password: âœ“
    - Save
 
 5. **Browse Database:**
    - Expand server tree
-   - Servers → PostgreSQL Dev → Databases
-   - Right-click database → Query Tool
+   - Servers â†’ PostgreSQL Dev â†’ Databases
+   - Right-click database â†’ Query Tool
 
 6. **Run Query:**
    - Query Tool (toolbar icon)
@@ -155,3 +155,4 @@ pgAdmin is your PostgreSQL GUI offering:
 - Explore visual tools
 
 pgAdmin makes PostgreSQL management visual!
+

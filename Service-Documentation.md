@@ -7,18 +7,18 @@ This section contains detailed documentation for all 50+ services available in t
 ## Service Categories
 
 ### Core Infrastructure (Essential - Deploy First)
-- [[DuckDNS]] - Dynamic DNS with wildcard SSL
-- [[Traefik]] - Reverse proxy and SSL termination
-- [[Authelia]] - Single Sign-On authentication
-- [[Gluetun]] - VPN client for secure downloads
-- [[Sablier]] - Lazy loading service
+- [[service-docs/duckdns]] - Dynamic DNS with wildcard SSL
+- [[service-docs/traefik]] - Reverse proxy and SSL termination
+- [[service-docs/authelia]] - Single Sign-On authentication
+- [[service-docs/gluetun]] - VPN client for secure downloads
+- [[service-docs/sablier]] - Lazy loading service
 
 ### Infrastructure & Management
-- [[Dockge]] - Primary stack management UI
-- [[Portainer]] - Advanced container management
-- [[Authentik]] - Alternative SSO with web UI
-- [[Pi-hole]] - DNS and ad blocking
-- [[Dozzle]] - Real-time log viewer
+- [[service-docs/dockge]] - Primary stack management UI
+- [[service-docs/portainer]] - Advanced container management
+- [[service-docs/authentik]] - Alternative SSO with web UI
+- [[service-docs/pihole]] - DNS and ad blocking
+- [[service-docs/dozzle]] - Real-time log viewer
 - [[Glances]] - System monitoring
 - [[Watchtower]] - Automatic updates
 - [[Docker Proxy]] - Secure Docker API access
@@ -96,31 +96,31 @@ This section contains detailed documentation for all 50+ services available in t
 
 Each service documentation page includes:
 
-### 📋 Service Information
+### ðŸ“‹ Service Information
 - **Purpose**: What the service does
 - **URL**: Access URL after deployment
 - **Authentication**: SSO protection status
 - **Dependencies**: Required services or configurations
 
-### ⚙️ Configuration
+### âš™ï¸ Configuration
 - **Environment Variables**: Required settings
 - **Volumes**: Data persistence configuration
 - **Networks**: Docker network connections
 - **Ports**: Internal port mappings
 
-### 🚀 Deployment
+### ðŸš€ Deployment
 - **Stack Location**: Where to deploy
 - **Compose File**: Docker Compose configuration
 - **Resource Limits**: Recommended CPU/memory limits
 - **Health Checks**: Service health verification
 
-### 🔧 Management
+### ðŸ”§ Management
 - **Updates**: How to update the service
 - **Backups**: Data backup procedures
 - **Monitoring**: Health check commands
 - **Logs**: Log location and viewing
 
-### 🐛 Troubleshooting
+### ðŸ› Troubleshooting
 - **Common Issues**: Frequent problems and solutions
 - **Error Messages**: Specific error resolution
 - **Performance**: Optimization tips
@@ -184,11 +184,11 @@ Some services require others to be running first:
 Use the alphabetical list above or search for the specific service.
 
 ### By Function
-- **Want to stream media?** → [[Plex]], [[Jellyfin]]
-- **Need automation?** → [[Sonarr]], [[Radarr]], [[Prowlarr]]
-- **File sharing?** → [[Nextcloud]], [[Gitea]]
-- **Monitoring?** → [[Grafana]], [[Prometheus]], [[Uptime Kuma]]
-- **Development?** → [[GitLab]], [[Code Server]], [[Jupyter Lab]]
+- **Want to stream media?** â†’ [[Plex]], [[Jellyfin]]
+- **Need automation?** â†’ [[Sonarr]], [[Radarr]], [[Prowlarr]]
+- **File sharing?** â†’ [[Nextcloud]], [[Gitea]]
+- **Monitoring?** â†’ [[Grafana]], [[Prometheus]], [[Uptime Kuma]]
+- **Development?** â†’ [[GitLab]], [[Code Server]], [[Jupyter Lab]]
 
 ### By Complexity
 - **Beginner**: Homepage, Dozzle, Glances

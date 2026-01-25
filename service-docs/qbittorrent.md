@@ -1,4 +1,4 @@
-# qBittorrent - Torrent Client
+﻿# qBittorrent - Torrent Client
 
 ## Table of Contents
 - [Overview](#overview)
@@ -25,7 +25,7 @@
 
 ## What is qBittorrent?
 
-qBittorrent is a free, open-source BitTorrent client that serves as a complete replacement for µTorrent. It's lightweight, feature-rich, and most importantly: no ads, no bundled malware, and respects your privacy. In AI-Homelab, it runs through the Gluetun VPN container for secure, anonymous downloading.
+qBittorrent is a free, open-source BitTorrent client that serves as a complete replacement for ÂµTorrent. It's lightweight, feature-rich, and most importantly: no ads, no bundled malware, and respects your privacy. In AI-Homelab, it runs through the Gluetun VPN container for secure, anonymous downloading.
 
 ### Key Features
 - **Free & Open Source:** No ads, no tracking
@@ -43,7 +43,7 @@ qBittorrent is a free, open-source BitTorrent client that serves as a complete r
 
 ## Why Use qBittorrent?
 
-1. **No Ads:** Unlike µTorrent, completely ad-free
+1. **No Ads:** Unlike ÂµTorrent, completely ad-free
 2. **Open Source:** Transparent, community-audited code
 3. **Free Forever:** No premium versions or nag screens
 4. **Lightweight:** Minimal resource usage
@@ -57,20 +57,20 @@ qBittorrent is a free, open-source BitTorrent client that serves as a complete r
 ## How It Works
 
 ```
-Sonarr/Radarr → qBittorrent (via Gluetun VPN)
-                      ↓
+Sonarr/Radarr â†’ qBittorrent (via Gluetun VPN)
+                      â†“
                 Torrent Download
                 (All traffic via VPN)
-                      ↓
+                      â†“
              Download Complete
-                      ↓
+                      â†“
        Sonarr/Radarr Import File
-                      ↓
+                      â†“
           Move to Media Library
           (/mnt/media/tv or /movies)
-                      ↓
+                      â†“
             Plex/Jellyfin Scan
-                      ↓
+                      â†“
             Media Available
 ```
 
@@ -90,9 +90,9 @@ Sonarr/Radarr → qBittorrent (via Gluetun VPN)
 ```
 /opt/stacks/media/qbittorrent/config/    # qBittorrent configuration
 /mnt/downloads/                           # Download directory
-  ├── complete/                           # Completed downloads
-  ├── incomplete/                         # In-progress downloads
-  └── torrents/                           # Torrent files
+  â”œâ”€â”€ complete/                           # Completed downloads
+  â”œâ”€â”€ incomplete/                         # In-progress downloads
+  â””â”€â”€ torrents/                           # Torrent files
 ```
 
 ### Environment Variables
@@ -243,18 +243,18 @@ qbittorrent:
    - Password: From logs above
 
 5. **Change Default Password:**
-   - Tools → Options → Web UI → Authentication
+   - Tools â†’ Options â†’ Web UI â†’ Authentication
    - Change password immediately!
 
 ### Essential Settings
 
-**Tools → Options:**
+**Tools â†’ Options:**
 
 #### Downloads
 
 **When adding torrent:**
-- Create subfolder: ✓ Enabled
-- Start torrent: ✓ Enabled
+- Create subfolder: âœ“ Enabled
+- Start torrent: âœ“ Enabled
 
 **Saving Management:**
 - Default Torrent Management Mode: Automatic
@@ -271,7 +271,7 @@ qbittorrent:
 
 **Listening Port:**
 - Port used for incoming connections: `6881`
-- Use UPnP / NAT-PMP: ✓ Enabled (if VPN supports)
+- Use UPnP / NAT-PMP: âœ“ Enabled (if VPN supports)
 
 **Connections Limits:**
 - Global maximum number of connections: `500`
@@ -294,9 +294,9 @@ qbittorrent:
 #### BitTorrent
 
 **Privacy:**
-- ✓ Enable DHT (decentralized network)
-- ✓ Enable PEX (peer exchange)
-- ✓ Enable Local Peer Discovery
+- âœ“ Enable DHT (decentralized network)
+- âœ“ Enable PEX (peer exchange)
+- âœ“ Enable Local Peer Discovery
 - Encryption mode: **Require encryption** (important!)
 
 **Seeding Limits:**
@@ -308,14 +308,14 @@ qbittorrent:
 **Authentication:**
 - Username: `admin` (or custom)
 - Password: **Strong password!**
-- Bypass authentication for clients on localhost: ✗ Disabled
+- Bypass authentication for clients on localhost: âœ— Disabled
 - Bypass authentication for clients in whitelisted IP subnets: (optional)
   - `192.168.1.0/24` (your local network)
 
 **Security:**
-- Enable clickjacking protection: ✓
-- Enable Cross-Site Request Forgery protection: ✓
-- Enable Host header validation: ✓
+- Enable clickjacking protection: âœ“
+- Enable Cross-Site Request Forgery protection: âœ“
+- Enable Host header validation: âœ“
 
 **Custom HTTP Headers:** (if behind reverse proxy)
 ```
@@ -330,11 +330,11 @@ X-Frame-Options: SAMEORIGIN
 **Optional IP address to bind to:** 
 - Leave blank (handled by Gluetun)
 
-**Validate HTTPS tracker certificates:** ✓ Enabled
+**Validate HTTPS tracker certificates:** âœ“ Enabled
 
 ### Category Setup (for Sonarr/Radarr)
 
-**Categories → Add category:**
+**Categories â†’ Add category:**
 
 1. **tv-sonarr**
    - Save path: `/downloads/complete/tv-sonarr`
@@ -387,7 +387,7 @@ gluetun:
 ```
 
 **qBittorrent Configuration:**
-- Tools → Options → Connection
+- Tools â†’ Options â†’ Connection
 - Port used for incoming: Check Gluetun logs for forwarded port
 - Random port: Disabled
 
@@ -398,16 +398,16 @@ docker logs gluetun | grep -i "port"
 ```
 
 **Update qBittorrent:**
-- Tools → Options → Connection → Port: XXXXX
+- Tools â†’ Options â†’ Connection â†’ Port: XXXXX
 
 ### RSS Auto-Downloads
 
 **Automatically download from RSS feeds:**
 
-**View → RSS Reader:**
+**View â†’ RSS Reader:**
 
 1. **Add RSS feed:**
-   - New subscription → Feed URL
+   - New subscription â†’ Feed URL
    - Example: TV show RSS from tracker
 
 2. **Create Download Rule:**
@@ -430,7 +430,7 @@ docker logs gluetun | grep -i "port"
 
 **Built-in torrent search:**
 
-**View → Search Engine → Search plugins:**
+**View â†’ Search Engine â†’ Search plugins:**
 
 1. **Install plugins:**
    - Check for updates
@@ -448,11 +448,11 @@ docker logs gluetun | grep -i "port"
 
 **Block unwanted IPs (anti-piracy monitors):**
 
-**Tools → Options → Connection:**
+**Tools â†’ Options â†’ Connection:**
 
 **IP Filtering:**
-- ✓ Filter path (.dat, .p2p, .p2b): `/config/blocked-ips.txt`
-- ✓ Apply to trackers
+- âœ“ Filter path (.dat, .p2p, .p2b): `/config/blocked-ips.txt`
+- âœ“ Apply to trackers
 
 **Get Block List:**
 ```bash
@@ -471,9 +471,9 @@ docker exec qbittorrent gunzip /config/blocked-ips.txt.gz
 
 ### Anonymous Mode
 
-**Tools → Options → BitTorrent → Privacy:**
+**Tools â†’ Options â†’ BitTorrent â†’ Privacy:**
 
-- ✓ Enable anonymous mode
+- âœ“ Enable anonymous mode
 
 **What it does:**
 - Disables DHT
@@ -491,8 +491,8 @@ docker exec qbittorrent gunzip /config/blocked-ips.txt.gz
 **For streaming while downloading:**
 
 1. Right-click torrent
-2. ✓ Download in sequential order
-3. ✓ Download first and last pieces first
+2. âœ“ Download in sequential order
+3. âœ“ Download first and last pieces first
 
 **Use Case:**
 - Stream video while downloading
@@ -504,7 +504,7 @@ docker exec qbittorrent gunzip /config/blocked-ips.txt.gz
 
 **Schedule speed limits:**
 
-**Tools → Options → Speed → Alternative Rate Limits:**
+**Tools â†’ Options â†’ Speed â†’ Alternative Rate Limits:**
 
 1. Enable alternative rate limits
 2. Set slower limits
@@ -516,7 +516,7 @@ docker exec qbittorrent gunzip /config/blocked-ips.txt.gz
 **Organize torrents:**
 
 **Add Tag:**
-1. Right-click torrent → Add tags
+1. Right-click torrent â†’ Add tags
 2. Create custom tags
 3. Filter by tag in left sidebar
 
@@ -564,9 +564,9 @@ docker exec gluetun speedtest-cli
 ```
 
 **Settings to Check:**
-- Tools → Options → Connection → Port forwarding
-- Tools → Options → Connection → Connection limits (increase)
-- Tools → Options → Speed → Remove limits temporarily
+- Tools â†’ Options â†’ Connection â†’ Port forwarding
+- Tools â†’ Options â†’ Connection â†’ Connection limits (increase)
+- Tools â†’ Options â†’ Speed â†’ Remove limits temporarily
 
 ### VPN Kill Switch Not Working
 
@@ -608,11 +608,11 @@ docker exec qbittorrent touch /downloads/test.txt
 # 4. Tracker down
 
 # Check tracker status
-# Right-click torrent → Edit trackers
+# Right-click torrent â†’ Edit trackers
 # Should show "Working"
 
 # Force reannounce
-# Right-click torrent → Force reannounce
+# Right-click torrent â†’ Force reannounce
 
 # Check connection
 # Bottom right: Connection icon should be green
@@ -644,7 +644,7 @@ docker logs qbittorrent | grep "password"
 # Too many active torrents
 
 # Limit active torrents
-# Tools → Options → BitTorrent
+# Tools â†’ Options â†’ BitTorrent
 # Maximum active torrents: 5
 # Maximum active downloads: 3
 
@@ -676,7 +676,7 @@ Speed:
 
 ### Disk I/O
 
-**Settings → Advanced → Disk cache:**
+**Settings â†’ Advanced â†’ Disk cache:**
 - Disk cache: `-1` (auto)
 - Disk cache expiry: `60` seconds
 
@@ -704,7 +704,7 @@ Popular choices:
 
 1. **Always Use VPN:** Never run qBittorrent without VPN
 2. **Strong Password:** Change default admin password
-3. **Encryption Required:** Tools → Options → BitTorrent → Require encryption
+3. **Encryption Required:** Tools â†’ Options â†’ BitTorrent â†’ Require encryption
 4. **IP Filtering:** Use blocklists
 5. **Network Mode:** Always use `network_mode: service:gluetun`
 6. **Port Security:** Don't expose ports unless necessary
@@ -774,7 +774,7 @@ qBittorrent is the essential download client offering:
 - *arr stack integration
 - VPN-protected downloading
 - Privacy-conscious users
-- Replacing µTorrent/BitTorrent
+- Replacing ÂµTorrent/BitTorrent
 
 **Key Points:**
 - Always use with VPN (Gluetun)
@@ -797,7 +797,8 @@ qBittorrent is the essential download client offering:
 
 **Essential Media Stack:**
 ```
-Prowlarr → Sonarr/Radarr → qBittorrent (via Gluetun) → Plex/Jellyfin
+Prowlarr â†’ Sonarr/Radarr â†’ qBittorrent (via Gluetun) â†’ Plex/Jellyfin
 ```
 
 qBittorrent + Gluetun = Safe, fast, private downloading!
+

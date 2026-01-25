@@ -1,4 +1,4 @@
-# DokuWiki - Documentation Wiki
+﻿# DokuWiki - Documentation Wiki
 
 ## Table of Contents
 - [Overview](#overview)
@@ -122,3 +122,4 @@ DokuWiki is the simple documentation wiki offering:
 - Simple syntax to learn
 
 DokuWiki keeps documentation simple and portable!
+

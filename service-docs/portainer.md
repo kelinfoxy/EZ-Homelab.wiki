@@ -1,4 +1,4 @@
-# Portainer - Docker Management Platform
+﻿# Portainer - Docker Management Platform
 
 ## Table of Contents
 - [Overview](#overview)
@@ -52,12 +52,12 @@ Portainer is a comprehensive Docker and Kubernetes management platform with an i
 ## How It Works
 
 ```
-User → Web Browser → Portainer UI
-                         ↓
+User â†’ Web Browser â†’ Portainer UI
+                         â†“
                    Docker Socket
-                         ↓
+                         â†“
                    Docker Engine
-                         ↓
+                         â†“
               All Docker Resources
          (Containers, Images, Networks, Volumes)
 ```
@@ -76,7 +76,7 @@ Portainer consists of:
 
 ```
 /opt/stacks/infrastructure/portainer/
-└── data/          # Portainer database and config (auto-created)
+â””â”€â”€ data/          # Portainer database and config (auto-created)
 ```
 
 ### Initial Setup
@@ -180,7 +180,7 @@ portainer:
 ### Container Management
 
 **View Containers:**
-- Home → Containers
+- Home â†’ Containers
 - See all containers with status
 - Quick actions: start, stop, restart, remove
 
@@ -202,7 +202,7 @@ portainer:
 ### Stack Management
 
 **Deploy Stack:**
-1. Stacks → Add Stack
+1. Stacks â†’ Add Stack
 2. Name your stack
 3. Choose method:
    - Web editor (paste compose)
@@ -228,9 +228,9 @@ portainer:
 
 **Common Operations:**
 ```
-Pull Image: Images → Pull → Enter image:tag
-Remove Image: Images → Select → Remove
-Build Image: Images → Build → Upload Dockerfile
+Pull Image: Images â†’ Pull â†’ Enter image:tag
+Remove Image: Images â†’ Select â†’ Remove
+Build Image: Images â†’ Build â†’ Upload Dockerfile
 ```
 
 ### Network Management
@@ -242,7 +242,7 @@ Build Image: Images → Build → Upload Dockerfile
 - Subnet information
 
 **Create Network:**
-1. Networks → Add Network
+1. Networks â†’ Add Network
 2. Name and driver (bridge, overlay)
 3. Configure subnet/gateway
 4. Attach containers
@@ -279,7 +279,7 @@ Build Image: Images → Build → Upload Dockerfile
 ### User Management
 
 **Create Users:**
-1. Users → Add User
+1. Users â†’ Add User
 2. Username and password
 3. Assign role
 4. Set team membership (if teams exist)
@@ -293,7 +293,7 @@ Build Image: Images → Build → Upload Dockerfile
 ### Team Collaboration
 
 **Create Team:**
-1. Teams → Add Team
+1. Teams â†’ Add Team
 2. Name team
 3. Add members
 4. Assign resource access
@@ -306,7 +306,7 @@ Build Image: Images → Build → Upload Dockerfile
 ### Registry Management
 
 **Add Private Registry:**
-1. Registries → Add Registry
+1. Registries â†’ Add Registry
 2. Choose type (Docker Hub, GitLab, custom)
 3. Enter credentials
 4. Test connection
@@ -334,7 +334,7 @@ curl -X POST https://portainer.domain.com/api/webhooks/abc123
 ### Multiple Environments
 
 **Add Remote Docker Host:**
-1. Environments → Add Environment
+1. Environments â†’ Add Environment
 2. Choose "Docker" or "Agent"
 3. Enter connection details
 4. Test and save
@@ -353,7 +353,7 @@ portainer-agent:
 ### Custom Templates
 
 **Create Template:**
-1. App Templates → Custom Templates
+1. App Templates â†’ Custom Templates
 2. Add template
 3. Define compose configuration
 4. Set categories and logo
@@ -409,7 +409,7 @@ docker compose up -d portainer
 # It doesn't automatically detect all stacks like Dockge
 
 # Import existing stacks:
-# Stacks → Add Stack → Web Editor → Paste compose content
+# Stacks â†’ Add Stack â†’ Web Editor â†’ Paste compose content
 ```
 
 ### Container Terminal Not Working
@@ -422,7 +422,7 @@ docker exec container-name which bash
 docker logs portainer | grep console
 
 # Try different shell
-# In Portainer: Console → Command → /bin/sh
+# In Portainer: Console â†’ Command â†’ /bin/sh
 ```
 
 ### High Memory Usage
@@ -508,14 +508,14 @@ docker compose up -d portainer
 ### Quick Container Recreate
 
 To update a container with new image:
-1. Containers → Select container
+1. Containers â†’ Select container
 2. Click "Recreate"
 3. Check "Pull latest image"
 4. Click "Recreate"
 
 ### Volume Backup
 
-1. Volumes → Select volume
+1. Volumes â†’ Select volume
 2. Export/Backup
 3. Download tar archive
 4. Store safely
@@ -525,13 +525,13 @@ To update a container with new image:
 Export from one host, import to another:
 1. Select stack
 2. Copy compose content
-3. On new host: Add Stack → Paste
+3. On new host: Add Stack â†’ Paste
 4. Deploy
 
 ### Environment Variables
 
 Set globally for all stacks:
-1. Stacks → Select stack → Editor
+1. Stacks â†’ Select stack â†’ Editor
 2. Environment variables section
 3. Add key=value pairs
 4. Update stack
@@ -561,3 +561,4 @@ Keep both running - they serve different purposes and complement each other well
 - Excellent for multi-user scenarios
 - Always protect with Authelia
 - Regular backups of `/data` volume
+

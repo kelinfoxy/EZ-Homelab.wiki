@@ -1,4 +1,4 @@
-# GitLab - DevOps Platform
+﻿# GitLab - DevOps Platform
 
 ## Table of Contents
 - [Overview](#overview)
@@ -131,3 +131,4 @@ GitLab is your complete DevOps platform offering:
 - Update carefully (read changelogs)
 
 GitLab provides enterprise DevOps at home!
+

@@ -1,4 +1,4 @@
-# Mylar3 - Comic Book Management
+﻿# Mylar3 - Comic Book Management
 
 ## Table of Contents
 - [Overview](#overview)
@@ -118,7 +118,7 @@ mylar3:
    - Search providers: Add torrent indexers
 
 4. **Download Client:**
-   - Settings → Download Settings → qBittorrent
+   - Settings â†’ Download Settings â†’ qBittorrent
    - Host: `gluetun`
    - Port: `8080`
    - Username/Password
@@ -127,7 +127,7 @@ mylar3:
 5. **Comic Vine API:**
    - Register at comicvine.gamespot.com
    - Get API key
-   - Settings → Comic Vine API key
+   - Settings â†’ Comic Vine API key
 
 6. **Add Series:**
    - Search for comic series
@@ -188,3 +188,4 @@ Mylar3 is the comic book automation tool offering:
 - Story arcs tracked separately
 
 Mylar3 automates your entire comic book collection!
+

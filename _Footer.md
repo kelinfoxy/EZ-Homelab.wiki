@@ -1,27 +1,27 @@
-# EZ-Homelab Wiki Footer
+﻿# EZ-Homelab Wiki Footer
 
-## 📖 Quick Links
-- [[Home]] | [[Getting Started Guide]] | [[Services Overview]]
-- [[Quick Reference]] | [[Troubleshooting]] | [[AI Management Guide]]
+## ðŸ“– Quick Links
+- [[Home]] | [[Getting-Started-Guide]] | [[Services-Overview]]
+- [[Quick-Reference]] | [[troubleshooting/COMMON-ISSUES]] | [[AI-Management-Guide]]
 
-## 🆘 Need Help?
+## ðŸ†˜ Need Help?
 - **Issues**: [GitHub Issues](https://github.com/kelinfoxy/EZ-Homelab/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/kelinfoxy/EZ-Homelab/discussions)
 - **Documentation**: This wiki is the primary source of truth
 
-## 📊 Project Status
+## ðŸ“Š Project Status
 - **Version**: 1.0.0 (Production Ready)
 - **Services**: 70+ services across 10 categories
 - **Architecture**: File-based, AI-manageable
 - **Management**: Dockge web UI
 - **Security**: Authelia SSO with VPN routing
 
-## � AI & Development
-- [[AI Management Guide]] - AI-assisted development
-- [[Copilot Instructions]] - AI assistant configuration
-- [[Docker Guidelines]] - Development best practices
+## ï¿½ AI & Development
+- [[AI-Management-Guide]] - AI-assisted development
+- [[Copilot-Instructions]] - AI assistant configuration
+- [[Docker-Guidelines]] - Development best practices
 
-## 📜 License
+## ðŸ“œ License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/kelinfoxy/EZ-Homelab/blob/main/LICENSE) file for details.
 
 ---

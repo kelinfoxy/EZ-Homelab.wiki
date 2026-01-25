@@ -1,4 +1,4 @@
-# AI-Homelab Resource Limits Template
+﻿# AI-Homelab Resource Limits Template
 # Modern deploy.resources configuration for Docker Compose
 # Based on researched typical usage patterns for homelab services
 # These are conservative defaults - monitor and adjust as needed

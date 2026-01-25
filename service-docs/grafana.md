@@ -1,4 +1,4 @@
-# Grafana - Metrics Visualization
+﻿# Grafana - Metrics Visualization
 
 ## Table of Contents
 - [Overview](#overview)
@@ -126,13 +126,13 @@ grafana:
    - Set new password
 
 4. **Add Prometheus Data Source:**
-   - Configuration (gear) → Data Sources → Add
+   - Configuration (gear) â†’ Data Sources â†’ Add
    - Type: Prometheus
    - URL: `http://prometheus:9090`
    - Save & Test
 
 5. **Import Dashboard:**
-   - Dashboards (squares) → Import
+   - Dashboards (squares) â†’ Import
    - Enter dashboard ID (e.g., 1860)
    - Select Prometheus data source
    - Import
@@ -145,7 +145,7 @@ grafana:
    - **893:** Docker Metrics
 
 7. **Create Custom Dashboard:**
-   - Dashboards → New Dashboard
+   - Dashboards â†’ New Dashboard
    - Add Panel
    - Select visualization
    - Write PromQL query
@@ -192,3 +192,4 @@ Grafana is your visualization platform offering:
 - Export dashboards as JSON backup
 
 Grafana turns metrics into beautiful insights!
+

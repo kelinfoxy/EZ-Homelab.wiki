@@ -1,4 +1,4 @@
-# Mosquitto - MQTT Broker
+﻿# Mosquitto - MQTT Broker
 
 ## Table of Contents
 - [Overview](#overview)
@@ -136,3 +136,4 @@ Mosquitto is the MQTT message broker providing:
 - Authentication required
 
 Mosquitto is the messaging backbone of your smart home!
+

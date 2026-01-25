@@ -1,4 +1,4 @@
-# Comprehensive Backup Guide: Restic + Backrest
+﻿# Comprehensive Backup Guide: Restic + Backrest
 
 This guide covers your configured setup with **Restic** (the backup engine) and **Backrest** (the web UI for managing Restic). It includes current info (as of January 2026), configurations, examples, and best practices. Your setup backs up Docker volumes, service configs, and databases with automated stop/start hooks.
 

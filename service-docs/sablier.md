@@ -1,4 +1,4 @@
-# Sablier - Lazy Loading Service
+﻿# Sablier - Lazy Loading Service
 
 ## Table of Contents
 - [Overview](#overview)
@@ -47,8 +47,8 @@ Sablier is a lightweight service that enables lazy loading for Docker containers
 ## How It Works
 
 ```
-User Request → Traefik → Sablier Check → Container Start → Health Check → Forward Traffic
-                                      ↓
+User Request â†’ Traefik â†’ Sablier Check â†’ Container Start â†’ Health Check â†’ Forward Traffic
+                                      â†“
                                Container Stop (after timeout)
 ```
 

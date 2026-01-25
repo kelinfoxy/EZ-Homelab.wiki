@@ -1,4 +1,4 @@
-# Zigbee2MQTT - Zigbee Bridge
+﻿# Zigbee2MQTT - Zigbee Bridge
 
 ## Table of Contents
 - [Overview](#overview)
@@ -160,3 +160,4 @@ Zigbee2MQTT bridges Zigbee devices to Home Assistant via MQTT, enabling local co
 - Routers extend network (powered devices)
 
 Zigbee2MQTT liberates your Zigbee devices from proprietary hubs!
+

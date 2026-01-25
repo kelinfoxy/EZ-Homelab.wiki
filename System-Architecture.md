@@ -1,4 +1,4 @@
-# System Architecture
+﻿# System Architecture
 
 ## Overview
 
@@ -20,20 +20,20 @@ The EZ-Homelab implements a **layered, production-ready architecture** designed 
 
 ### 3. **Layered Architecture**
 ```
-┌─────────────────┐
-│   Dashboards    │  ← User Interface Layer
-│ (Homepage, UI)  │
-└─────────────────┘
-        │
-┌─────────────────┐
-│ Infrastructure  │  ← Management Layer
-│ (Dockge, Auth)  │
-└─────────────────┘
-        │
-┌─────────────────┐
-│    Core Stack   │  ← Foundation Layer
-│ (DNS, Proxy, VPN)│
-└─────────────────┘
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚   Dashboards    â”‚  â† User Interface Layer
+â”‚ (Homepage, UI)  â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+        â”‚
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚ Infrastructure  â”‚  â† Management Layer
+â”‚ (Dockge, Auth)  â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+        â”‚
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚    Core Stack   â”‚  â† Foundation Layer
+â”‚ (DNS, Proxy, VPN)â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 ## Component Architecture

@@ -1,4 +1,4 @@
-# Alertmanager - Alert Routing
+﻿# Alertmanager - Alert Routing
 
 ## Table of Contents
 - [Overview](#overview)
@@ -207,3 +207,4 @@ Alertmanager routes alerts from Prometheus offering:
 - Monitor alertmanager itself
 
 Alertmanager manages your alerts intelligently!
+

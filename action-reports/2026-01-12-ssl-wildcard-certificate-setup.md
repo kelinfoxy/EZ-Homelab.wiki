@@ -1,7 +1,7 @@
-# Action Report: SSL Wildcard Certificate Setup
+﻿# Action Report: SSL Wildcard Certificate Setup
 
 **Date:** January 12, 2026  
-**Status:** ✅ Completed Successfully  
+**Status:** âœ… Completed Successfully  
 **Impact:** All homelab services now have valid Let's Encrypt SSL certificates
 
 ---
@@ -23,7 +23,7 @@ Services were showing "not secure" warnings in browsers despite Traefik being co
 - **Example:** 
   - Service A creates: `_acme-challenge.kelin-hass.duckdns.org` = "token1"
   - Service B overwrites: `_acme-challenge.kelin-hass.duckdns.org` = "token2"
-  - Let's Encrypt validates Service A but finds "token2" → validation fails
+  - Let's Encrypt validates Service A but finds "token2" â†’ validation fails
 - **DuckDNS Limitation:** Can only maintain ONE TXT record per domain
 
 ### 3. **Authelia Configuration Error**
@@ -145,7 +145,7 @@ cd /opt/stacks/core && docker compose up -d
 **Removed:**
 ```yaml
 environment:
-  - AUTHELIA_NOTIFIER_SMTP_PASSWORD=${SMTP_PASSWORD}  # ❌ Removed
+  - AUTHELIA_NOTIFIER_SMTP_PASSWORD=${SMTP_PASSWORD}  # âŒ Removed
 ```
 
 **Command:**
@@ -182,7 +182,7 @@ cd /opt/stacks/infrastructure && docker compose -f infrastructure.yml up -d
 
 ## Results
 
-### Certificate Obtained Successfully ✅
+### Certificate Obtained Successfully âœ…
 
 **acme.json Contents:**
 ```json
@@ -223,40 +223,40 @@ All services running with valid SSL certificates:
 
 | Service | Status | URL | Certificate |
 |---------|--------|-----|-------------|
-| Traefik | ✅ Up | https://traefik.kelin-hass.duckdns.org | Valid |
-| Authelia | ✅ Up | https://auth.kelin-hass.duckdns.org | Valid |
-| Dockge | ✅ Up | https://dockge.kelin-hass.duckdns.org | Valid |
-| Dozzle | ✅ Up | https://dozzle.kelin-hass.duckdns.org | Valid |
-| Glances | ✅ Up | https://glances.kelin-hass.duckdns.org | Valid |
-| Pi-hole | ✅ Up | https://pihole.kelin-hass.duckdns.org | Valid |
+| Traefik | âœ… Up | https://traefik.kelin-hass.duckdns.org | Valid |
+| Authelia | âœ… Up | https://auth.kelin-hass.duckdns.org | Valid |
+| Dockge | âœ… Up | https://dockge.kelin-hass.duckdns.org | Valid |
+| Dozzle | âœ… Up | https://dozzle.kelin-hass.duckdns.org | Valid |
+| Glances | âœ… Up | https://glances.kelin-hass.duckdns.org | Valid |
+| Pi-hole | âœ… Up | https://pihole.kelin-hass.duckdns.org | Valid |
 
 ## Best Practices & Prevention
 
-### 1. ✅ Use Wildcard Certificates with DuckDNS
+### 1. âœ… Use Wildcard Certificates with DuckDNS
 
 **Rule:** Only ONE service should request certificates with DuckDNS DNS challenge
 
 **Configuration:**
 ```yaml
-# ✅ CORRECT: Only Traefik requests wildcard cert
+# âœ… CORRECT: Only Traefik requests wildcard cert
 traefik:
   labels:
     - "traefik.http.routers.traefik.tls.certresolver=letsencrypt"
     - "traefik.http.routers.traefik.tls.domains[0].main=${DOMAIN}"
     - "traefik.http.routers.traefik.tls.domains[0].sans=*.${DOMAIN}"
 
-# ✅ CORRECT: Other services just enable TLS
+# âœ… CORRECT: Other services just enable TLS
 other-service:
   labels:
     - "traefik.http.routers.service.tls=true"  # Uses wildcard automatically
 
-# ❌ WRONG: Multiple services requesting certs
+# âŒ WRONG: Multiple services requesting certs
 other-service:
   labels:
     - "traefik.http.routers.service.tls.certresolver=letsencrypt"  # DON'T DO THIS
 ```
 
-### 2. ✅ DuckDNS DNS Challenge Limitations
+### 2. âœ… DuckDNS DNS Challenge Limitations
 
 **Understand the Constraint:**
 - DuckDNS can only maintain ONE TXT record at `_acme-challenge.kelin-hass.duckdns.org`
@@ -268,7 +268,7 @@ other-service:
 - Route53: Supports multiple TXT records
 - Use HTTP challenge if DNS challenge isn't required
 
-### 3. ✅ Traefik Logging Configuration
+### 3. âœ… Traefik Logging Configuration
 
 **Enable File Logging for Debugging:**
 
@@ -295,7 +295,7 @@ docker exec traefik tail -100 /var/log/traefik/traefik.log | grep -E "error|Unab
 docker exec traefik tail -200 /var/log/traefik/traefik.log | grep "kelin-hass.duckdns.org"
 ```
 
-### 4. ✅ Certificate Troubleshooting Workflow
+### 4. âœ… Certificate Troubleshooting Workflow
 
 **When certificates aren't working:**
 
@@ -316,24 +316,24 @@ dig +short TXT _acme-challenge.kelin-hass.duckdns.org
 docker exec traefik tail -50 /var/log/traefik/traefik.log
 ```
 
-### 5. ✅ Environment Variable Hygiene
+### 5. âœ… Environment Variable Hygiene
 
 **Principle:** Only set environment variables that are actually used
 
 **Example - Authelia:**
 ```yaml
-# ✅ CORRECT: Only variables for configured features
+# âœ… CORRECT: Only variables for configured features
 environment:
   - AUTHELIA_JWT_SECRET=${AUTHELIA_JWT_SECRET}
   - AUTHELIA_SESSION_SECRET=${AUTHELIA_SESSION_SECRET}
   - AUTHELIA_STORAGE_ENCRYPTION_KEY=${AUTHELIA_STORAGE_ENCRYPTION_KEY}
 
-# ❌ WRONG: SMTP variable without SMTP configuration
+# âŒ WRONG: SMTP variable without SMTP configuration
 environment:
   - AUTHELIA_NOTIFIER_SMTP_PASSWORD=${SMTP_PASSWORD}  # Causes crash if SMTP not in config.yml
 ```
 
-### 6. ✅ Docker Compose File Validation
+### 6. âœ… Docker Compose File Validation
 
 **Before deploying:**
 ```bash
@@ -344,7 +344,7 @@ docker compose -f /path/to/file.yml config
 grep -n "^  [a-z]" file.yml  # Networks should have "networks:" header
 ```
 
-### 7. ✅ Certificate Renewal Strategy
+### 7. âœ… Certificate Renewal Strategy
 
 **Automatic Renewal:**
 - Traefik automatically renews certificates 30 days before expiration
@@ -410,10 +410,10 @@ services:
 
 ### Short-term (Next Week)
 
-1. ✅ Monitor certificate auto-renewal (should happen automatically)
-2. ✅ Test browser access from different devices to verify SSL
-3. ✅ Update homelab documentation with wildcard certificate pattern
-4. ⚠️ Consider adding certificate monitoring alerts
+1. âœ… Monitor certificate auto-renewal (should happen automatically)
+2. âœ… Test browser access from different devices to verify SSL
+3. âœ… Update homelab documentation with wildcard certificate pattern
+4. âš ï¸ Consider adding certificate monitoring alerts
 
 ### Medium-term (Next Month)
 
@@ -476,5 +476,6 @@ done
 
 Successfully implemented wildcard SSL certificate for all homelab services using Let's Encrypt DNS challenge via DuckDNS. Key success factor was recognizing DuckDNS's limitation of one TXT record at a time and configuring Traefik to request a single wildcard certificate instead of individual certificates per service. All services now accessible via HTTPS with valid certificates.
 
-**Status:** ✅ Production Ready  
+**Status:** âœ… Production Ready  
 **Next Review:** 30 days before certificate expiration (March 13, 2026)
+

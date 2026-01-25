@@ -1,4 +1,4 @@
-# Vaultwarden - Password Manager
+﻿# Vaultwarden - Password Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -144,19 +144,19 @@ vaultwarden:
 
 5. **Setup Browser Extension:**
    - Install Bitwarden extension
-   - Settings → Server URL → Custom
+   - Settings â†’ Server URL â†’ Custom
    - `https://vaultwarden.yourdomain.com`
    - Log in with your account
 
 6. **Setup Mobile Apps:**
    - Download Bitwarden app
    - Before login, tap settings gear
-   - Server URL → Custom
+   - Server URL â†’ Custom
    - `https://vaultwarden.yourdomain.com`
    - Log in
 
 7. **Enable 2FA (Recommended):**
-   - Web Vault → Settings → Two-step Login
+   - Web Vault â†’ Settings â†’ Two-step Login
    - Authenticator App (Free) or
    - Duo, YubiKey, Email (all free in Vaultwarden)
    - Scan QR code with authenticator
@@ -253,3 +253,4 @@ Vaultwarden is your self-hosted password manager offering:
 - HTTPS required for apps
 
 Vaultwarden gives you control of your passwords!
+

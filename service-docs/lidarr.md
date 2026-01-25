@@ -1,4 +1,4 @@
-# Lidarr - Music Automation
+﻿# Lidarr - Music Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,20 +55,20 @@ Lidarr is a music collection manager for Usenet and BitTorrent users. It's the m
 
 ```
 New Album Release (Artist Monitored)
-          ↓
+          â†“
 Lidarr Checks RSS Feeds (Prowlarr)
-          ↓
+          â†“
 Evaluates Releases (Quality, Format)
-          ↓
+          â†“
 Sends to qBittorrent (via Gluetun VPN)
-          ↓
+          â†“
 Download Completes
-          ↓
+          â†“
 Lidarr Imports & Tags
-          ↓
+          â†“
 Library Updated
 (/mnt/media/music/)
-          ↓
+          â†“
 Plex/Jellyfin/Subsonic Access
 ```
 
@@ -175,17 +175,17 @@ lidarr:
    - Domain: `https://lidarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Media Management
-   - Settings → Profiles
-   - Settings → Indexers (via Prowlarr)
-   - Settings → Download Clients
+   - Settings â†’ Media Management
+   - Settings â†’ Profiles
+   - Settings â†’ Indexers (via Prowlarr)
+   - Settings â†’ Download Clients
 
 ### Media Management Settings
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 
-1. **Rename Tracks:** ✓ Enable
-2. **Replace Illegal Characters:** ✓ Enable
+1. **Rename Tracks:** âœ“ Enable
+2. **Replace Illegal Characters:** âœ“ Enable
 
 3. **Standard Track Format:**
    ```
@@ -207,23 +207,23 @@ lidarr:
    - Add: `/music`
 
 **File Management:**
-- ✓ Unmonitor Deleted Tracks
-- ✓ Use Hardlinks instead of Copy
+- âœ“ Unmonitor Deleted Tracks
+- âœ“ Use Hardlinks instead of Copy
 - Minimum Free Space: 100 MB
-- ✓ Import Extra Files: Artwork (cover.jpg, folder.jpg)
+- âœ“ Import Extra Files: Artwork (cover.jpg, folder.jpg)
 
 ### Metadata Profiles
 
-**Settings → Profiles → Metadata Profiles:**
+**Settings â†’ Profiles â†’ Metadata Profiles:**
 
 **Standard Profile:**
-- Albums: ✓
-- EPs: ✓ (optional)
-- Singles: ✗ (usually skip)
-- Live: ✗ (optional)
-- Compilation: ✗ (optional)
-- Remix: ✗ (optional)
-- Soundtrack: ✗ (optional)
+- Albums: âœ“
+- EPs: âœ“ (optional)
+- Singles: âœ— (usually skip)
+- Live: âœ— (optional)
+- Compilation: âœ— (optional)
+- Remix: âœ— (optional)
+- Soundtrack: âœ— (optional)
 
 **Complete Discography Profile:**
 - Enable all types
@@ -231,11 +231,11 @@ lidarr:
 
 ### Quality Profiles
 
-**Settings → Profiles → Quality Profiles:**
+**Settings â†’ Profiles â†’ Quality Profiles:**
 
 **FLAC (Lossless) Profile:**
 1. Name: "Lossless"
-2. Upgrades Allowed: ✓
+2. Upgrades Allowed: âœ“
 3. Upgrade Until: FLAC
 4. Qualities (in order):
    - FLAC
@@ -256,7 +256,7 @@ lidarr:
 
 ### Download Client Setup
 
-**Settings → Download Clients → Add → qBittorrent:**
+**Settings â†’ Download Clients â†’ Add â†’ qBittorrent:**
 
 1. **Name:** qBittorrent
 2. **Host:** `gluetun`
@@ -264,17 +264,17 @@ lidarr:
 4. **Username:** `admin`
 5. **Password:** Your password
 6. **Category:** `music-lidarr`
-7. **Test → Save**
+7. **Test â†’ Save**
 
 ### Indexer Setup (via Prowlarr)
 
 **Prowlarr Integration:**
-- Prowlarr → Settings → Apps → Add Lidarr
+- Prowlarr â†’ Settings â†’ Apps â†’ Add Lidarr
 - Sync Categories: Audio/MP3, Audio/Lossless, Audio/Other
 - Auto-syncs indexers
 
 **Verify:**
-- Settings → Indexers
+- Settings â†’ Indexers
 - Should see synced indexers from Prowlarr
 
 ### Adding Your First Artist
@@ -287,14 +287,14 @@ lidarr:
    - Monitor: All Albums (or Future Albums)
    - Metadata Profile: Standard
    - Quality Profile: Lossless
-   - ✓ Search for missing albums
+   - âœ“ Search for missing albums
 5. **Add Artist**
 
 ## Advanced Topics
 
 ### Quality Definitions
 
-**Settings → Quality → Quality Definitions:**
+**Settings â†’ Quality â†’ Quality Definitions:**
 
 Adjust bitrate ranges:
 
@@ -312,7 +312,7 @@ Adjust bitrate ranges:
 
 ### Release Profiles
 
-**Settings → Profiles → Release Profiles:**
+**Settings â†’ Profiles â†’ Release Profiles:**
 
 **Preferred Sources:**
 - Must Contain: `WEB|CD|FLAC`
@@ -325,7 +325,7 @@ Adjust bitrate ranges:
 
 ### Import Lists
 
-**Settings → Import Lists:**
+**Settings â†’ Import Lists:**
 
 **Spotify Integration:** (if available)
 - Import playlists
@@ -341,7 +341,7 @@ Adjust bitrate ranges:
 
 ### Notifications
 
-**Settings → Connect:**
+**Settings â†’ Connect:**
 
 Popular notifications:
 - **Plex:** Update library on import
@@ -352,17 +352,17 @@ Popular notifications:
 - **Custom Webhook:** External services
 
 **Example: Plex**
-1. Add → Plex Media Server
+1. Add â†’ Plex Media Server
 2. Host: `plex`
 3. Port: `32400`
 4. Auth Token: From Plex
 5. Triggers: On Import, On Upgrade
-6. Update Library: ✓
-7. Test → Save
+6. Update Library: âœ“
+7. Test â†’ Save
 
 ### Custom Scripts
 
-**Settings → Connect → Custom Script:**
+**Settings â†’ Connect â†’ Custom Script:**
 
 Run scripts on events:
 - On Download
@@ -372,7 +372,7 @@ Run scripts on events:
 - On Retag
 
 **Use Cases:**
-- Convert formats (FLAC → MP3 for mobile)
+- Convert formats (FLAC â†’ MP3 for mobile)
 - Sync to music player
 - Update external database
 - Backup to cloud
@@ -381,14 +381,14 @@ Run scripts on events:
 
 **Automatic tag updates:**
 
-**Settings → Media Management → Retagging:**
-- ✓ Write tags to audio files
+**Settings â†’ Media Management â†’ Retagging:**
+- âœ“ Write tags to audio files
 - Tag separator: `;` or `/`
 - Standard tags: Artist, Album, Track, Year
 - Additional tags: Genre, Comment, AlbumArtist
 
 **Manual Retag:**
-- Select album → Retag
+- Select album â†’ Retag
 - Updates all file tags with correct metadata
 
 ### Multiple Instances
@@ -419,13 +419,13 @@ lidarr-lossless:
 
 ```bash
 # Check indexers
-# Settings → Indexers → Test All
+# Settings â†’ Indexers â†’ Test All
 
 # Check Prowlarr sync
 docker logs prowlarr | grep lidarr
 
 # Manual search
-# Artist → Album → Manual Search
+# Artist â†’ Album â†’ Manual Search
 
 # Common issues:
 # - No indexers with music categories
@@ -463,10 +463,10 @@ docker logs lidarr | grep -i import
 ```bash
 # Search by MusicBrainz ID for accuracy
 # Find MusicBrainz ID on musicbrainz.org
-# Add New → Search: mbid:XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+# Add New â†’ Search: mbid:XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
 
 # Edit artist
-# Library → Select Artist → Edit
+# Library â†’ Select Artist â†’ Edit
 # Search for correct match
 
 # Check MusicBrainz link
@@ -477,10 +477,10 @@ docker logs lidarr | grep -i import
 
 ```bash
 # Check tagging settings
-# Settings → Media Management → Retagging
+# Settings â†’ Media Management â†’ Retagging
 
 # Manual retag
-# Select album → Retag
+# Select album â†’ Retag
 
 # Check file tags
 docker exec lidarr exiftool /music/Artist/Album/track.flac
@@ -511,7 +511,7 @@ docker start lidarr
 
 ### RSS Sync Interval
 
-**Settings → Indexers → Options:**
+**Settings â†’ Indexers â†’ Options:**
 - RSS Sync Interval: 60 minutes
 - Music releases less frequently
 
@@ -525,21 +525,21 @@ docker stop lidarr
 sqlite3 /opt/stacks/media-management/lidarr/config/lidarr.db "VACUUM;"
 
 # Clear old history
-# Settings → General → History Cleanup: 30 days
+# Settings â†’ General â†’ History Cleanup: 30 days
 
 docker start lidarr
 ```
 
 ### Scan Optimization
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 - Analyze audio files: No (if not needed)
 - Rescan folder after refresh: Only if changed
 
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required
 
 2. **API Key Security:**
@@ -632,3 +632,4 @@ Lidarr is the music automation tool offering:
 - Keep API key secure
 
 Lidarr completes your media automation stack with music management!
+

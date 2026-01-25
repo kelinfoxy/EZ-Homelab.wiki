@@ -1,4 +1,4 @@
-# Gluetun - VPN Client Container
+﻿# Gluetun - VPN Client Container
 
 ## Table of Contents
 - [Overview](#overview)
@@ -50,12 +50,12 @@ Gluetun is a lightweight VPN client container that provides VPN connectivity to 
 ## How It Works
 
 ```
-Internet → VPN Server (Surfshark) → Gluetun Container
-                                         ↓
+Internet â†’ VPN Server (Surfshark) â†’ Gluetun Container
+                                         â†“
                                     Shared Network
-                                         ↓
-                            ┌────────────┴────────────┐
-                            ↓                         ↓
+                                         â†“
+                            â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+                            â†“                         â†“
                       qBittorrent                 Prowlarr
                   (network: gluetun)          (network: gluetun)
 ```
@@ -87,7 +87,7 @@ qbittorrent:
 
 ```
 /opt/stacks/core/gluetun/
-└── (No persistent config needed - all via environment variables)
+â””â”€â”€ (No persistent config needed - all via environment variables)
 ```
 
 ### Environment Variables
@@ -119,12 +119,12 @@ HEALTH_SUCCESS_WAIT_DURATION=5m
 
 1. **Get Surfshark Account:**
    - Sign up at https://surfshark.com
-   - Go to Manual Setup → OpenVPN/Wireguard
+   - Go to Manual Setup â†’ OpenVPN/Wireguard
    - Copy service credentials (NOT your login credentials)
 
 2. **Generate Service Credentials:**
    ```
-   Dashboard → Manual Setup → Credentials
+   Dashboard â†’ Manual Setup â†’ Credentials
    Username: random-string
    Password: random-string
    ```
@@ -347,7 +347,7 @@ curl http://localhost:8000/v1/openvpn/portforwarded
 
 **Use in qBittorrent:**
 1. Get port from Gluetun logs: `Port forwarded is 12345`
-2. In qBittorrent Settings → Connection → Listening Port → Set to `12345`
+2. In qBittorrent Settings â†’ Connection â†’ Listening Port â†’ Set to `12345`
 
 ### Multiple VPN Connections
 
@@ -574,3 +574,4 @@ By routing only specific containers through the VPN, you maintain:
 - Automatic failover protection
 
 Remember: Always verify your VPN is working correctly by checking your public IP from containers using Gluetun's network. The IP should match your VPN provider's IP, not your home IP.
+

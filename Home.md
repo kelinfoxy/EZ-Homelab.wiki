@@ -8,11 +8,11 @@ Deploy a secure homelab in Minutes!
 [![Traefik](https://img.shields.io/badge/Traefik-24.0.0-24A1C6)](https://traefik.io)
 [![Authelia](https://img.shields.io/badge/Authelia-4.38.0-113155)](https://www.authelia.com)
 
-## 📖 Wiki Overview
+## Ã°Å¸â€œâ€“ Wiki Overview
 
 This wiki serves as the **single source of truth** for the EZ-Homelab project, containing all documentation, guides, and reference materials needed to deploy and manage your homelab infrastructure.
 
-### 🎯 Key Features
+### Ã°Å¸Å½Â¯ Key Features
 
 - **Production-Ready**: Automated SSL, SSO authentication, and VPN routing
 - **AI-Manageable**: File-based architecture designed for AI assistance
@@ -20,7 +20,7 @@ This wiki serves as the **single source of truth** for the EZ-Homelab project, c
 - **Secure by Default**: Authelia SSO protection with bypass options
 - **Easy Management**: Dockge web UI for visual stack management
 
-### 🏗️ Architecture Overview
+### Ã°Å¸Ââ€”Ã¯Â¸Â Architecture Overview
 
 The EZ-Homelab uses a layered architecture:
 
@@ -42,7 +42,7 @@ The EZ-Homelab uses a layered architecture:
    - Wikis: DokuWiki, BookStack, MediaWiki platforms
    - Utilities: Backup, security, and development tools
 
-## 🚀 Quick Start
+## Ã°Å¸Å¡â‚¬ Quick Start
 
 ### Prerequisites
 - Fresh Debian/Ubuntu server (or existing system)
@@ -64,74 +64,74 @@ sudo ./scripts/ez-homelab.sh
 - **Homepage**: `https://homepage.yourdomain.duckdns.org` (service dashboard)
 - **Authelia**: `https://auth.yourdomain.duckdns.org` (SSO login)
 
-## 📚 Documentation Structure
+## Ã°Å¸â€œÅ¡ Documentation Structure
 
-### 🏁 Getting Started
-- [[Getting Started Guide]] - Complete setup and deployment
-- [[Environment Configuration]] - Required settings and tokens
-- [[Automated Setup]] - One-click deployment process
-- [[Manual Setup]] - Step-by-step manual installation
-- [[Post-Setup Guide]] - What to do after deployment
+### Ã°Å¸ÂÂ Getting Started
+- [[Getting-Started-Guide]] - Complete setup and deployment
+- [[Environment-Configuration]] - Required settings and tokens
+- [[Automated-Setup]] - One-click deployment process
+- [[Manual-Setup]] - Step-by-step manual installation
+- [[Post-Setup-Guide]] - What to do after deployment
 
-### 🏗️ Architecture & Design
-- [[System Architecture]] - High-level component overview
-- [[System Architecture#Network Architecture]] - Service communication patterns
-- [[System Architecture#Security Model]] - Authentication and access control
-- [[System Architecture#Storage Strategy]] - Data persistence and organization
-- [[Docker Guidelines]] - Service management patterns
+### Ã°Å¸Ââ€”Ã¯Â¸Â Architecture & Design
+- [[System-Architecture]] - High-level component overview
+- [Network Architecture](System-Architecture#Network-Architecture) - Service communication patterns
+- [Security Model](System-Architecture#Security-Model) - Authentication and access control
+- [Storage Strategy](System-Architecture#Storage-Strategy) - Data persistence and organization
+- [[Docker-Guidelines]] - Service management patterns
 
-### 💾 Backup & Recovery
-- [[Backup Strategy]] - Restic + Backrest comprehensive guide
+### Ã°Å¸â€™Â¾ Backup & Recovery
+- [[Backup-Strategy]] - Restic + Backrest comprehensive guide
 
-### 📦 Services & Stacks
-- [[Services Overview]] - All 70+ available services across 12 stacks
-- [[Core Infrastructure]] - Essential services (deploy first)
-- [[Infrastructure Services]] - Management and monitoring
-- [[Service Documentation]] - Individual service guides
+### Ã°Å¸â€œÂ¦ Services & Stacks
+- [[Services-Overview]] - All 70+ available services across 12 stacks
+- [[Core-Infrastructure]] - Essential services (deploy first)
+- [[Infrastructure-Services]] - Management and monitoring
+- [[Service-Documentation]] - Individual service guides
 
-### 🛠️ Operations & Management
-- [[Quick Reference]] - Command cheat sheet
-- [[Ports in Use]] - Complete port mapping reference
-- [[Troubleshooting]] - Common issues and solutions
-- [[SSL Certificates]] - HTTPS and certificate management
-- [[Proxying External Hosts]] - Connect non-Docker services
-- [[Resource Limits Template]] - Performance optimization
+### Ã°Å¸â€ºÂ Ã¯Â¸Â Operations & Management
+- [[Quick-Reference]] - Command cheat sheet
+- [[Ports-in-Use]] - Complete port mapping reference
+- [[troubleshooting/COMMON-ISSUES]] - Common issues and solutions
+- [[SSL-Certificates]] - HTTPS and certificate management
+- [[Proxying-External-Hosts]] - Connect non-Docker services
+- [[Resource-Limits-Template]] - Performance optimization
 
-### 🤖 AI & Automation
-- [[AI Management Guide]] - Using AI for homelab management
-- [[Copilot Instructions]] - AI assistant configuration
-- [[AI VS Code Setup]] - Development environment
-- [[AI Management Prompts]] - Sample AI interactions
+### Ã°Å¸Â¤â€“ AI & Automation
+- [[AI-Management-Guide]] - Using AI for homelab management
+- [[Copilot-Instructions]] - AI assistant configuration
+- [[AI-VS-Code-Setup]] - Development environment
+- [[AI-Management-Prompts]] - Sample AI interactions
 
-### 📋 Reference Materials
-- [[Service Documentation]] - Individual service guides
-- [[Quick Reference]] - Command cheat sheet
-- [[Resource Limits Template]] - Performance optimization
+### Ã°Å¸â€œâ€¹ Reference Materials
+- [[Service-Documentation]] - Individual service guides
+- [[Quick-Reference]] - Command cheat sheet
+- [[Resource-Limits-Template]] - Performance optimization
 
-## 🔧 Development & Contribution
+## Ã°Å¸â€Â§ Development & Contribution
 
 ### For Contributors
-- [[Copilot Instructions]] - AI assistant configuration
-- [[AI Management Guide]] - Development best practices
+- [[Copilot-Instructions]] - AI assistant configuration
+- [[AI-Management-Guide]] - Development best practices
 
 ### Repository Structure
 ```
 EZ-Homelab/
-├── docs/                    # Documentation
-├── docker-compose/          # Service definitions
-├── config-templates/        # Configuration templates
-├── scripts/                 # Deployment scripts
-├── .github/                 # GitHub configuration
-└── wiki/                    # This wiki (source of truth)
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docs/                    # Documentation
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docker-compose/          # Service definitions
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ config-templates/        # Configuration templates
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ scripts/                 # Deployment scripts
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ .github/                 # GitHub configuration
+Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ wiki/                    # This wiki (source of truth)
 ```
 
-## 📞 Support & Community
+## Ã°Å¸â€œÅ¾ Support & Community
 
 - **Issues**: [GitHub Issues](https://github.com/kelinfoxy/EZ-Homelab/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/kelinfoxy/EZ-Homelab/discussions)
 - **Documentation**: This wiki is the primary source of truth
 
-## 📈 Project Status
+## Ã°Å¸â€œË† Project Status
 
 - **Version**: 1.0.0 (Production Ready)
 - **Services**: 70+ services across 12 stacks

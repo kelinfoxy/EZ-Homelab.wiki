@@ -1,8 +1,8 @@
-# EZ-Homelab Wiki
+﻿# EZ-Homelab Wiki
 
 This directory contains the **complete wiki documentation** for the EZ-Homelab project, serving as the **single source of truth** for all project information.
 
-## 📖 Wiki Structure
+## ðŸ“– Wiki Structure
 
 ### Core Documentation
 - **`Home.md`** - Main wiki page with overview and navigation
@@ -48,18 +48,18 @@ This directory contains the **complete wiki documentation** for the EZ-Homelab p
 - **`On-Demand-Remote-Services.md`** - Lazy loading configuration
 - **`action-reports/`** - Deployment logs and reports
 
-## 🎯 Purpose
+## ðŸŽ¯ Purpose
 
 This wiki serves as the **authoritative source of truth** for the EZ-Homelab project, containing:
 
-- ✅ **Complete Documentation** - All setup guides, configuration options, and troubleshooting
-- ✅ **Service Catalog** - Detailed information for all 50+ available services
-- ✅ **Architecture Guides** - System design, network configuration, and security models
-- ✅ **AI Integration** - Copilot instructions and AI management capabilities
-- ✅ **Operational Guides** - Backup strategies, monitoring, and maintenance
-- ✅ **Reference Materials** - Port mappings, resource limits, and quick references
+- âœ… **Complete Documentation** - All setup guides, configuration options, and troubleshooting
+- âœ… **Service Catalog** - Detailed information for all 50+ available services
+- âœ… **Architecture Guides** - System design, network configuration, and security models
+- âœ… **AI Integration** - Copilot instructions and AI management capabilities
+- âœ… **Operational Guides** - Backup strategies, monitoring, and maintenance
+- âœ… **Reference Materials** - Port mappings, resource limits, and quick references
 
-## 📋 Wiki Standards
+## ðŸ“‹ Wiki Standards
 
 ### Naming Convention
 - Use `Title-Case-With-Dashes.md` for file names
@@ -78,7 +78,7 @@ This wiki serves as the **authoritative source of truth** for the EZ-Homelab pro
 - **Accurate**: Verified configurations and commands
 - **Accessible**: Clear language, logical organization
 
-## 🔄 Synchronization
+## ðŸ”„ Synchronization
 
 This wiki is automatically synchronized with the main documentation in `../docs/` and should be updated whenever:
 
@@ -87,7 +87,7 @@ This wiki is automatically synchronized with the main documentation in `../docs/
 - Documentation is updated
 - New features are implemented
 
-## 📖 Usage
+## ðŸ“– Usage
 
 ### For Users
 - Start with `Home.md` for overview
@@ -107,7 +107,7 @@ This wiki is automatically synchronized with the main documentation in `../docs/
 - Provides context for AI assistance
 - Enables intelligent homelab management
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 When contributing to the wiki:
 
@@ -117,7 +117,7 @@ When contributing to the wiki:
 4. **Verify Accuracy**: Test commands and configurations
 5. **Maintain Standards**: Follow naming and formatting conventions
 
-## 📊 Wiki Statistics
+## ðŸ“Š Wiki Statistics
 
 - **Total Pages**: 25+ main pages
 - **Service Docs**: 50+ individual service guides
@@ -129,7 +129,7 @@ When contributing to the wiki:
 
 *This wiki represents the complete knowledge base for the EZ-Homelab project and serves as the primary reference for all users and contributors.*
 
-### 📦 Services & Stacks
+### ðŸ“¦ Services & Stacks
 
 #### Core Infrastructure (Deploy First)
 Essential services that everything else depends on:
@@ -207,7 +207,7 @@ Services that provide alternatives to the defaults:
 - **[Portainer](service-docs/portainer.md)** - Alternative container management
 - **[Authentik](service-docs/authentik.md)** - Alternative SSO with web UI
 
-### 🛠️ Development & Operations
+### ðŸ› ï¸ Development & Operations
 
 #### Docker & Container Management
 - **[Docker Guidelines](docker-guidelines.md)** - Complete service management guide
@@ -224,7 +224,7 @@ Services that provide alternatives to the defaults:
 - **[Copilot Instructions](.github/copilot-instructions.md)** - AI agent guidelines for this codebase
 - **[AI Management Capabilities](.github/copilot-instructions.md#ai-management-capabilities)** - What the AI can help with
 
-### 📋 Quick References
+### ðŸ“‹ Quick References
 
 #### Commands & Operations
 - **[Quick Reference](quick-reference.md)** - Essential commands and workflows
@@ -237,7 +237,7 @@ Services that provide alternatives to the defaults:
 - **[Traefik Routing](quick-reference.md#traefik-not-routing)** - Route configuration issues
 - **[VPN Problems](quick-reference.md#vpn-not-working-gluetun)** - Gluetun troubleshooting
 
-### 📖 Advanced Topics
+### ðŸ“– Advanced Topics
 
 #### SSL & Certificates
 - **[Wildcard SSL Setup](getting-started.md#notes-about-ssl-certificates-from-letsencrypt-with-duckdns)** - How SSL certificates work
@@ -254,7 +254,7 @@ Services that provide alternatives to the defaults:
 - **[Service Backups](service-docs/backrest.md)** - Database backup solutions
 - **[Configuration Backup](quick-reference.md#backup-commands)** - Config file preservation
 
-### 🔧 Development & Contributing
+### ðŸ”§ Development & Contributing
 
 #### Repository Structure
 - **[File Organization](.github/copilot-instructions.md#file-structure-standards)** - How files are organized
@@ -267,7 +267,7 @@ Services that provide alternatives to the defaults:
 - **[Testing Changes](.github/copilot-instructions.md#testing-changes)** - Validation procedures
 - **[Resource Limits](resource-limits-template.md)** - Performance management
 
-### 📚 Additional Resources
+### ðŸ“š Additional Resources
 
 - **[GitHub Repository](https://github.com/kelinfoxy/EZ-Homelab)** - Source code and issues
 - **[Docker Hub](https://hub.docker.com)** - Container images
@@ -277,15 +277,15 @@ Services that provide alternatives to the defaults:
 
 ---
 
-## 🎯 Quick Navigation
+## ðŸŽ¯ Quick Navigation
 
-**New to EZ-Homelab?** → [Getting Started](getting-started.md)
+**New to EZ-Homelab?** â†’ [Getting Started](getting-started.md)
 
-**Need to add a service?** → [Service Creation Guide](docker-guidelines.md#service-creation-guidelines)
+**Need to add a service?** â†’ [Service Creation Guide](docker-guidelines.md#service-creation-guidelines)
 
-**Having issues?** → [Troubleshooting](quick-reference.md#troubleshooting)
+**Having issues?** â†’ [Troubleshooting](quick-reference.md#troubleshooting)
 
-**Want to contribute?** → [Development Workflow](docker-guidelines.md#service-creation-guidelines)
+**Want to contribute?** â†’ [Development Workflow](docker-guidelines.md#service-creation-guidelines)
 
 ---
 

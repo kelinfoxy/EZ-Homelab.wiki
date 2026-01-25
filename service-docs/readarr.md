@@ -1,4 +1,4 @@
-# Readarr - Book & Audiobook Automation
+﻿# Readarr - Book & Audiobook Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,20 +55,20 @@ Readarr is an ebook and audiobook collection manager for Usenet and BitTorrent u
 
 ```
 New Book Release (Author Monitored)
-          ↓
+          â†“
 Readarr Checks RSS Feeds (Prowlarr)
-          ↓
+          â†“
 Evaluates Releases (Format, Quality)
-          ↓
+          â†“
 Sends to qBittorrent (via Gluetun VPN)
-          ↓
+          â†“
 Download Completes
-          ↓
+          â†“
 Readarr Imports & Organizes
-          ↓
+          â†“
 Library Updated
 (/mnt/media/books/)
-          ↓
+          â†“
 Calibre-Web / Calibre Access
 ```
 
@@ -176,17 +176,17 @@ readarr:
    - Domain: `https://readarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Media Management
-   - Settings → Profiles
-   - Settings → Indexers (via Prowlarr)
-   - Settings → Download Clients
+   - Settings â†’ Media Management
+   - Settings â†’ Profiles
+   - Settings â†’ Indexers (via Prowlarr)
+   - Settings â†’ Download Clients
 
 ### Media Management Settings
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 
-1. **Rename Books:** ✓ Enable
-2. **Replace Illegal Characters:** ✓ Enable
+1. **Rename Books:** âœ“ Enable
+2. **Replace Illegal Characters:** âœ“ Enable
 
 3. **Standard Book Format:**
    ```
@@ -203,14 +203,14 @@ readarr:
    - Add: `/books`
 
 **File Management:**
-- ✓ Unmonitor Deleted Books
-- ✓ Use Hardlinks instead of Copy
+- âœ“ Unmonitor Deleted Books
+- âœ“ Use Hardlinks instead of Copy
 - Minimum Free Space: 100 MB
-- ✓ Import Extra Files
+- âœ“ Import Extra Files
 
 ### Metadata Profiles
 
-**Settings → Profiles → Metadata Profiles:**
+**Settings â†’ Profiles â†’ Metadata Profiles:**
 
 Default profile includes:
 - Ebook formats (EPUB, MOBI, AZW3, PDF)
@@ -223,11 +223,11 @@ Default profile includes:
 
 ### Quality Profiles
 
-**Settings → Profiles → Quality Profiles:**
+**Settings â†’ Profiles â†’ Quality Profiles:**
 
 **Ebook Profile:**
 1. Name: "Ebook - High Quality"
-2. Upgrades Allowed: ✓
+2. Upgrades Allowed: âœ“
 3. Upgrade Until: EPUB
 4. Qualities (in order):
    - EPUB
@@ -244,7 +244,7 @@ Default profile includes:
 
 ### Download Client Setup
 
-**Settings → Download Clients → Add → qBittorrent:**
+**Settings â†’ Download Clients â†’ Add â†’ qBittorrent:**
 
 1. **Name:** qBittorrent
 2. **Host:** `gluetun`
@@ -252,17 +252,17 @@ Default profile includes:
 4. **Username:** `admin`
 5. **Password:** Your password
 6. **Category:** `books-readarr`
-7. **Test → Save**
+7. **Test â†’ Save**
 
 ### Indexer Setup (via Prowlarr)
 
 **Prowlarr Integration:**
-- Prowlarr → Settings → Apps → Add Readarr
+- Prowlarr â†’ Settings â†’ Apps â†’ Add Readarr
 - Sync Categories: Books/Ebook, Books/Audiobook
 - Auto-syncs indexers to Readarr
 
 **Verify:**
-- Settings → Indexers
+- Settings â†’ Indexers
 - Should see synced indexers from Prowlarr
 
 ### Adding Your First Author
@@ -275,19 +275,19 @@ Default profile includes:
    - Monitor: All Books (or Future Books)
    - Metadata Profile: Standard
    - Quality Profile: Ebook - High Quality
-   - ✓ Search for missing books
+   - âœ“ Search for missing books
 5. **Add Author**
 
 ### Adding Individual Books
 
-1. **Library → Add New → Search for a book**
+1. **Library â†’ Add New â†’ Search for a book**
 2. **Search:** Book title or ISBN
 3. **Select** correct book
 4. **Configure:**
    - Root Folder: `/books`
    - Monitor: Yes
    - Quality Profile: Ebook - High Quality
-   - ✓ Start search for book
+   - âœ“ Start search for book
 5. **Add Book**
 
 ## Advanced Topics
@@ -296,7 +296,7 @@ Default profile includes:
 
 **Import Reading Lists:**
 
-**Settings → Import Lists → Add → GoodReads Lists:**
+**Settings â†’ Import Lists â†’ Add â†’ GoodReads Lists:**
 
 1. **Access Token:** Get from GoodReads
 2. **User ID:** Your GoodReads ID
@@ -313,7 +313,7 @@ Default profile includes:
 
 **If you use Calibre:**
 
-**Settings → Calibre:**
+**Settings â†’ Calibre:**
 
 1. **Host:** IP of Calibre server
 2. **Port:** `8080` (default)
@@ -350,13 +350,13 @@ Separate instance for audiobooks with different quality profile.
 ### Metadata Management
 
 **Edit Metadata:**
-- Select book → Edit → Metadata
+- Select book â†’ Edit â†’ Metadata
 - Change title, author, description
 - Upload custom cover
 - Lock fields to prevent overwriting
 
 **Refresh Metadata:**
-- Right-click book → Refresh & Scan
+- Right-click book â†’ Refresh & Scan
 - Re-fetches from online sources
 
 ### Series Management
@@ -364,7 +364,7 @@ Separate instance for audiobooks with different quality profile.
 **Monitor Entire Series:**
 1. Add author
 2. View author page
-3. Series tab → Select series
+3. Series tab â†’ Select series
 4. Monitor entire series
 5. Readarr tracks all books in series
 
@@ -375,7 +375,7 @@ Separate instance for audiobooks with different quality profile.
 
 ### Custom Scripts
 
-**Settings → Connect → Custom Script:**
+**Settings â†’ Connect â†’ Custom Script:**
 
 Run scripts on events:
 - On Download
@@ -385,14 +385,14 @@ Run scripts on events:
 - On Delete
 
 **Use Cases:**
-- Convert formats (MOBI → EPUB)
+- Convert formats (MOBI â†’ EPUB)
 - Sync to e-reader
 - Backup to cloud
 - Update external database
 
 ### Notifications
 
-**Settings → Connect:**
+**Settings â†’ Connect:**
 
 Popular notifications:
 - **Calibre:** Update library on import
@@ -407,13 +407,13 @@ Popular notifications:
 
 ```bash
 # Check indexers
-# Settings → Indexers → Test All
+# Settings â†’ Indexers â†’ Test All
 
 # Check Prowlarr sync
 docker logs prowlarr | grep readarr
 
 # Manual search
-# Book → Manual Search → View logs
+# Book â†’ Manual Search â†’ View logs
 
 # Common issues:
 # - No indexers with book categories
@@ -450,14 +450,14 @@ docker logs readarr | grep -i import
 
 ```bash
 # Search by ISBN for accurate match
-# Add New → Search: ISBN-13 number
+# Add New â†’ Search: ISBN-13 number
 
 # Edit book/author
-# Library → Select → Edit
+# Library â†’ Select â†’ Edit
 # Search for correct match
 
 # Check metadata sources
-# Settings → Metadata → Verify sources enabled
+# Settings â†’ Metadata â†’ Verify sources enabled
 ```
 
 ### Database Corruption
@@ -480,7 +480,7 @@ docker start readarr
 
 ### RSS Sync Interval
 
-**Settings → Indexers → Options:**
+**Settings â†’ Indexers â†’ Options:**
 - RSS Sync Interval: 60 minutes
 - Books release less frequently than TV/movies
 
@@ -494,7 +494,7 @@ docker stop readarr
 sqlite3 /opt/stacks/media-management/readarr/config/readarr.db "VACUUM;"
 
 # Clear old history
-# Settings → General → History Cleanup: 30 days
+# Settings â†’ General â†’ History Cleanup: 30 days
 
 docker start readarr
 ```
@@ -502,7 +502,7 @@ docker start readarr
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required
 
 2. **API Key Security:**
@@ -593,3 +593,4 @@ Readarr is the ebook/audiobook automation tool offering:
 - Regular backups recommended
 
 Readarr completes the *arr stack for comprehensive media automation!
+

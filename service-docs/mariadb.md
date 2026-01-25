@@ -1,4 +1,4 @@
-# MariaDB - Database Services
+﻿# MariaDB - Database Services
 
 ## Table of Contents
 - [Overview](#overview)
@@ -216,3 +216,4 @@ MariaDB provides reliable database services for:
 - Separate containers = better isolation
 
 MariaDB powers your data-driven applications!
+

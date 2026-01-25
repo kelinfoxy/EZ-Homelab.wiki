@@ -1,4 +1,4 @@
-# Jupyter Lab - Data Science Environment
+﻿# Jupyter Lab - Data Science Environment
 
 ## Table of Contents
 - [Overview](#overview)
@@ -99,7 +99,7 @@ jupyter:
    - Set password (optional but recommended)
 
 4. **Create Notebook:**
-   - File → New → Notebook
+   - File â†’ New â†’ Notebook
    - Select kernel (Python 3)
    - Start coding!
 
@@ -178,3 +178,4 @@ Jupyter Lab is your data science environment offering:
 - Shutdown unused kernels
 
 Jupyter Lab powers your data science workflow!
+

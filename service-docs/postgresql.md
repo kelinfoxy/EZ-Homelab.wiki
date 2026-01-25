@@ -1,4 +1,4 @@
-# PostgreSQL - Database Services
+﻿# PostgreSQL - Database Services
 
 ## Table of Contents
 - [Overview](#overview)
@@ -181,3 +181,4 @@ PostgreSQL provides advanced database services for:
 - Separate containers for isolation
 
 PostgreSQL powers your advanced applications!
+

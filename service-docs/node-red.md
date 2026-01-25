@@ -1,4 +1,4 @@
-# Node-RED - Visual Automation
+﻿# Node-RED - Visual Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -52,7 +52,7 @@ Node-RED is a flow-based programming tool for wiring together hardware devices, 
 - Advanced debugging needed
 
 **Use HA Automations when:**
-- Simple trigger → action
+- Simple trigger â†’ action
 - Using blueprints
 - Want HA native management
 - Simple time-based automations
@@ -96,15 +96,15 @@ node-red:
 ## Integration with Home Assistant
 
 1. **Install HA Nodes:**
-   - In Node-RED: Menu → Manage Palette → Install
+   - In Node-RED: Menu â†’ Manage Palette â†’ Install
    - Search: `node-red-contrib-home-assistant-websocket`
    - Install
 
 2. **Configure Connection:**
    - Drag any Home Assistant node to canvas
-   - Double-click → Add new server
+   - Double-click â†’ Add new server
    - Base URL: `http://home-assistant:8123` (or IP)
-   - Access Token: Generate in HA (Profile → Long-lived token)
+   - Access Token: Generate in HA (Profile â†’ Long-lived token)
 
 3. **Available Nodes:**
    - **Events: state:** Trigger on entity state change
@@ -117,7 +117,7 @@ node-red:
 **Example Flow: Motion Light with Conditions**
 
 ```
-[Motion Sensor] → [Check Time] → [Check if Dark] → [Turn On Light] → [Wait 5min] → [Turn Off Light]
+[Motion Sensor] â†’ [Check Time] â†’ [Check if Dark] â†’ [Turn On Light] â†’ [Wait 5min] â†’ [Turn Off Light]
 ```
 
 ## Summary
@@ -155,3 +155,4 @@ Node-RED is the visual automation tool offering:
 - Use debug nodes while developing
 
 Node-RED makes complex automations visual and manageable!
+

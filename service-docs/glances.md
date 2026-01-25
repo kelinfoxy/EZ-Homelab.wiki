@@ -1,4 +1,4 @@
-# Glances - System Monitoring Dashboard
+﻿# Glances - System Monitoring Dashboard
 
 ## Table of Contents
 - [Overview](#overview)
@@ -56,15 +56,15 @@ Glances is a cross-platform system monitoring tool that provides a comprehensive
 
 ```
 Host System (CPU, RAM, Disk, Network)
-     ↓
+     â†“
 Glances Container (accesses host metrics via /proc, /sys)
-     ↓
+     â†“
 Data Collection & Processing
-     ↓
-┌─────────────┬──────────────┬────────────┐
-│  Web UI     │  REST API    │  CLI       │
-│  (Port 61208)│ (JSON/Export)│  (Terminal)│
-└─────────────┴──────────────┴────────────┘
+     â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚  Web UI     â”‚  REST API    â”‚  CLI       â”‚
+â”‚  (Port 61208)â”‚ (JSON/Export)â”‚  (Terminal)â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 ### Monitoring Architecture
@@ -88,8 +88,8 @@ Data Collection & Processing
 
 ```
 /opt/stacks/infrastructure/glances/
-└── config/
-    └── glances.conf  # Optional configuration file
+â””â”€â”€ config/
+    â””â”€â”€ glances.conf  # Optional configuration file
 ```
 
 ### Environment Variables
@@ -718,3 +718,4 @@ Glances provides real-time system monitoring in a simple, accessible interface. 
 - Configure thresholds for alerts
 - Complement with Grafana for long-term analysis
 - Lightweight alternative to complex monitoring stacks
+

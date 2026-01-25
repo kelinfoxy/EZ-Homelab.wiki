@@ -1,4 +1,4 @@
-# Duplicati - Backup Solution
+﻿# Duplicati - Backup Solution
 
 ## Table of Contents
 - [Overview](#overview)
@@ -99,3 +99,4 @@ Duplicati provides encrypted backups to 20+ cloud storage providers with web-bas
 - Free and open-source
 
 Duplicati backs up your data to the cloud!
+

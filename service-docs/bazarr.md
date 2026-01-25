@@ -1,4 +1,4 @@
-# Bazarr - Subtitle Automation
+﻿# Bazarr - Subtitle Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -57,20 +57,20 @@ Bazarr is a companion application to Sonarr and Radarr that manages and download
 ```
 New Movie/Episode Added
 (via Sonarr/Radarr)
-        ↓
+        â†“
 Bazarr Detects Missing Subtitles
-        ↓
+        â†“
 Searches Subtitle Providers
 (OpenSubtitles, Subscene, etc.)
-        ↓
+        â†“
 Evaluates Options (Score, Sync)
-        ↓
+        â†“
 Downloads Best Match
-        ↓
+        â†“
 Places Subtitle Next to Media File
-        ↓
+        â†“
 Plex/Jellyfin Detects Subtitle
-        ↓
+        â†“
 Subtitle Available in Player
 ```
 
@@ -177,14 +177,14 @@ bazarr:
    - Domain: `https://bazarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Languages
-   - Settings → Providers
-   - Settings → Sonarr
-   - Settings → Radarr
+   - Settings â†’ Languages
+   - Settings â†’ Providers
+   - Settings â†’ Sonarr
+   - Settings â†’ Radarr
 
 ### Language Configuration
 
-**Settings → Languages → Languages Filter:**
+**Settings â†’ Languages â†’ Languages Filter:**
 
 1. **Languages:**
    - Add language(s) you want subtitles for
@@ -194,22 +194,22 @@ bazarr:
 2. **Profile 1 (Default):**
    - Name: "Default"
    - Languages: English
-   - ✓ Enabled
+   - âœ“ Enabled
 
 3. **Create Additional Profiles:**
    - Multi-language profile
    - Hearing impaired profile
    - Foreign language only
 
-**Settings → Languages → Default Settings:**
+**Settings â†’ Languages â†’ Default Settings:**
 
-- **Single Language:** ✗ (allow multiple)
+- **Single Language:** âœ— (allow multiple)
 - **Hearing-impaired:** No (or Prefer/Require if needed)
 - **Forced Only:** No (foreign language scenes only)
 
 ### Subtitle Providers
 
-**Settings → Providers:**
+**Settings â†’ Providers:**
 
 **Add Subtitle Providers:**
 
@@ -257,22 +257,22 @@ bazarr:
 
 Some providers use captchas:
 
-**Settings → Providers → Anti-Captcha:**
+**Settings â†’ Providers â†’ Anti-Captcha:**
 - Service: Anti-Captcha
 - API Key: From anti-captcha.com
 - Costs money, optional
 
 ### Sonarr Integration
 
-**Settings → Sonarr → Add:**
+**Settings â†’ Sonarr â†’ Add:**
 
 1. **Name:** Sonarr
 2. **Address:** `http://sonarr:8989`
-3. **API Key:** From Sonarr → Settings → General
-4. **Download Only Monitored:** ✓ Yes
-5. **Exclude Season Packs:** ✓ Yes (optional)
+3. **API Key:** From Sonarr â†’ Settings â†’ General
+4. **Download Only Monitored:** âœ“ Yes
+5. **Exclude Season Packs:** âœ“ Yes (optional)
 6. **Full Update:** Every 6 hours
-7. **Test → Save**
+7. **Test â†’ Save**
 
 **Sync:**
 - Bazarr imports all shows from Sonarr
@@ -281,14 +281,14 @@ Some providers use captchas:
 
 ### Radarr Integration
 
-**Settings → Radarr → Add:**
+**Settings â†’ Radarr â†’ Add:**
 
 1. **Name:** Radarr
 2. **Address:** `http://radarr:7878`
-3. **API Key:** From Radarr → Settings → General
-4. **Download Only Monitored:** ✓ Yes
+3. **API Key:** From Radarr â†’ Settings â†’ General
+4. **Download Only Monitored:** âœ“ Yes
 5. **Full Update:** Every 6 hours
-6. **Test → Save**
+6. **Test â†’ Save**
 
 **Sync:**
 - Bazarr imports all movies from Radarr
@@ -297,24 +297,24 @@ Some providers use captchas:
 
 ### Subtitle Search Settings
 
-**Settings → Subtitles → Subtitle Options:**
+**Settings â†’ Subtitles â†’ Subtitle Options:**
 
 **Search:**
-- **Adaptive Searching:** ✓ Enable (better results)
+- **Adaptive Searching:** âœ“ Enable (better results)
 - **Minimum Score:** 80% (adjust based on quality needs)
 - **Download Hearing-Impaired:** Prefer (or Don't Use)
-- **Use Scene Name:** ✓ Enable
-- **Use Original Format:** ✓ Enable (keep .srt, .ass, etc.)
+- **Use Scene Name:** âœ“ Enable
+- **Use Original Format:** âœ“ Enable (keep .srt, .ass, etc.)
 
 **Upgrade:**
-- **Upgrade Previously Downloaded:** ✓ Enable
-- **Upgrade Manually Downloaded:** ✗ Disable (keep manual choices)
+- **Upgrade Previously Downloaded:** âœ“ Enable
+- **Upgrade Manually Downloaded:** âœ— Disable (keep manual choices)
 - **Upgrade for 7 Days:** (tries for better subtitles)
 - **Score Threshold:** 360 (out of 360 for perfect)
 
 **Performance:**
-- **Use Embedded Subtitles:** ✗ Disable (extract if needed)
-- **Exclude External Subtitles:** ✗ Disable
+- **Use Embedded Subtitles:** âœ— Disable (extract if needed)
+- **Exclude External Subtitles:** âœ— Disable
 
 ## Advanced Topics
 
@@ -322,7 +322,7 @@ Some providers use captchas:
 
 **Create Custom Profiles:**
 
-**Settings → Languages → Profiles:**
+**Settings â†’ Languages â†’ Profiles:**
 
 **Example: English + Spanish**
 1. Click "+"
@@ -338,8 +338,8 @@ Some providers use captchas:
 4. Save
 
 **Assign to Series/Movies:**
-- Series → Edit → Language Profile: Dual Language
-- Movies → Edit → Language Profile: SDH English
+- Series â†’ Edit â†’ Language Profile: Dual Language
+- Movies â†’ Edit â†’ Language Profile: SDH English
 
 ### Forced Subtitles
 
@@ -350,14 +350,14 @@ Some providers use captchas:
 - Only shows during foreign language
 
 **Settings:**
-- Language Profile → Forced: Yes
+- Language Profile â†’ Forced: Yes
 - Downloads .forced.srt files
 
 ### Manual Search
 
 **Override automatic selection:**
 
-1. **Series/Movies → Select item**
+1. **Series/Movies â†’ Select item**
 2. **Click "Search" icon**
 3. **View all available subtitles**
 4. **Select manually**
@@ -372,8 +372,8 @@ Some providers use captchas:
 
 **Fix subtitle timing issues:**
 
-**Settings → Subtitles → Subtitle Options:**
-- ✓ Subtitle Sync (use ffmpeg)
+**Settings â†’ Subtitles â†’ Subtitle Options:**
+- âœ“ Subtitle Sync (use ffmpeg)
 - Fixes out-of-sync subtitles
 
 **Manual Sync:**
@@ -384,8 +384,8 @@ Some providers use captchas:
 
 **Extract from MKV:**
 
-**Settings → Subtitles → Subtitle Options:**
-- ✓ Use Embedded Subtitles
+**Settings â†’ Subtitles â†’ Subtitle Options:**
+- âœ“ Use Embedded Subtitles
 - Bazarr extracts to external .srt
 - Useful for compatibility
 
@@ -395,7 +395,7 @@ Some providers use captchas:
 
 ### Custom Post-Processing
 
-**Settings → Notifications → Custom:**
+**Settings â†’ Notifications â†’ Custom:**
 
 **Run scripts after subtitle download:**
 - Convert formats
@@ -410,7 +410,7 @@ Some providers use captchas:
 
 ### Mass Actions
 
-**Series/Movies → Mass Editor:**
+**Series/Movies â†’ Mass Editor:**
 
 **Actions:**
 - Search All Subtitles
@@ -450,13 +450,13 @@ Some providers use captchas:
 
 ```bash
 # Check providers
-# Settings → Providers → Test
+# Settings â†’ Providers â†’ Test
 
 # Check provider status
-# System → Status → Provider health
+# System â†’ Status â†’ Provider health
 
 # Manual search
-# Series/Movies → Manual Search
+# Series/Movies â†’ Manual Search
 # View available subtitles
 
 # Common issues:
@@ -483,7 +483,7 @@ docker network inspect traefik-network
 docker logs bazarr | grep -i "sonarr\|radarr"
 
 # Force sync
-# Settings → Sonarr/Radarr → Full Update
+# Settings â†’ Sonarr/Radarr â†’ Full Update
 ```
 
 ### Subtitles Not Appearing in Plex/Jellyfin
@@ -512,23 +512,23 @@ sudo chown -R 1000:1000 /mnt/media/movies/
 
 ```bash
 # Increase minimum score
-# Settings → Subtitles → Minimum Score: 90%
+# Settings â†’ Subtitles â†’ Minimum Score: 90%
 
 # Enable adaptive search
-# Settings → Subtitles → Adaptive Searching: ✓
+# Settings â†’ Subtitles â†’ Adaptive Searching: âœ“
 
 # Add more providers
-# Settings → Providers → Add quality providers
+# Settings â†’ Providers â†’ Add quality providers
 
 # Manual search
-# Select item → Manual Search → Choose better subtitle
+# Select item â†’ Manual Search â†’ Choose better subtitle
 ```
 
 ### Provider Rate Limiting
 
 ```bash
 # Check provider status
-# System → Status
+# System â†’ Status
 
 # Wait for rate limit reset
 # Usually hourly or daily
@@ -537,7 +537,7 @@ sudo chown -R 1000:1000 /mnt/media/movies/
 # Distribute load across multiple sources
 
 # Use Anti-Captcha
-# Settings → Providers → Anti-Captcha
+# Settings â†’ Providers â†’ Anti-Captcha
 # Bypasses rate limits (paid service)
 ```
 
@@ -564,7 +564,7 @@ docker start bazarr
 
 ### Provider Settings
 
-**Settings → Providers → Anti-Captcha:**
+**Settings â†’ Providers â†’ Anti-Captcha:**
 - Reduces rate limiting
 - Faster searches
 - Costs money
@@ -576,14 +576,14 @@ docker start bazarr
 
 ### Sync Frequency
 
-**Settings → Sonarr/Radarr:**
+**Settings â†’ Sonarr/Radarr:**
 - Full Update: Every 6-12 hours
 - More frequent = higher load
 - Balance between updates and performance
 
 ### Minimum Score
 
-**Settings → Subtitles:**
+**Settings â†’ Subtitles:**
 - Minimum Score: 80-90%
 - Lower = more results, lower quality
 - Higher = fewer results, better quality
@@ -591,7 +591,7 @@ docker start bazarr
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required
 
 2. **API Key Security:**
@@ -677,3 +677,4 @@ Bazarr is the subtitle automation tool offering:
 - Regular backups recommended
 
 Bazarr completes your media stack with comprehensive subtitle management!
+

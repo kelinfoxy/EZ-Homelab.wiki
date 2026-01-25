@@ -1,4 +1,4 @@
-# TasmoAdmin - Tasmota Device Manager
+﻿# TasmoAdmin - Tasmota Device Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -85,3 +85,4 @@ TasmoAdmin simplifies managing many Tasmota devices by providing centralized con
 - Free and open-source
 
 TasmoAdmin makes Tasmota device management effortless!
+

@@ -1,4 +1,4 @@
-# DuckDNS - Dynamic DNS Service
+﻿# DuckDNS - Dynamic DNS Service
 
 ## Table of Contents
 - [Overview](#overview)
@@ -42,11 +42,11 @@ DuckDNS is a free dynamic DNS (DDNS) service that provides you with a memorable 
 ## How It Works
 
 ```
-Your Home Network → Router (Dynamic IP) → Internet
-                         ↓
+Your Home Network â†’ Router (Dynamic IP) â†’ Internet
+                         â†“
                     DuckDNS Updates
-                         ↓
-                yourdomain.duckdns.org → Current IP
+                         â†“
+                yourdomain.duckdns.org â†’ Current IP
 ```
 
 1. You create a subdomain at DuckDNS.org (e.g., `myhomelab.duckdns.org`)
@@ -222,8 +222,8 @@ Let's Encrypt requires:
 ### Port Forwarding
 
 On your router, forward these ports to your server:
-- Port 80 (HTTP) → Your Server IP
-- Port 443 (HTTPS) → Your Server IP
+- Port 80 (HTTP) â†’ Your Server IP
+- Port 443 (HTTPS) â†’ Your Server IP
 
 ## Alternatives to DuckDNS
 
@@ -249,3 +249,4 @@ DuckDNS is the foundational service that makes your homelab accessible from the 
 - Simple, free, and reliable service
 
 Without DuckDNS (or similar DDNS), you would need to use your IP address directly and manually update SSL certificates - making remote access and HTTPS much more difficult.
+

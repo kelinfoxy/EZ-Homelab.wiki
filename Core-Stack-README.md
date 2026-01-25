@@ -1,4 +1,4 @@
-# Core Stack
+﻿# Core Stack
 
 ## The core stack contains the critical infrastructure for a homelab.
 
@@ -58,3 +58,4 @@ If a service is down and anything requests the url for that service, Sablier wil
 Once the set inactivity period has elapsed, Sablier will pause or stop the container according to the settings.
 
 This saves resources and electricity. Allowing you have more services installed, configured, and ready to use even if the server is incapable of running all the services simultaniously. Great for single board computers, mini PCs, low resource systems, and your power bill. 
+

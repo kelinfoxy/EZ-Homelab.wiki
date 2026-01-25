@@ -1,4 +1,4 @@
-# Jellyseerr - Media Request Management
+﻿# Jellyseerr - Media Request Management
 
 ## Table of Contents
 - [Overview](#overview)
@@ -42,7 +42,7 @@ Jellyseerr is a fork of Overseerr specifically designed for Jellyfin. It provide
 ## Why Use Jellyseerr?
 
 1. **User-Friendly:** Non-technical users can request content easily
-2. **Automated Workflow:** Request → Sonarr/Radarr → Download → Notify
+2. **Automated Workflow:** Request â†’ Sonarr/Radarr â†’ Download â†’ Notify
 3. **Permission Control:** Admins approve or auto-approve
 4. **Discovery Interface:** Users can browse and discover content
 5. **Request Tracking:** See status of all requests
@@ -56,21 +56,21 @@ Jellyseerr is a fork of Overseerr specifically designed for Jellyfin. It provide
 
 ```
 User Browses Jellyseerr
-       ↓
+       â†“
 Requests Movie/TV Show
-       ↓
+       â†“
 Jellyseerr Checks Availability
-       ↓
-Not Available → Send to Sonarr/Radarr
-       ↓
-Sonarr/Radarr → qBittorrent
-       ↓
+       â†“
+Not Available â†’ Send to Sonarr/Radarr
+       â†“
+Sonarr/Radarr â†’ qBittorrent
+       â†“
 Download Completes
-       ↓
+       â†“
 Imported to Jellyfin Library
-       ↓
+       â†“
 Jellyseerr Notifies User
-       ↓
+       â†“
 User Watches Content
 ```
 
@@ -114,7 +114,7 @@ PORT=5055
 
 ### Concepts to Learn
 - **SSO (Single Sign-On):** Jellyfin authentication
-- **Request Workflow:** Request → Approval → Download → Notify
+- **Request Workflow:** Request â†’ Approval â†’ Download â†’ Notify
 - **User Permissions:** Admin vs Requester roles
 - **Quotas:** Limiting requests per time period
 - **4K Requests:** Separate quality tiers
@@ -174,7 +174,7 @@ jellyseerr:
 1. **Server Name:** Your Jellyfin server name
 2. **Hostname/IP:** `jellyfin` (Docker container name) or `http://jellyfin:8096`
 3. **Port:** `8096`
-4. **SSL:** ✗ (internal Docker network)
+4. **SSL:** âœ— (internal Docker network)
 5. **External URL:** `https://jellyfin.yourdomain.com` (for user links)
 6. **Test Connection**
 7. **Sign in with Jellyfin Admin Account**
@@ -186,23 +186,23 @@ jellyseerr:
 
 ### Sonarr Configuration
 
-**Settings → Services → Sonarr → Add Sonarr Server:**
+**Settings â†’ Services â†’ Sonarr â†’ Add Sonarr Server:**
 
-1. **Default Server:** ✓ (primary Sonarr)
-2. **4K Server:** ✗ (unless you have separate 4K Sonarr)
+1. **Default Server:** âœ“ (primary Sonarr)
+2. **4K Server:** âœ— (unless you have separate 4K Sonarr)
 3. **Server Name:** Sonarr
 4. **Hostname/IP:** `sonarr`
 5. **Port:** `8989`
-6. **API Key:** From Sonarr → Settings → General → API Key
+6. **API Key:** From Sonarr â†’ Settings â†’ General â†’ API Key
 7. **Base URL:** Leave blank
 8. **Quality Profile:** HD-1080p (or your default)
 9. **Root Folder:** `/tv`
 10. **Language Profile:** English (or your preference)
 11. **Tags:** (optional)
 12. **External URL:** `https://sonarr.yourdomain.com`
-13. **Enable Scan:** ✓
-14. **Enable Automatic Search:** ✓
-15. **Test → Save**
+13. **Enable Scan:** âœ“
+14. **Enable Automatic Search:** âœ“
+15. **Test â†’ Save**
 
 **For 4K Setup (Optional):**
 - Add second Sonarr instance
@@ -211,27 +211,27 @@ jellyseerr:
 
 ### Radarr Configuration
 
-**Settings → Services → Radarr → Add Radarr Server:**
+**Settings â†’ Services â†’ Radarr â†’ Add Radarr Server:**
 
-1. **Default Server:** ✓
-2. **4K Server:** ✗
+1. **Default Server:** âœ“
+2. **4K Server:** âœ—
 3. **Server Name:** Radarr
 4. **Hostname/IP:** `radarr`
 5. **Port:** `7878`
-6. **API Key:** From Radarr → Settings → General → API Key
+6. **API Key:** From Radarr â†’ Settings â†’ General â†’ API Key
 7. **Base URL:** Leave blank
 8. **Quality Profile:** HD-1080p
 9. **Root Folder:** `/movies`
 10. **Minimum Availability:** Released
 11. **Tags:** (optional)
 12. **External URL:** `https://radarr.yourdomain.com`
-13. **Enable Scan:** ✓
-14. **Enable Automatic Search:** ✓
-15. **Test → Save**
+13. **Enable Scan:** âœ“
+14. **Enable Automatic Search:** âœ“
+15. **Test â†’ Save**
 
 ### User Management
 
-**Settings → Users:**
+**Settings â†’ Users:**
 
 **Import Users:**
 - Users automatically imported from Jellyfin
@@ -243,26 +243,26 @@ jellyseerr:
 3. **Manage Requests:** Can approve/deny requests
 
 **Configure Default Permissions:**
-- Settings → Users → Default Permissions
-- Request Movies: ✓
-- Request TV: ✓
-- Request 4K: ✗ (optional)
-- Auto-approve: ✗ (review before downloading)
+- Settings â†’ Users â†’ Default Permissions
+- Request Movies: âœ“
+- Request TV: âœ“
+- Request 4K: âœ— (optional)
+- Auto-approve: âœ— (review before downloading)
 - Request Limit: 10 per week (adjust as needed)
 
 ### General Settings
 
-**Settings → General:**
+**Settings â†’ General:**
 
 **Application Title:** Your server name (appears in UI)
 
 **Application URL:** `https://jellyseerr.yourdomain.com`
 
-**CSRF Protection:** ✓ Enable
+**CSRF Protection:** âœ“ Enable
 
-**Hide Available Media:** ✗ (show what's already available)
+**Hide Available Media:** âœ— (show what's already available)
 
-**Allow Partial Series Requests:** ✓ (users can request specific seasons)
+**Allow Partial Series Requests:** âœ“ (users can request specific seasons)
 
 **Default Permissions:** Configure for new users
 
@@ -270,11 +270,11 @@ jellyseerr:
 
 ### Auto-Approval
 
-**Settings → Users → Select User → Permissions:**
+**Settings â†’ Users â†’ Select User â†’ Permissions:**
 
-- **Auto-approve Movies:** ✓
-- **Auto-approve TV:** ✓
-- **Auto-approve 4K:** ✗ (usually manual)
+- **Auto-approve Movies:** âœ“
+- **Auto-approve TV:** âœ“
+- **Auto-approve 4K:** âœ— (usually manual)
 
 **Use Cases:**
 - Trusted users
@@ -287,7 +287,7 @@ jellyseerr:
 
 ### Request Quotas
 
-**Settings → Users → Select User → Permissions:**
+**Settings â†’ Users â†’ Select User â†’ Permissions:**
 
 **Movie Quotas:**
 - Movie Request Limit: 10
@@ -307,7 +307,7 @@ jellyseerr:
 
 ### Notifications
 
-**Settings → Notifications:**
+**Settings â†’ Notifications:**
 
 **Available Notification Types:**
 - Email (SMTP)
@@ -319,17 +319,17 @@ jellyseerr:
 
 **Configuration Example: Discord**
 
-1. **Settings → Notifications → Discord → Add**
+1. **Settings â†’ Notifications â†’ Discord â†’ Add**
 2. **Webhook URL:** From Discord server
 3. **Bot Username:** Jellyseerr (optional)
 4. **Bot Avatar:** Custom avatar URL (optional)
 5. **Notification Types:**
-   - Media Requested: ✓
-   - Media Approved: ✓
-   - Media Available: ✓
-   - Media Failed: ✓
-   - Request Pending: ✓ (for admins)
-6. **Test → Save**
+   - Media Requested: âœ“
+   - Media Approved: âœ“
+   - Media Available: âœ“
+   - Media Failed: âœ“
+   - Request Pending: âœ“ (for admins)
+6. **Test â†’ Save**
 
 **Telegram Setup:**
 1. Create bot with @BotFather
@@ -359,7 +359,7 @@ jellyseerr:
 
 ### Library Sync
 
-**Settings → Services → Sync Libraries:**
+**Settings â†’ Services â†’ Sync Libraries:**
 
 **Manual Sync:**
 - Force refresh of available content
@@ -392,10 +392,10 @@ jellyseerr:
 
 ### Public Sign-Up
 
-**Settings → General → Enable New Jellyfin Sign-In:**
+**Settings â†’ General â†’ Enable New Jellyfin Sign-In:**
 
-- ✓ Allow new users to sign in
-- ✗ Disable if you want manual approval
+- âœ“ Allow new users to sign in
+- âœ— Disable if you want manual approval
 
 **With Jellyfin:**
 - Users must have Jellyfin account first
@@ -435,7 +435,7 @@ docker exec jellyseerr curl http://sonarr:8989
 docker exec jellyseerr curl http://radarr:7878
 
 # Verify API keys
-# Copy from Sonarr/Radarr → Settings → General → API Key
+# Copy from Sonarr/Radarr â†’ Settings â†’ General â†’ API Key
 # Paste exactly into Jellyseerr
 
 # Check network
@@ -450,22 +450,22 @@ docker logs jellyseerr | grep -i "sonarr\|radarr"
 
 ```bash
 # Check request status
-# Jellyseerr → Requests tab
-# Should show "Requested" → "Approved" → "Processing"
+# Jellyseerr â†’ Requests tab
+# Should show "Requested" â†’ "Approved" â†’ "Processing"
 
 # Check auto-approval settings
-# Settings → Users → Permissions
+# Settings â†’ Users â†’ Permissions
 # Auto-approve enabled?
 
 # Manually approve
-# Requests → Pending → Approve
+# Requests â†’ Pending â†’ Approve
 
 # Check Sonarr/Radarr logs
 docker logs sonarr | grep -i jellyseerr
 docker logs radarr | grep -i jellyseerr
 
 # Verify quality profiles exist
-# Sonarr/Radarr → Settings → Profiles
+# Sonarr/Radarr â†’ Settings â†’ Profiles
 # Profile must match what's configured in Jellyseerr
 ```
 
@@ -473,16 +473,16 @@ docker logs radarr | grep -i jellyseerr
 
 ```bash
 # Verify Jellyfin connection
-# Settings → Jellyfin → Test Connection
+# Settings â†’ Jellyfin â†’ Test Connection
 
 # Check user exists in Jellyfin
-# Jellyfin → Dashboard → Users
+# Jellyfin â†’ Dashboard â†’ Users
 
 # Import users
-# Settings → Users → Import Jellyfin Users
+# Settings â†’ Users â†’ Import Jellyfin Users
 
 # Check permissions
-# Settings → Users → Select user → Permissions
+# Settings â†’ Users â†’ Select user â†’ Permissions
 
 # Check logs
 docker logs jellyseerr | grep -i auth
@@ -492,7 +492,7 @@ docker logs jellyseerr | grep -i auth
 
 ```bash
 # Test notification
-# Settings → Notifications → Select notification → Test
+# Settings â†’ Notifications â†’ Select notification â†’ Test
 
 # Check notification settings
 # Verify webhook URLs, API keys, etc.
@@ -524,7 +524,7 @@ docker start jellyseerr
 
 ### Cache Management
 
-**Settings → General:**
+**Settings â†’ General:**
 - Cache timeout: 6 hours (default)
 - Adjust based on library size
 
@@ -625,3 +625,4 @@ Jellyseerr is the user-friendly request management system offering:
 - 4K requires separate instances
 
 Jellyseerr makes media requests simple and automated for everyone!
+

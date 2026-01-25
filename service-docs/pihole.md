@@ -1,4 +1,4 @@
-# Pi-hole - Network-Wide Ad Blocker
+﻿# Pi-hole - Network-Wide Ad Blocker
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,14 +55,14 @@ Pi-hole is a network-level advertisement and internet tracker blocking applicati
 
 ```
 Device (Phone/Computer/TV)
-     ↓
+     â†“
 DNS Query: "ads.example.com"
-     ↓
-Router/DHCP → Pi-hole (DNS Server)
-     ↓
+     â†“
+Router/DHCP â†’ Pi-hole (DNS Server)
+     â†“
 Is domain in blocklist?
-     ├─ YES → Return 0.0.0.0 (blocked)
-     └─ NO  → Forward to upstream DNS → Return real IP
+     â”œâ”€ YES â†’ Return 0.0.0.0 (blocked)
+     â””â”€ NO  â†’ Forward to upstream DNS â†’ Return real IP
 ```
 
 ### Blocking Process
@@ -78,13 +78,13 @@ Is domain in blocklist?
 
 **Before Pi-hole:**
 ```
-Device → Router DNS → ISP DNS → Internet
+Device â†’ Router DNS â†’ ISP DNS â†’ Internet
 ```
 
 **After Pi-hole:**
 ```
-Device → Router (points to Pi-hole) → Pi-hole → Upstream DNS → Internet
-                                         ↓
+Device â†’ Router (points to Pi-hole) â†’ Pi-hole â†’ Upstream DNS â†’ Internet
+                                         â†“
                                     (blocks ads)
 ```
 
@@ -94,12 +94,12 @@ Device → Router (points to Pi-hole) → Pi-hole → Upstream DNS → Internet
 
 ```
 /opt/stacks/infrastructure/pihole/
-├── etc-pihole/         # Pi-hole configuration
-│   ├── gravity.db      # Blocklist database
-│   ├── custom.list     # Local DNS records
-│   └── pihole-FTL.db   # Query log database
-└── etc-dnsmasq.d/      # DNS server config
-    └── custom.conf     # Custom DNS rules
+â”œâ”€â”€ etc-pihole/         # Pi-hole configuration
+â”‚   â”œâ”€â”€ gravity.db      # Blocklist database
+â”‚   â”œâ”€â”€ custom.list     # Local DNS records
+â”‚   â””â”€â”€ pihole-FTL.db   # Query log database
+â””â”€â”€ etc-dnsmasq.d/      # DNS server config
+    â””â”€â”€ custom.conf     # Custom DNS rules
 ```
 
 ### Environment Variables
@@ -242,9 +242,9 @@ pihole:
 ### Managing Blocklists
 
 **Add Blocklists:**
-1. Group Management → Adlists
+1. Group Management â†’ Adlists
 2. Add list URL
-3. Update Gravity (Tools → Update Gravity)
+3. Update Gravity (Tools â†’ Update Gravity)
 
 **Popular Blocklists (Firebog):**
 ```
@@ -259,18 +259,18 @@ https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 # Via CLI
 docker exec pihole pihole -g
 
-# Or Web UI: Tools → Update Gravity
+# Or Web UI: Tools â†’ Update Gravity
 ```
 
 ### Whitelist/Blacklist
 
 **Whitelist Domain (Allow):**
-1. Whitelist → Add domain
+1. Whitelist â†’ Add domain
 2. Example: `example.com`
 3. Supports wildcards: `*.example.com`
 
 **Blacklist Domain (Block):**
-1. Blacklist → Add domain
+1. Blacklist â†’ Add domain
 2. Example: `ads.example.com`
 
 **Via CLI:**
@@ -291,7 +291,7 @@ docker exec pihole pihole --regex "^ad[sx]?[0-9]*\..*"
 ### Query Log
 
 **View Queries:**
-1. Query Log → See all DNS requests
+1. Query Log â†’ See all DNS requests
 2. Filter by client, domain, type
 3. Whitelist/Blacklist directly from log
 
@@ -308,9 +308,9 @@ docker exec pihole pihole --regex "^ad[sx]?[0-9]*\..*"
 Create custom local DNS entries:
 
 **Via Web UI:**
-1. Local DNS → DNS Records
-2. Add domain → IP mapping
-3. Example: `nas.local → 192.168.1.50`
+1. Local DNS â†’ DNS Records
+2. Add domain â†’ IP mapping
+3. Example: `nas.local â†’ 192.168.1.50`
 
 **Via File:**
 ```bash
@@ -324,14 +324,14 @@ Create custom local DNS entries:
 Different blocking rules for different devices:
 
 1. **Create Groups:**
-   - Group Management → Groups → Add Group
+   - Group Management â†’ Groups â†’ Add Group
    - Example: "Kids Devices", "Guest Network"
 
 2. **Assign Clients:**
-   - Group Management → Clients → Add client to group
+   - Group Management â†’ Clients â†’ Add client to group
 
 3. **Configure Adlists per Group:**
-   - Group Management → Adlists → Assign to groups
+   - Group Management â†’ Adlists â†’ Assign to groups
 
 ### Regex Filtering
 
@@ -350,7 +350,7 @@ Advanced pattern-based blocking:
 ```
 
 **Add Regex:**
-1. Domains → Regex Filter
+1. Domains â†’ Regex Filter
 2. Add regex pattern
 3. Test with Query Log
 
@@ -470,7 +470,7 @@ docker stats pihole
 docker exec pihole pihole -q database optimize
 
 # Reduce query logging
-# Settings → Privacy → Anonymous mode
+# Settings â†’ Privacy â†’ Anonymous mode
 
 # Clear old queries
 docker exec pihole sqlite3 /etc/pihole/pihole-FTL.db "DELETE FROM queries WHERE timestamp < strftime('%s', 'now', '-7 days')"
@@ -480,13 +480,13 @@ docker exec pihole sqlite3 /etc/pihole/pihole-FTL.db "DELETE FROM queries WHERE 
 
 ```bash
 # Check query log for blocked domains
-# Web UI → Query Log → Find blocked domain
+# Web UI â†’ Query Log â†’ Find blocked domain
 
 # Whitelist domain
 docker exec pihole pihole -w problematic-domain.com
 
 # Or via Web UI:
-# Whitelist → Add domain
+# Whitelist â†’ Add domain
 
 # Common false positives:
 # - microsoft.com CDNs
@@ -549,7 +549,7 @@ docker exec pihole pihole -f
 ### Backup
 
 **Via Web UI:**
-1. Settings → Teleporter
+1. Settings â†’ Teleporter
 2. Click "Backup"
 3. Download tar.gz file
 
@@ -565,7 +565,7 @@ docker exec pihole pihole -a -t
 ### Restore
 
 **Via Web UI:**
-1. Settings → Teleporter
+1. Settings â†’ Teleporter
 2. Choose file
 3. Click "Restore"
 
@@ -602,3 +602,4 @@ Pi-hole provides network-wide ad blocking by acting as a DNS server that filters
 - Monitor query log initially
 - Update gravity weekly
 - Backup before major changes
+

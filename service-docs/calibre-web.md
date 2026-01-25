@@ -1,4 +1,4 @@
-# Calibre-Web - Ebook Library Manager
+﻿# Calibre-Web - Ebook Library Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -113,7 +113,7 @@ calibre-web:
    - This is your Calibre library database
 
 5. **Configure Settings:**
-   - Admin → Edit Basic Configuration
+   - Admin â†’ Edit Basic Configuration
    - Set server name, enable features
    - Configure email for Kindle sending
 
@@ -121,13 +121,13 @@ calibre-web:
 
 **Basic Configuration:**
 - Server Name: Your server name
-- Enable uploads: ✓ (if wanted)
-- Enable public registration: ✗ (keep private)
+- Enable uploads: âœ“ (if wanted)
+- Enable public registration: âœ— (keep private)
 
 **Feature Configuration:**
 - Enable uploading: Based on needs
-- Enable book conversion: ✓
-- Enable Goodreads integration: ✓ (optional)
+- Enable book conversion: âœ“
+- Enable Goodreads integration: âœ“ (optional)
 
 **UI Configuration:**
 - Theme: Dark/Light
@@ -156,10 +156,10 @@ sudo chown -R 1000:1000 /mnt/media/books/
 
 ```bash
 # Check database path
-# Admin → Basic Configuration → Database location
+# Admin â†’ Basic Configuration â†’ Database location
 
 # Rescan library
-# Admin → Reconnect to Calibre DB
+# Admin â†’ Reconnect to Calibre DB
 
 # Check logs
 docker logs calibre-web | tail -20
@@ -169,7 +169,7 @@ docker logs calibre-web | tail -20
 
 ```bash
 # Configure email settings
-# Admin → Edit Basic Configuration → E-mail Server Settings
+# Admin â†’ Edit Basic Configuration â†’ E-mail Server Settings
 
 # Gmail example:
 # SMTP: smtp.gmail.com
@@ -179,7 +179,7 @@ docker logs calibre-web | tail -20
 # Password: App-specific password
 
 # Add Kindle email
-# User → Edit → Kindle E-mail
+# User â†’ Edit â†’ Kindle E-mail
 ```
 
 ## Summary
@@ -215,3 +215,4 @@ Calibre-Web is the ebook reader offering:
 - Supports most ebook formats
 
 Calibre-Web provides beautiful web access to your ebook library!
+

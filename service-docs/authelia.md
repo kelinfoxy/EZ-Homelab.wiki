@@ -1,4 +1,4 @@
-# Authelia - Single Sign-On & Two-Factor Authentication
+﻿# Authelia - Single Sign-On & Two-Factor Authentication
 
 ## Table of Contents
 - [Overview](#overview)
@@ -48,18 +48,18 @@ Authelia is an open-source authentication and authorization server providing sin
 ## How It Works
 
 ```
-User → Traefik → Authelia (Check Auth) → Service
-                    ↓
+User â†’ Traefik â†’ Authelia (Check Auth) â†’ Service
+                    â†“
               Not Authenticated
-                    ↓
+                    â†“
               Login Portal
-                    ↓
+                    â†“
             Username/Password
-                    ↓
+                    â†“
               2FA (TOTP/WebAuthn)
-                    ↓
+                    â†“
               Cookie Issued
-                    ↓
+                    â†“
             Access Granted
 ```
 
@@ -95,9 +95,9 @@ This tells Traefik to verify authentication before allowing access.
 
 ```
 /opt/stacks/core/authelia/
-├── configuration.yml    # Main configuration
-├── users_database.yml   # User accounts and passwords
-└── db.sqlite3          # Session/TOTP storage (auto-generated)
+â”œâ”€â”€ configuration.yml    # Main configuration
+â”œâ”€â”€ users_database.yml   # User accounts and passwords
+â””â”€â”€ db.sqlite3          # Session/TOTP storage (auto-generated)
 ```
 
 ### Main Configuration (`configuration.yml`)
@@ -600,3 +600,4 @@ Setting up Authelia properly is one of the most important security steps for you
 - **[SSO Bypass Guide](../docker-guidelines.md#when-to-use-authelia-sso)** - When to disable authentication for services
 - **[2FA Setup](../getting-started.md#set-up-2fa-with-authelia)** - Enable two-factor authentication
 - **[Access Control Rules](../docker-guidelines.md#authelia-bypass-example-jellyfin)** - Configure bypass rules for specific services
+

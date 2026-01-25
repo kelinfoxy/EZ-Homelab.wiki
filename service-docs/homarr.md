@@ -1,4 +1,4 @@
-# Homarr - Another Application Dashboard
+﻿# Homarr - Another Application Dashboard
 
 ## Table of Contents
 - [Overview](#overview)
@@ -46,20 +46,20 @@ Homarr is a customizable application dashboard with a focus on ease of use and i
 ### Homarr vs Homepage
 
 **Use Homarr if you want:**
-- ✅ GUI-based configuration (no YAML)
-- ✅ Drag-and-drop dashboard building
-- ✅ Built-in user authentication
-- ✅ Interactive widget management
-- ✅ Visual customization
-- ✅ More widget variety
-- ✅ Easier for non-technical users
+- âœ… GUI-based configuration (no YAML)
+- âœ… Drag-and-drop dashboard building
+- âœ… Built-in user authentication
+- âœ… Interactive widget management
+- âœ… Visual customization
+- âœ… More widget variety
+- âœ… Easier for non-technical users
 
 **Use Homepage if you want:**
-- ✅ YAML configuration (GitOps friendly)
-- ✅ Lighter resource usage
-- ✅ Faster performance
-- ✅ More mature project
-- ✅ Configuration as code
+- âœ… YAML configuration (GitOps friendly)
+- âœ… Lighter resource usage
+- âœ… Faster performance
+- âœ… More mature project
+- âœ… Configuration as code
 
 ### Common Use Cases
 
@@ -72,16 +72,16 @@ Homarr is a customizable application dashboard with a focus on ease of use and i
 ## How It Works
 
 ```
-User → Browser → Homarr Web UI
-                      ↓
+User â†’ Browser â†’ Homarr Web UI
+                      â†“
               Dashboard Editor
             (Drag-and-drop interface)
-                      ↓
-         ┌────────────┴────────────┐
-         ↓                         ↓
+                      â†“
+         â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+         â†“                         â†“
     App Tiles                  Widgets
     (Services)           (Live data, RSS, etc.)
-         ↓                         ↓
+         â†“                         â†“
     Click to access        API integrations
     service                (Sonarr, Radarr, etc.)
 ```
@@ -105,9 +105,9 @@ User → Browser → Homarr Web UI
 
 ```
 /opt/stacks/dashboards/homarr/
-├── data/           # Database and configs
-├── icons/          # Custom icons
-└── backups/        # Dashboard backups
+â”œâ”€â”€ data/           # Database and configs
+â”œâ”€â”€ icons/          # Custom icons
+â””â”€â”€ backups/        # Dashboard backups
 ```
 
 ### Environment Variables
@@ -251,7 +251,7 @@ homarr:
 ### User Management
 
 **Create Users:**
-1. Settings → Users → Add User
+1. Settings â†’ Users â†’ Add User
 2. Set username and password
 3. Assign permissions
 4. User can login and customize their dashboard
@@ -370,7 +370,7 @@ Stats: Library counts
 ### Multiple Dashboards
 
 **Create Multiple Boards:**
-1. Settings → Boards → New Board
+1. Settings â†’ Boards â†’ New Board
 2. Name and configure
 3. Switch between boards
 4. Different dashboards for different purposes:
@@ -402,7 +402,7 @@ Stats: Library counts
 
 **Enable Docker:**
 1. Mount Docker socket
-2. Settings → Docker → Enable
+2. Settings â†’ Docker â†’ Enable
 3. Select which containers to show
 4. Auto-discovery or manual
 
@@ -429,12 +429,12 @@ Stats: Library counts
 ### Backup and Restore
 
 **Manual Backup:**
-1. Settings → Backups
+1. Settings â†’ Backups
 2. Create backup
 3. Download JSON file
 
 **Restore:**
-1. Settings → Backups
+1. Settings â†’ Backups
 2. Upload backup file
 3. Select boards to restore
 
@@ -451,12 +451,12 @@ docker restart homarr
 ### Import/Export
 
 **Export Dashboard:**
-- Settings → Export → Download JSON
+- Settings â†’ Export â†’ Download JSON
 - Share with others
 - Version control
 
 **Import Dashboard:**
-- Settings → Import → Upload JSON
+- Settings â†’ Import â†’ Upload JSON
 - Community dashboards
 - Template boards
 
@@ -555,10 +555,10 @@ docker restart homarr
 
 ```bash
 # Reduce widget refresh rates
-# Edit widget → Change refresh interval
+# Edit widget â†’ Change refresh interval
 
 # Disable unused features
-# Settings → Integrations → Disable unused
+# Settings â†’ Integrations â†’ Disable unused
 
 # Check network latency
 # Ping services from Homarr container
@@ -722,3 +722,4 @@ Homarr is a user-friendly, interactive dashboard that offers:
 - Built-in auth is convenient
 - Can coexist with Homepage
 - Choose based on your preference and use case
+

@@ -1,4 +1,4 @@
-# Loki - Log Aggregation
+﻿# Loki - Log Aggregation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -155,3 +155,4 @@ Loki provides log aggregation offering:
 - Label logs appropriately
 
 Loki aggregates logs efficiently!
+

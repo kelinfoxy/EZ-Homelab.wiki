@@ -1,4 +1,4 @@
-# Docker Socket Proxy - Secure Docker Socket Access
+﻿# Docker Socket Proxy - Secure Docker Socket Access
 
 ## Table of Contents
 - [Overview](#overview)
@@ -86,16 +86,16 @@ docker-proxy:
 
 ```
 Management Tool (Traefik/Portainer/Dockge)
-     ↓
+     â†“
 TCP Connection to docker-proxy:2375
-     ↓
+     â†“
 Docker Socket Proxy (HAProxy)
-     ├─ Check permissions
-     ├─ Filter allowed endpoints
-     └─ Forward or block request
-     ↓
+     â”œâ”€ Check permissions
+     â”œâ”€ Filter allowed endpoints
+     â””â”€ Forward or block request
+     â†“
 Docker Socket (/var/run/docker.sock)
-     ↓
+     â†“
 Docker Engine
 ```
 
@@ -111,14 +111,14 @@ Docker Engine
 ### Permission Model
 
 **Environment variables control access:**
-- `CONTAINERS=1` → Allow container operations
-- `IMAGES=1` → Allow image operations
-- `NETWORKS=1` → Allow network operations
-- `VOLUMES=1` → Allow volume operations
-- `SERVICES=1` → Allow swarm service operations
-- `TASKS=1` → Allow swarm task operations
-- `SECRETS=1` → Allow secret operations
-- `POST=0` → Deny all write operations (read-only)
+- `CONTAINERS=1` â†’ Allow container operations
+- `IMAGES=1` â†’ Allow image operations
+- `NETWORKS=1` â†’ Allow network operations
+- `VOLUMES=1` â†’ Allow volume operations
+- `SERVICES=1` â†’ Allow swarm service operations
+- `TASKS=1` â†’ Allow swarm task operations
+- `SECRETS=1` â†’ Allow secret operations
+- `POST=0` â†’ Deny all write operations (read-only)
 
 ## Configuration in AI-Homelab
 
@@ -678,3 +678,4 @@ Docker Socket Proxy is a critical security component that:
 - Never expose proxy to internet
 - Monitor access logs
 - Essential security layer for homelab
+

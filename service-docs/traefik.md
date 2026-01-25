@@ -1,4 +1,4 @@
-# Traefik - Modern Reverse Proxy
+﻿# Traefik - Modern Reverse Proxy
 
 ## Table of Contents
 - [Overview](#overview)
@@ -46,11 +46,11 @@ Traefik is a modern HTTP reverse proxy and load balancer designed for microservi
 ## How It Works
 
 ```
-Internet → Your Domain → Router (Port 80/443) → Traefik
-                                                   ├→ Plex (plex.domain.com)
-                                                   ├→ Sonarr (sonarr.domain.com)
-                                                   ├→ Radarr (radarr.domain.com)
-                                                   └→ [Other Services]
+Internet â†’ Your Domain â†’ Router (Port 80/443) â†’ Traefik
+                                                   â”œâ†’ Plex (plex.domain.com)
+                                                   â”œâ†’ Sonarr (sonarr.domain.com)
+                                                   â”œâ†’ Radarr (radarr.domain.com)
+                                                   â””â†’ [Other Services]
 ```
 
 ### Request Flow
@@ -87,11 +87,11 @@ Traefik automatically:
 
 ```
 /opt/stacks/core/traefik/
-├── traefik.yml          # Static configuration
-├── dynamic/             # Dynamic routing rules
-│   ├── routes.yml       # Additional routes
-│   └── external.yml     # External service proxying
-└── acme.json           # SSL certificates (auto-generated)
+â”œâ”€â”€ traefik.yml          # Static configuration
+â”œâ”€â”€ dynamic/             # Dynamic routing rules
+â”‚   â”œâ”€â”€ routes.yml       # Additional routes
+â”‚   â””â”€â”€ external.yml     # External service proxying
+â””â”€â”€ acme.json           # SSL certificates (auto-generated)
 ```
 
 ### Static Configuration (`traefik.yml`)
@@ -355,19 +355,19 @@ docker inspect service-name | grep traefik
 **IMPORTANT:** When using DuckDNS for DNS challenge, only ONE service should request certificates:
 
 ```yaml
-# ✅ CORRECT: Only Traefik requests wildcard certificate
+# âœ… CORRECT: Only Traefik requests wildcard certificate
 traefik:
   labels:
     - "traefik.http.routers.traefik.tls.certresolver=letsencrypt"
     - "traefik.http.routers.traefik.tls.domains[0].main=${DOMAIN}"
     - "traefik.http.routers.traefik.tls.domains[0].sans=*.${DOMAIN}"
 
-# ✅ CORRECT: Other services just enable TLS
+# âœ… CORRECT: Other services just enable TLS
 other-service:
   labels:
     - "traefik.http.routers.service.tls=true"  # Uses wildcard cert
 
-# ❌ WRONG: Multiple services requesting individual certs
+# âŒ WRONG: Multiple services requesting individual certs
 other-service:
   labels:
     - "traefik.http.routers.service.tls.certresolver=letsencrypt"  # Causes conflicts!
@@ -428,8 +428,8 @@ certificatesResolvers:
 #### Router Port Forwarding
 
 Ensure these ports are forwarded to your server:
-- Port 80 (HTTP) → Required for Let's Encrypt challenges
-- Port 443 (HTTPS) → Required for HTTPS traffic
+- Port 80 (HTTP) â†’ Required for Let's Encrypt challenges
+- Port 443 (HTTPS) â†’ Required for HTTPS traffic
 
 #### acme.json Corruption
 
@@ -515,3 +515,4 @@ Understanding Traefik is crucial for managing your homelab effectively. Take tim
 - **[Traefik Labels Guide](../docker-guidelines.md#traefik-label-patterns)** - How to configure services for Traefik
 - **[SSL Certificate Setup](../getting-started.md#notes-about-ssl-certificates-from-letsencrypt-with-duckdns)** - How SSL certificates work with Traefik
 - **[External Host Proxying](../proxying-external-hosts.md)** - Route non-Docker services through Traefik
+

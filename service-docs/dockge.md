@@ -1,4 +1,4 @@
-# Dockge - Docker Compose Stack Manager
+﻿# Dockge - Docker Compose Stack Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -52,13 +52,13 @@ Dockge is a modern, self-hosted Docker Compose stack manager with a beautiful we
 ## How It Works
 
 ```
-User → Web Browser → Dockge UI
-                         ↓
+User â†’ Web Browser â†’ Dockge UI
+                         â†“
                    Compose Files
                 (/opt/stacks/...)
-                         ↓
+                         â†“
                    Docker Engine
-                         ↓
+                         â†“
               Running Containers
 ```
 
@@ -76,14 +76,14 @@ User → Web Browser → Dockge UI
 Dockge uses a simple directory structure:
 ```
 /opt/stacks/
-├── core/
-│   └── compose.yaml
-├── infrastructure/
-│   └── compose.yaml
-├── media/
-│   └── compose.yaml
-└── dashboards/
-    └── compose.yaml
+â”œâ”€â”€ core/
+â”‚   â””â”€â”€ compose.yaml
+â”œâ”€â”€ infrastructure/
+â”‚   â””â”€â”€ compose.yaml
+â”œâ”€â”€ media/
+â”‚   â””â”€â”€ compose.yaml
+â””â”€â”€ dashboards/
+    â””â”€â”€ compose.yaml
 ```
 
 Each folder is a "stack" with its compose file and volumes.
@@ -94,16 +94,16 @@ Each folder is a "stack" with its compose file and volumes.
 
 ```
 /opt/stacks/
-├── core/              # Core infrastructure stack
-├── infrastructure/    # Management and monitoring
-├── dashboards/        # Homepage, Homarr
-├── media/             # Plex, Sonarr, Radarr, etc.
-├── media-management/    # Media automation services
-├── homeassistant/     # Home automation
-├── productivity/      # Nextcloud, Gitea, etc.
-├── utilities/         # Vaultwarden, backups
-├── monitoring/        # Prometheus, Grafana
-└── development/       # GitLab, dev tools
+â”œâ”€â”€ core/              # Core infrastructure stack
+â”œâ”€â”€ infrastructure/    # Management and monitoring
+â”œâ”€â”€ dashboards/        # Homepage, Homarr
+â”œâ”€â”€ media/             # Plex, Sonarr, Radarr, etc.
+â”œâ”€â”€ media-management/    # Media automation services
+â”œâ”€â”€ homeassistant/     # Home automation
+â”œâ”€â”€ productivity/      # Nextcloud, Gitea, etc.
+â”œâ”€â”€ utilities/         # Vaultwarden, backups
+â”œâ”€â”€ monitoring/        # Prometheus, Grafana
+â””â”€â”€ development/       # GitLab, dev tools
 ```
 
 ### Environment Variables
@@ -299,7 +299,7 @@ dockge-agent:
 ```
 
 **In Main Dockge:**
-Settings → Agents → Add Agent
+Settings â†’ Agents â†’ Add Agent
 - Host: remote-server-ip
 - Port: 5002
 
@@ -568,8 +568,8 @@ for dir in */; do cd "$dir" && docker compose pull && docker compose up -d && cd
 ### Stack Naming
 
 Use clear, descriptive names:
-- ✅ `media`, `dashboards`, `productivity`
-- ❌ `stack1`, `test`, `mystack`
+- âœ… `media`, `dashboards`, `productivity`
+- âŒ `stack1`, `test`, `mystack`
 
 ### Organize by Function
 
@@ -598,3 +598,4 @@ As the main tool you'll use to manage your homelab, take time to familiarize you
 - Regular backups of `/opt/stacks`
 - Monitor resource usage
 - Review logs regularly
+

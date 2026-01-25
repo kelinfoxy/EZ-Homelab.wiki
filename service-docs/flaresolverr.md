@@ -1,4 +1,4 @@
-# FlareSolverr - Cloudflare Bypass Proxy
+﻿# FlareSolverr - Cloudflare Bypass Proxy
 
 ## Table of Contents
 - [Overview](#overview)
@@ -49,18 +49,18 @@ FlareSolverr is a proxy server that solves Cloudflare and DDoS-GUARD challenges 
 ## How It Works
 
 ```
-Prowlarr → Indexer (Protected by Cloudflare)
-       ↓
+Prowlarr â†’ Indexer (Protected by Cloudflare)
+       â†“
 Cloudflare Challenge Detected
-       ↓
-Prowlarr → FlareSolverr API
-       ↓
+       â†“
+Prowlarr â†’ FlareSolverr API
+       â†“
 FlareSolverr Opens Headless Browser
-       ↓
+       â†“
 Solves Cloudflare Challenge
-       ↓
+       â†“
 Returns Cookies/Content to Prowlarr
-       ↓
+       â†“
 Prowlarr Accesses Indexer Successfully
 ```
 
@@ -163,7 +163,7 @@ flaresolverr:
 
 ### Prowlarr Integration
 
-**Settings → Indexers → FlareSolverr:**
+**Settings â†’ Indexers â†’ FlareSolverr:**
 
 1. **Tags:** Create tag "flaresolverr"
 2. **Host:** `http://flaresolverr:8191`
@@ -172,7 +172,7 @@ flaresolverr:
 
 **Tag Indexers:**
 - Edit indexer that needs FlareSolverr
-- Tags → Add "flaresolverr"
+- Tags â†’ Add "flaresolverr"
 - Save
 
 **When to Tag:**
@@ -256,7 +256,7 @@ docker exec prowlarr curl http://flaresolverr:8191/health
 # 4. Rate limiting
 
 # Verify tag
-# Prowlarr → Indexers → Edit indexer → Tags
+# Prowlarr â†’ Indexers â†’ Edit indexer â†’ Tags
 
 # Check FlareSolverr logs
 docker logs flaresolverr | tail -50
@@ -411,3 +411,4 @@ FlareSolverr is the Cloudflare bypass proxy offering:
 - Internal Docker network only
 
 FlareSolverr enables access to Cloudflare-protected indexers automatically!
+

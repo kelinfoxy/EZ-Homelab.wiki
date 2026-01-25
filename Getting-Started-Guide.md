@@ -1,4 +1,4 @@
-# Getting Started Guide
+﻿# Getting Started Guide
 
 Welcome to your AI-powered homelab! This guide will walk you through setting up your production-ready infrastructure with Dockge, Traefik, Authelia, and [50+ services](services-overview.md).
 
@@ -16,13 +16,13 @@ Welcome to your AI-powered homelab! This guide will walk you through setting up 
 
 Choose the setup method that works best for you:
 
-### 🚀 Automated Setup (Recommended)
+### ðŸš€ Automated Setup (Recommended)
 For most users, the automated scripts handle everything. See [Automated Setup Guide](automated-setup.md) for step-by-step instructions.
 
-### 🔧 Manual Setup
+### ðŸ”§ Manual Setup
 If you prefer manual control or the automated script fails, see the [Manual Setup Guide](manual-setup.md) for detailed instructions.
 
-### 🤖 AI-Assisted Setup
+### ðŸ¤– AI-Assisted Setup
 Learn how to use VS Code with GitHub Copilot for AI-powered homelab management. See [AI VS Code Setup](ai-vscode-setup.md).
 
 ## How It All Works
@@ -40,3 +40,4 @@ After setup, learn what to do with your running homelab. See [Post-Setup Guide](
 ## On-Demand Remote Services
 
 For advanced users: Learn how to set up lazy-loading services on remote servers (like Raspberry Pi) that start automatically when accessed. See [On-Demand Remote Services](Ondemand-Remote-Services.md).
+

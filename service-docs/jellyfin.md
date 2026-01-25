@@ -1,4 +1,4 @@
-# Jellyfin - Open-Source Media Server
+﻿# Jellyfin - Open-Source Media Server
 
 ## Table of Contents
 - [Overview](#overview)
@@ -57,16 +57,16 @@ Jellyfin is a free, open-source media server forked from Emby. It provides compl
 ## How It Works
 
 ```
-Media Files → Jellyfin Server (scans and organizes)
-                    ↓
+Media Files â†’ Jellyfin Server (scans and organizes)
+                    â†“
           Metadata Enrichment
           (TheMovieDB, MusicBrainz, etc.)
-                    ↓
-         ┌──────────┴──────────┐
-         ↓                     ↓
+                    â†“
+         â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+         â†“                     â†“
     Direct Play              Transcoding
     (Compatible)         (Hardware Accel)
-         ↓                     ↓
+         â†“                     â†“
     Jellyfin Apps        Jellyfin Apps
     (All Devices)       (Any Browser)
 ```
@@ -87,15 +87,15 @@ Media Files → Jellyfin Server (scans and organizes)
 
 ```
 /opt/stacks/media/jellyfin/
-├── config/                    # Jellyfin configuration
-├── cache/                     # Temporary cache
-└── transcode/                 # Transcoding temp files
+â”œâ”€â”€ config/                    # Jellyfin configuration
+â”œâ”€â”€ cache/                     # Temporary cache
+â””â”€â”€ transcode/                 # Transcoding temp files
 
 /mnt/media/
-├── movies/                    # Movie files
-├── tv/                       # TV show files
-├── music/                    # Music files
-└── photos/                   # Photo files
+â”œâ”€â”€ movies/                    # Movie files
+â”œâ”€â”€ tv/                       # TV show files
+â”œâ”€â”€ music/                    # Music files
+â””â”€â”€ photos/                   # Photo files
 ```
 
 ### Environment Variables
@@ -235,24 +235,24 @@ jellyfin:
 ### Adding Libraries
 
 **Add Movie Library:**
-1. Dashboard → Libraries → Add Media Library
+1. Dashboard â†’ Libraries â†’ Add Media Library
 2. Content type: Movies
 3. Display name: Movies
-4. Folders → Add → `/data/movies`
+4. Folders â†’ Add â†’ `/data/movies`
 5. Preferred language: English
 6. Country: United States
 7. Save
 
 **Add TV Library:**
-1. Dashboard → Libraries → Add Media Library
+1. Dashboard â†’ Libraries â†’ Add Media Library
 2. Content type: Shows
 3. Display name: TV Shows
-4. Folders → Add → `/data/tvshows`
+4. Folders â†’ Add â†’ `/data/tvshows`
 5. Save
 
 **Add Music Library:**
 1. Content type: Music
-2. Folders → Add → `/data/music`
+2. Folders â†’ Add â†’ `/data/music`
 3. Save
 
 ### File Naming Conventions
@@ -297,37 +297,37 @@ Example:
 ### Scanning Libraries
 
 **Manual Scan:**
-- Dashboard → Libraries → Scan All Libraries
+- Dashboard â†’ Libraries â†’ Scan All Libraries
 - Or click scan icon on specific library
 
 **Scheduled Scanning:**
-- Dashboard → Scheduled Tasks → Scan Media Library
+- Dashboard â†’ Scheduled Tasks â†’ Scan Media Library
 - Configure scan interval
 
 **Real-time Monitoring:**
-- Dashboard → Libraries → Enable real-time monitoring
+- Dashboard â†’ Libraries â†’ Enable real-time monitoring
 - Watches for file changes
 
 ### Metadata Management
 
 **Providers:**
-- Dashboard → Libraries → Select library → Manage Library
+- Dashboard â†’ Libraries â†’ Select library â†’ Manage Library
 - Metadata providers: TheMovieDB, TVDb, OMDb, etc.
 - Order determines priority
 
 **Identify Item:**
 1. Select item with wrong metadata
-2. ... → Identify
+2. ... â†’ Identify
 3. Search by name or TMDB/TVDb ID
 4. Select correct match
 
 **Edit Metadata:**
-- ... → Edit Metadata
+- ... â†’ Edit Metadata
 - Change title, description, images, etc.
 - Lock fields to prevent overwriting
 
 **Refresh Metadata:**
-- ... → Refresh Metadata
+- ... â†’ Refresh Metadata
 - Re-scrapes from providers
 
 ### Collections
@@ -337,7 +337,7 @@ Example:
 - Example: "Marvel Cinematic Universe" for all MCU movies
 
 **Manual Collections:**
-1. Dashboard → Collections → New Collection
+1. Dashboard â†’ Collections â†’ New Collection
 2. Name collection
 3. Add movies/shows
 4. Set sorting and display options
@@ -359,7 +359,7 @@ Example:
    ```
 
 2. **Enable in Jellyfin:**
-   - Dashboard → Playback → Transcoding
+   - Dashboard â†’ Playback â†’ Transcoding
    - Hardware acceleration: Intel QuickSync (QSV)
    - Enable hardware decoding for: H264, HEVC, VP9, AV1
    - Enable hardware encoding for: H264, HEVC
@@ -373,7 +373,7 @@ Example:
    ```
 
 2. **Enable in Jellyfin:**
-   - Dashboard → Playback → Transcoding
+   - Dashboard â†’ Playback â†’ Transcoding
    - Hardware acceleration: Nvidia NVENC
    - Enable codecs
    - Save
@@ -390,17 +390,17 @@ jellyfin:
     - render
 ```
 
-Dashboard → Transcoding → VAAPI
+Dashboard â†’ Transcoding â†’ VAAPI
 
 **Verify Hardware Transcoding:**
 - Play a video that requires transcoding
-- Dashboard → Activity
+- Dashboard â†’ Activity
 - Check encoding method shows (hw)
 
 ### User Management
 
 **Add Users:**
-1. Dashboard → Users → Add User
+1. Dashboard â†’ Users â†’ Add User
 2. Enter username and password
 3. Configure library access
 4. Set permissions
@@ -418,7 +418,7 @@ Dashboard → Transcoding → VAAPI
 ### Plugins
 
 **Install Plugins:**
-1. Dashboard → Plugins → Catalog
+1. Dashboard â†’ Plugins â†’ Catalog
 2. Browse available plugins
 3. Install desired plugins
 4. Restart Jellyfin
@@ -435,12 +435,12 @@ Dashboard → Transcoding → VAAPI
 
 **Third-Party Repositories:**
 - Add custom plugin repositories
-- Dashboard → Plugins → Repositories
+- Dashboard â†’ Plugins â†’ Repositories
 
 ### SyncPlay (Watch Together)
 
 **Enable:**
-- Dashboard → Plugins → SyncPlay
+- Dashboard â†’ Plugins â†’ SyncPlay
 - Restart Jellyfin
 
 **Use:**
@@ -462,7 +462,7 @@ Dashboard → Transcoding → VAAPI
 - Or IPTV source (m3u playlist)
 
 **Setup:**
-1. Dashboard → Live TV
+1. Dashboard â†’ Live TV
 2. Add TV source:
    - Tuner device (network device auto-detected)
    - Or IPTV (M3U URL)
@@ -507,7 +507,7 @@ sudo chown -R 1000:1000 /mnt/media/
 docker exec jellyfin ls /data/movies
 
 # Manual scan from UI
-# Dashboard → Libraries → Scan All Libraries
+# Dashboard â†’ Libraries â†’ Scan All Libraries
 
 # Check logs
 docker logs jellyfin | grep -i scan
@@ -582,10 +582,10 @@ docker exec jellyfin ffmpeg -hwaccel vaapi -i /data/movies/sample.mkv -c:v h264_
 docker exec jellyfin ping -c 3 api.themoviedb.org
 
 # Verify metadata providers enabled
-# Dashboard → Libraries → Library → Metadata providers
+# Dashboard â†’ Libraries â†’ Library â†’ Metadata providers
 
 # Force metadata refresh
-# Select item → Refresh Metadata → Replace all metadata
+# Select item â†’ Refresh Metadata â†’ Replace all metadata
 
 # Check naming conventions
 # Ensure files follow Jellyfin naming standards
@@ -627,7 +627,7 @@ volumes:
 ```
 
 **Settings:**
-- Dashboard → Playback → Transcoding
+- Dashboard â†’ Playback â†’ Transcoding
 - Transcoding thread count: Number of CPU cores
 - Hardware acceleration: Enabled
 - H264 encoding CRF: 23 (lower = better quality, more CPU)
@@ -650,7 +650,7 @@ docker start jellyfin
 ### Network Optimization
 
 **Settings:**
-- Dashboard → Networking
+- Dashboard â†’ Networking
 - LAN Networks: 192.168.0.0/16,172.16.0.0/12,10.0.0.0/8
 - Enable automatic port mapping: Yes
 - Public HTTPS port: 8920 (if using)
@@ -665,7 +665,7 @@ jellyfin:
     - /opt/stacks/media/jellyfin/cache:/cache
 ```
 
-Dashboard → System → Caching:
+Dashboard â†’ System â†’ Caching:
 - Clear image cache periodically
 - Set cache expiration
 
@@ -777,3 +777,4 @@ Jellyfin is the leading open-source media server offering:
 - Privacy-first approach
 
 Jellyfin is the best choice for users who want complete control, privacy, and all features without subscriptions!
+

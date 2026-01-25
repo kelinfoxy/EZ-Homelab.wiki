@@ -1,4 +1,4 @@
-# MotionEye - Camera Surveillance
+﻿# MotionEye - Camera Surveillance
 
 ## Table of Contents
 - [Overview](#overview)
@@ -90,16 +90,16 @@ motioneye:
    - **Set password immediately!**
 
 3. **Add Camera:**
-   - Click "+" or hamburger menu → Add Camera
+   - Click "+" or hamburger menu â†’ Add Camera
    - Camera Type: Network Camera, Simple MJPEG, RTSP, etc.
    - URL: `rtsp://username:password@camera_ip:554/stream`
    - Test and save
 
 4. **Configure Motion Detection:**
    - Select camera
-   - Motion Detection → Enable
+   - Motion Detection â†’ Enable
    - Frame Change Threshold: 1-5% typical
-   - Motion Notifications → Email or webhook
+   - Motion Notifications â†’ Email or webhook
 
 5. **Recording:**
    - Recording Mode: Continuous or Motion Triggered
@@ -134,3 +134,4 @@ MotionEye provides free, local video surveillance with motion detection, recordi
 - Use RTSP for best quality
 
 MotionEye turns any camera into a smart surveillance system!
+

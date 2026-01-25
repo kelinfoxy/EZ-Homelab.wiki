@@ -1,4 +1,4 @@
-# Radarr - Movie Automation
+﻿# Radarr - Movie Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -55,25 +55,25 @@ Radarr is a movie collection manager and automation tool for Usenet and BitTorre
 
 ```
 New Movie Release
-       ↓
+       â†“
 Radarr Checks RSS Feeds (Prowlarr)
-       ↓
+       â†“
 Evaluates Releases (Quality, Size, Custom Formats)
-       ↓
+       â†“
 Sends Best Release to Downloader
 (qBittorrent via Gluetun VPN)
-       ↓
+       â†“
 Monitors Download Progress
-       ↓
+       â†“
 Download Completes
-       ↓
+       â†“
 Radarr Imports File
-       ↓
+       â†“
 Renames & Moves to Library
 (/mnt/media/movies/)
-       ↓
+       â†“
 Plex/Jellyfin Auto-Scans
-       ↓
+       â†“
 Movie Available for Watching
 ```
 
@@ -193,17 +193,17 @@ volumes:
    - Domain: `https://radarr.yourdomain.com`
 
 3. **Initial Configuration:**
-   - Settings → Media Management
-   - Settings → Profiles
-   - Settings → Indexers (via Prowlarr)
-   - Settings → Download Clients
+   - Settings â†’ Media Management
+   - Settings â†’ Profiles
+   - Settings â†’ Indexers (via Prowlarr)
+   - Settings â†’ Download Clients
 
 ### Media Management Settings
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 
-1. **Rename Movies:** ✓ Enable
-2. **Replace Illegal Characters:** ✓ Enable
+1. **Rename Movies:** âœ“ Enable
+2. **Replace Illegal Characters:** âœ“ Enable
 3. **Standard Movie Format:**
    ```
    {Movie Title} ({Release Year}) {Quality Full}
@@ -221,20 +221,20 @@ volumes:
    - This is where movies will be stored
 
 **File Management:**
-- ✓ Unmonitor Deleted Movies
-- ✓ Download Propers and Repacks: Prefer and Upgrade
-- ✓ Analyze video files
-- ✓ Use Hardlinks instead of Copy: Important for space saving!
+- âœ“ Unmonitor Deleted Movies
+- âœ“ Download Propers and Repacks: Prefer and Upgrade
+- âœ“ Analyze video files
+- âœ“ Use Hardlinks instead of Copy: Important for space saving!
 - Minimum Free Space: 100 MB
-- ✓ Import Extra Files: Subtitles (srt, sub)
+- âœ“ Import Extra Files: Subtitles (srt, sub)
 
 ### Quality Profiles
 
-**Settings → Profiles → Quality Profiles:**
+**Settings â†’ Profiles â†’ Quality Profiles:**
 
 **HD-1080p Profile (Recommended):**
 1. Create new profile: "HD-1080p"
-2. Upgrades Allowed: ✓
+2. Upgrades Allowed: âœ“
 3. Upgrade Until: Bluray-1080p
 4. Minimum Custom Format Score: 0
 5. Upgrade Until Custom Format Score: 10000
@@ -255,36 +255,36 @@ https://trash-guides.info/Radarr/Radarr-Setup-Quality-Profiles/
 
 ### Download Client Setup
 
-**Settings → Download Clients → Add → qBittorrent:**
+**Settings â†’ Download Clients â†’ Add â†’ qBittorrent:**
 
 1. **Name:** qBittorrent
-2. **Enable:** ✓
+2. **Enable:** âœ“
 3. **Host:** `gluetun` (if qBittorrent behind VPN)
 4. **Port:** `8080`
 5. **Username:** `admin`
 6. **Password:** Your password
 7. **Category:** `movies-radarr`
 8. **Priority:** Normal
-9. **Test → Save**
+9. **Test â†’ Save**
 
 **Settings:**
-- ✓ Remove Completed: Download completed and seeding
-- ✓ Remove Failed: Failed downloads
+- âœ“ Remove Completed: Download completed and seeding
+- âœ“ Remove Failed: Failed downloads
 
 ### Indexer Setup (via Prowlarr)
 
 Radarr should get indexers automatically from Prowlarr:
 
 **Check Sync:**
-1. Settings → Indexers
+1. Settings â†’ Indexers
 2. Should see synced indexers from Prowlarr
 3. Test: Each should show "Successful"
 
 **If Not Synced:**
-- Prowlarr → Settings → Apps → Add Radarr
+- Prowlarr â†’ Settings â†’ Apps â†’ Add Radarr
 - Prowlarr Server: `http://prowlarr:9696`
 - Radarr Server: `http://radarr:7878`
-- API Key: From Radarr → Settings → General
+- API Key: From Radarr â†’ Settings â†’ General
 
 ### Adding Your First Movie
 
@@ -295,7 +295,7 @@ Radarr should get indexers automatically from Prowlarr:
    - Root Folder: `/movies`
    - Quality Profile: HD-1080p
    - Minimum Availability: Released (or Physical/Web)
-   - ✓ Start search for movie
+   - âœ“ Start search for movie
 5. **Add Movie**
 
 Radarr will:
@@ -311,7 +311,7 @@ Radarr will:
 
 Custom Formats are the powerhouse of Radarr v4+, allowing precise control over releases.
 
-**Settings → Custom Formats:**
+**Settings â†’ Custom Formats:**
 
 **Common Custom Formats:**
 
@@ -379,16 +379,16 @@ https://trash-guides.info/Radarr/radarr-setup-custom-formats/
 - James Bond
 - etc.
 
-**Settings → Metadata:**
-- ✓ Enable Collections
+**Settings â†’ Metadata:**
+- âœ“ Enable Collections
 
 **Managing Collections:**
-- Movies → Collections tab
+- Movies â†’ Collections tab
 - View all movies in collection
 - Add entire collection at once
 
 **Auto-add Collection:**
-- Edit movie → Collection → Monitor Collection
+- Edit movie â†’ Collection â†’ Monitor Collection
 - Automatically adds all movies in franchise
 
 ### Multiple Radarr Instances
@@ -421,10 +421,10 @@ radarr-4k:
 
 **Automatically add movies from lists:**
 
-**Settings → Import Lists:**
+**Settings â†’ Import Lists:**
 
 **Trakt Lists:**
-1. Add → Trakt List
+1. Add â†’ Trakt List
 2. Authenticate with Trakt
 3. List Type: Watchlist, Popular, Trending, etc.
 4. Quality Profile: HD-1080p
@@ -433,7 +433,7 @@ radarr-4k:
 7. Save
 
 **IMDb Lists:**
-1. Add → IMDb Lists
+1. Add â†’ IMDb Lists
 2. List ID: From IMDb list URL
 3. Configure quality and monitoring
 
@@ -448,7 +448,7 @@ radarr-4k:
 
 ### Notifications
 
-**Settings → Connect → Add Notification:**
+**Settings â†’ Connect â†’ Add Notification:**
 
 **Popular Notifications:**
 - **Plex:** Update library on import
@@ -460,17 +460,17 @@ radarr-4k:
 - **Webhook:** Custom integrations
 
 **Example: Plex**
-1. Add → Plex Media Server
+1. Add â†’ Plex Media Server
 2. Host: `plex`
 3. Port: `32400`
 4. Auth Token: From Plex
 5. Triggers: On Download, On Import, On Upgrade
-6. Update Library: ✓
-7. Test → Save
+6. Update Library: âœ“
+7. Test â†’ Save
 
 ### Custom Scripts
 
-**Settings → Connect → Custom Script:**
+**Settings â†’ Connect â†’ Custom Script:**
 
 Run scripts on events:
 - On Grab
@@ -487,7 +487,7 @@ Run scripts on events:
 
 ### Quality Definitions
 
-**Settings → Quality:**
+**Settings â†’ Quality:**
 
 Adjust size limits for qualities:
 
@@ -508,13 +508,13 @@ Adjust size limits for qualities:
 
 ```bash
 # Check indexers
-# Settings → Indexers → Test All
+# Settings â†’ Indexers â†’ Test All
 
 # Check Prowlarr
 docker logs prowlarr | grep radarr
 
 # Manual search movie
-# Movies → Movie → Manual Search → View logs
+# Movies â†’ Movie â†’ Manual Search â†’ View logs
 
 # Common causes:
 # - No indexers
@@ -527,7 +527,7 @@ docker logs prowlarr | grep radarr
 
 ```bash
 # Check download client
-# Settings → Download Clients → Test
+# Settings â†’ Download Clients â†’ Test
 
 # Check permissions
 ls -la /mnt/downloads/
@@ -551,7 +551,7 @@ docker logs radarr | grep -i import
 
 ```bash
 # Edit movie
-# Movies → Movie → Edit
+# Movies â†’ Movie â†’ Edit
 
 # Search for correct movie
 # Remove and re-add if necessary
@@ -566,13 +566,13 @@ docker logs radarr | grep -i import
 # Movie keeps downloading
 
 # Check quality profile cutoff
-# Settings → Profiles → Cutoff should be set
+# Settings â†’ Profiles â†’ Cutoff should be set
 
 # Check custom format scoring
 # May be scoring new releases higher
 
 # Lock quality
-# Edit movie → Set specific quality → Don't upgrade
+# Edit movie â†’ Set specific quality â†’ Don't upgrade
 ```
 
 ### Hardlink Errors
@@ -613,7 +613,7 @@ docker start radarr
 
 ### RSS Sync Interval
 
-**Settings → Indexers → Options:**
+**Settings â†’ Indexers â†’ Options:**
 - RSS Sync Interval: 60 minutes (default)
 - Movies release less frequently than TV
 - Can increase interval to reduce load
@@ -628,27 +628,27 @@ docker stop radarr
 sqlite3 /opt/stacks/media/radarr/config/radarr.db "VACUUM;"
 
 # Reduce history
-# Settings → General → History Cleanup: 30 days
+# Settings â†’ General â†’ History Cleanup: 30 days
 
 docker start radarr
 ```
 
 ### Optimize Scanning
 
-**Settings → Media Management:**
+**Settings â†’ Media Management:**
 - Analyze video files: No (if not needed)
 - Rescan folder after refresh: Only if changed
 
 ### Limit Concurrent Downloads
 
-**Settings → Download Clients:**
+**Settings â†’ Download Clients:**
 - Maximum Downloads: 5 (reasonable limit)
 - Prevents overwhelming bandwidth
 
 ## Security Best Practices
 
 1. **Enable Authentication:**
-   - Settings → General → Security
+   - Settings â†’ General â†’ Security
    - Authentication: Required (Basic or Forms)
 
 2. **API Key Security:**
@@ -710,7 +710,7 @@ docker start radarr
 
 ### Radarr + Plex/Jellyfin
 - Auto-update library on import
-- Settings → Connect → Plex/Jellyfin
+- Settings â†’ Connect â†’ Plex/Jellyfin
 
 ### Radarr + Prowlarr
 - Centralized indexer management
@@ -768,3 +768,4 @@ Radarr is the essential movie automation tool offering:
 - Test indexers periodically
 
 Sonarr + Radarr + Prowlarr + qBittorrent = Complete media automation!
+

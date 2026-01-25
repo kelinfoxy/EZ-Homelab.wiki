@@ -1,4 +1,4 @@
-# Watchtower - Automated Container Updates
+﻿# Watchtower - Automated Container Updates
 
 ## Table of Contents
 - [Overview](#overview)
@@ -51,18 +51,18 @@ Watchtower is an automated Docker container update service that monitors running
 
 ```
 Watchtower (scheduled check)
-     ↓
+     â†“
 Check Docker Hub for new images
-     ↓
+     â†“
 Compare with local image digests
-     ↓
+     â†“
 If new version found:
-     ├─ Pull new image
-     ├─ Stop old container
-     ├─ Remove old container
-     ├─ Create new container (same config)
-     ├─ Start new container
-     └─ Remove old image (optional)
+     â”œâ”€ Pull new image
+     â”œâ”€ Stop old container
+     â”œâ”€ Remove old container
+     â”œâ”€ Create new container (same config)
+     â”œâ”€ Start new container
+     â””â”€ Remove old image (optional)
 ```
 
 ### Update Process
@@ -78,7 +78,7 @@ If new version found:
 
 ### What Gets Preserved
 
-✅ **Preserved:**
+âœ… **Preserved:**
 - Volumes and data
 - Networks
 - Environment variables
@@ -86,7 +86,7 @@ If new version found:
 - Port mappings
 - Restart policy
 
-❌ **Not Preserved:**
+âŒ **Not Preserved:**
 - Running processes inside container
 - Temporary files in container filesystem
 - In-memory data
@@ -577,3 +577,4 @@ Watchtower automates container updates, providing:
 - Have rollback plan
 - Test in dry-run mode first
 - Backup before major updates
+

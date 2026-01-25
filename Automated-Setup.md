@@ -1,4 +1,4 @@
-# Automated Setup (Recommended)
+﻿# Automated Setup (Recommended)
 
 For most users, the automated setup script handles everything from system preparation to deployment.
 
@@ -78,27 +78,27 @@ For most users, the automated setup script handles everything from system prepar
 The `ez-homelab.sh` script is a comprehensive first-run configuration tool:
 
 **System Preparation:**
-- ✅ Pre-flight checks (internet connectivity, disk space 50GB+)
-- ✅ Updates system packages
-- ✅ Installs required packages (git, curl, etc.)
-- ✅ Installs Docker Engine + Compose V2 (if not present)
-- ✅ Configures user permissions (docker, sudo groups)
-- ✅ Sets up firewall (UFW with SSH, HTTP, HTTPS)
-- ✅ Enables SSH server
+- âœ… Pre-flight checks (internet connectivity, disk space 50GB+)
+- âœ… Updates system packages
+- âœ… Installs required packages (git, curl, etc.)
+- âœ… Installs Docker Engine + Compose V2 (if not present)
+- âœ… Configures user permissions (docker, sudo groups)
+- âœ… Sets up firewall (UFW with SSH, HTTP, HTTPS)
+- âœ… Enables SSH server
 
 **Authelia Configuration (Interactive):**
-- ✅ Generates three cryptographic secrets (JWT, session, encryption)
-- ✅ Prompts for admin username (default: admin)
-- ✅ Prompts for secure password with confirmation
-- ✅ Prompts for admin email address
-- ✅ Generates argon2id password hash using Docker (30-60s process)
-- ✅ Validates Docker is available before password operations
-- ✅ Saves credentials securely for deployment script
+- âœ… Generates three cryptographic secrets (JWT, session, encryption)
+- âœ… Prompts for admin username (default: admin)
+- âœ… Prompts for secure password with confirmation
+- âœ… Prompts for admin email address
+- âœ… Generates argon2id password hash using Docker (30-60s process)
+- âœ… Validates Docker is available before password operations
+- âœ… Saves credentials securely for deployment script
 
 **Infrastructure Setup:**
-- ✅ Creates directory structure (`/opt/stacks/`)
-- ✅ Sets up Docker networks (homelab, traefik, dockerproxy, media)
-- ✅ Detects NVIDIA GPU and offers driver installation
+- âœ… Creates directory structure (`/opt/stacks/`)
+- âœ… Sets up Docker networks (homelab, traefik, dockerproxy, media)
+- âœ… Detects NVIDIA GPU and offers driver installation
 
 **Safety Features:**
 - Skips completed steps (safe to re-run)

@@ -1,4 +1,4 @@
-# Nextcloud - Private Cloud Storage
+﻿# Nextcloud - Private Cloud Storage
 
 ## Table of Contents
 - [Overview](#overview)
@@ -293,3 +293,4 @@ Nextcloud is your private cloud offering:
 - Keep updated for security
 
 Nextcloud puts you in control of your data!
+

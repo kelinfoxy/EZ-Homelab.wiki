@@ -1,4 +1,4 @@
-# Home Assistant - Home Automation Platform
+﻿# Home Assistant - Home Automation Platform
 
 ## Table of Contents
 - [Overview](#overview)
@@ -82,7 +82,7 @@ Triggered actions:
 - **Condition:** Requirements to continue
 - **Action:** What happens
 
-Example: Motion detected → If after sunset → Turn on lights
+Example: Motion detected â†’ If after sunset â†’ Turn on lights
 
 ### Scripts
 Reusable action sequences:
@@ -92,8 +92,8 @@ Reusable action sequences:
 
 ### Scenes
 Saved states of devices:
-- "Movie Time" → Dims lights, closes blinds
-- "Good Night" → Turns off everything
+- "Movie Time" â†’ Dims lights, closes blinds
+- "Good Night" â†’ Turns off everything
 - One-click activation
 
 ## Configuration in AI-Homelab
@@ -229,7 +229,7 @@ home-assistant:
    ```
 
    Then in UI:
-   - Settings → Devices & Services → Add Integration
+   - Settings â†’ Devices & Services â†’ Add Integration
    - Search "HACS"
    - Authorize with GitHub account
    - HACS now available in sidebar
@@ -272,7 +272,7 @@ home-assistant:
 ### Adding Integrations
 
 **UI Method:**
-1. Settings → Devices & Services
+1. Settings â†’ Devices & Services
 2. "+ Add Integration"
 3. Search for integration
 4. Follow setup wizard
@@ -291,12 +291,12 @@ mqtt:
 
 ### Visual Editor
 
-1. **Settings → Automations & Scenes → Create Automation**
+1. **Settings â†’ Automations & Scenes â†’ Create Automation**
 
 2. **Choose Trigger:**
    - Time
    - Device state change
-   - Numeric state (temperature > 75°F)
+   - Numeric state (temperature > 75Â°F)
    - Event
    - Webhook
 
@@ -403,7 +403,7 @@ docker exec home-assistant python -m homeassistant --script check_config
 
 ```bash
 # Validate configuration
-# Settings → System → Check Configuration
+# Settings â†’ System â†’ Check Configuration
 
 # Or via command line:
 docker exec home-assistant python -m homeassistant --script check_config
@@ -416,14 +416,14 @@ docker exec home-assistant cat /config/configuration.yaml
 
 ```bash
 # Check logs for integration
-# Settings → System → Logs
+# Settings â†’ System â†’ Logs
 # Filter by integration name
 
 # Reload integration
-# Settings → Devices & Services → Integration → Reload
+# Settings â†’ Devices & Services â†’ Integration â†’ Reload
 
 # Remove and re-add if persistent
-# Settings → Devices & Services → Integration → Delete
+# Settings â†’ Devices & Services â†’ Integration â†’ Delete
 # Then add again
 ```
 
@@ -457,7 +457,7 @@ docker exec -it home-assistant bash
 ls -lh /config/home-assistant_v2.db
 
 # If large (>1GB), purge old data
-# In UI: Settings → System → Repair → Database
+# In UI: Settings â†’ System â†’ Repair â†’ Database
 # Or configure in configuration.yaml:
 
 recorder:
@@ -483,7 +483,7 @@ docker start home-assistant
 ```
 
 **Automated Backup:**
-Use Home Assistant's built-in backup (Settings → System → Backups), or setup scheduled backups with the Backrest service in utilities stack.
+Use Home Assistant's built-in backup (Settings â†’ System â†’ Backups), or setup scheduled backups with the Backrest service in utilities stack.
 
 ### Secrets Management
 
@@ -520,7 +520,7 @@ Thousands of community integrations:
 - **Grocy:** Grocery management
 
 **Install from HACS:**
-1. HACS → Integrations
+1. HACS â†’ Integrations
 2. Search for integration
 3. Download
 4. Restart Home Assistant
@@ -549,7 +549,7 @@ Jinja2 templates for dynamic values:
 ### Voice Control
 
 **Alexa:**
-- Settings → Integrations → Alexa
+- Settings â†’ Integrations â†’ Alexa
 - Expose entities to Alexa
 - "Alexa, turn on living room lights"
 
@@ -613,3 +613,4 @@ Home Assistant is the ultimate home automation platform offering:
 - Read changelogs before updating
 
 Home Assistant gives you complete control of your smart home!
+

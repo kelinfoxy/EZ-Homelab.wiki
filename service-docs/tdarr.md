@@ -1,4 +1,4 @@
-# Tdarr - Transcoding Automation
+﻿# Tdarr - Transcoding Automation
 
 ## Table of Contents
 - [Overview](#overview)
@@ -32,9 +32,9 @@ Tdarr is a distributed transcoding system for automating media library transcodi
 - **Plugin System:** 500+ pre-made plugins
 - **Hardware Acceleration:** NVIDIA, Intel QSV, AMD
 - **Health Checks:** Identify corrupted files
-- **Codec Conversion:** H.264 → H.265, VP9, AV1
+- **Codec Conversion:** H.264 â†’ H.265, VP9, AV1
 - **Audio/Subtitle Management:** Remove unwanted tracks
-- **Container Remux:** MKV → MP4, etc.
+- **Container Remux:** MKV â†’ MP4, etc.
 - **Scheduling:** Transcode during specific hours
 - **Library Statistics:** Codec breakdown, space usage
 - **Web UI:** Modern interface with dark mode
@@ -56,21 +56,21 @@ Tdarr is a distributed transcoding system for automating media library transcodi
 
 ```
 Tdarr Scans Media Library
-        ↓
+        â†“
 Analyzes Each File
 (Codec, resolution, audio tracks, etc.)
-        ↓
+        â†“
 Compares Against Rules/Plugins
-        ↓
-Files Needing Transcoding → Queue
-        ↓
+        â†“
+Files Needing Transcoding â†’ Queue
+        â†“
 Worker Nodes Process Queue
 (Using CPU or GPU)
-        ↓
+        â†“
 Transcoded File Created
-        ↓
+        â†“
 Replaces Original (or saves alongside)
-        ↓
+        â†“
 Library Updated
 ```
 
@@ -94,14 +94,14 @@ Library Updated
 
 ```
 /opt/stacks/media-management/tdarr/
-├── server/              # Tdarr server data
-├── config/              # Configuration
-├── logs/                # Logs
-└── temp/                # Temporary transcoding files
+â”œâ”€â”€ server/              # Tdarr server data
+â”œâ”€â”€ config/              # Configuration
+â”œâ”€â”€ logs/                # Logs
+â””â”€â”€ temp/                # Temporary transcoding files
 
 /mnt/media/              # Media libraries (shared)
-├── movies/
-└── tv/
+â”œâ”€â”€ movies/
+â””â”€â”€ tv/
 ```
 
 ### Environment Variables
@@ -248,11 +248,11 @@ tdarr-node:
 
 ### Add Library
 
-**Libraries Tab → Add Library:**
+**Libraries Tab â†’ Add Library:**
 
 1. **Name:** Movies
 2. **Source:** `/media/movies`
-3. **Folder watch:** ✓ Enable
+3. **Folder watch:** âœ“ Enable
 4. **Priority:** Normal
 5. **Schedule:** Always (or specific hours)
 6. **Save**
@@ -284,13 +284,13 @@ tdarr-node:
 
 ### Install Plugins
 
-**Plugins Tab → Community:**
+**Plugins Tab â†’ Community:**
 
 **Essential Plugins:**
 
 1. **Migz-Transcode using Nvidia GPU & FFMPEG**
    - NVIDIA hardware transcoding
-   - H.264 → H.265
+   - H.264 â†’ H.265
 
 2. **Migz-Transcode using CPU & FFMPEG**
    - CPU-based transcoding
@@ -311,7 +311,7 @@ tdarr-node:
 
 ### Create Flow
 
-**Flows Tab → Add Flow:**
+**Flows Tab â†’ Add Flow:**
 
 **Example: Convert to H.265**
 
@@ -326,7 +326,7 @@ tdarr-node:
 3. **Save Flow**
 
 **Assign to Library:**
-- Libraries → Movies → Transcode Options
+- Libraries â†’ Movies â†’ Transcode Options
 - Flow: H.265 Conversion
 - Save
 
@@ -348,7 +348,7 @@ tdarr-node:
 
 **Create Custom Plugin:**
 
-**Plugins Tab → Local → Create Plugin:**
+**Plugins Tab â†’ Local â†’ Create Plugin:**
 
 ```javascript
 function details() {
@@ -375,7 +375,7 @@ function plugin(file, librarySettings, inputs, otherArguments) {
   };
 
   if (file.video_codec_name === "hevc") {
-    response.infoLog += "File already H.265 ☑\n";
+    response.infoLog += "File already H.265 â˜‘\n";
     response.processFile = false;
     return response;
   }
@@ -413,7 +413,7 @@ module.exports.plugin = plugin;
 
 ### Scheduling
 
-**Library Settings → Schedule:**
+**Library Settings â†’ Schedule:**
 
 **Transcode Schedule:**
 - All day: 24/7 transcoding
@@ -429,8 +429,8 @@ module.exports.plugin = plugin;
 
 **Detect Corrupted Files:**
 
-**Libraries → Settings → Health Check:**
-- ✓ Enable health check
+**Libraries â†’ Settings â†’ Health Check:**
+- âœ“ Enable health check
 - Check for: Video errors, audio errors
 - Workers: 1-2 CPU workers
 
@@ -441,7 +441,7 @@ module.exports.plugin = plugin;
 
 ### Statistics
 
-**Dashboard → Statistics:**
+**Dashboard â†’ Statistics:**
 
 **Library Stats:**
 - Total files
@@ -474,13 +474,13 @@ module.exports.plugin = plugin;
 
 ```bash
 # Check node status
-# Nodes tab → Should show "Online"
+# Nodes tab â†’ Should show "Online"
 
 # Check queue
-# Dashboard → Should show items
+# Dashboard â†’ Should show items
 
 # Check workers
-# Nodes → Workers should be > 0
+# Nodes â†’ Workers should be > 0
 
 # Check logs
 docker logs tdarr
@@ -506,7 +506,7 @@ df -h /opt/stacks/media-management/tdarr/temp/
 docker exec tdarr-node ffmpeg -version
 
 # Check hardware acceleration
-# GPU not detected → use CPU plugins
+# GPU not detected â†’ use CPU plugins
 
 # Check file permissions
 ls -la /mnt/media/movies/
@@ -516,7 +516,7 @@ ls -la /mnt/media/movies/
 
 ```bash
 # Check worker count
-# Nodes → Reduce workers if too high
+# Nodes â†’ Reduce workers if too high
 
 # Monitor resources
 docker stats tdarr tdarr-node
@@ -526,7 +526,7 @@ docker stats tdarr tdarr-node
 # - CPU: 2-4 (depending on cores)
 
 # Schedule during off-hours
-# Libraries → Schedule → Night only
+# Libraries â†’ Schedule â†’ Night only
 ```
 
 ### Slow Transcoding
@@ -541,7 +541,7 @@ docker stats tdarr tdarr-node
 # Increase workers (if resources available)
 
 # Use faster preset
-# Plugin settings → Preset: fast/faster
+# Plugin settings â†’ Preset: fast/faster
 
 # Check disk I/O
 # Fast NVMe for temp directory improves speed
@@ -551,7 +551,7 @@ docker stats tdarr tdarr-node
 
 ```bash
 # Check flow settings
-# Flow → Output → Replace original: ✓
+# Flow â†’ Output â†’ Replace original: âœ“
 
 # Check permissions
 ls -la /mnt/media/
@@ -690,3 +690,4 @@ Tdarr is the transcoding automation system offering:
 - Test plugins before bulk use
 
 Tdarr automates your entire library transcoding workflow!
+

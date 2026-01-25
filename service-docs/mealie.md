@@ -1,4 +1,4 @@
-# Mealie - Recipe Manager
+﻿# Mealie - Recipe Manager
 
 ## Table of Contents
 - [Overview](#overview)
@@ -102,7 +102,7 @@ mealie:
    - Set preferences
 
 5. **Import Recipe:**
-   - "+" button → Import Recipe
+   - "+" button â†’ Import Recipe
    - Paste website URL
    - Mealie extracts recipe automatically
    - Edit and save
@@ -149,3 +149,4 @@ Mealie is your digital recipe box offering:
 - Import existing recipes from URLs
 
 Mealie simplifies meal planning and recipe management!
+

@@ -1,4 +1,4 @@
-# Lazy Librarian - Book Management
+﻿# Lazy Librarian - Book Management
 
 ## Table of Contents
 - [Overview](#overview)
@@ -104,13 +104,13 @@ lazylibrarian:
 2. **Access UI:** `http://SERVER_IP:5299`
 
 3. **Configure:**
-   - Config → Download Settings → qBittorrent
-   - Config → Search Providers → Add providers
-   - Config → Processing → Calibre integration
+   - Config â†’ Download Settings â†’ qBittorrent
+   - Config â†’ Search Providers â†’ Add providers
+   - Config â†’ Processing â†’ Calibre integration
    - Add authors to watch
 
 4. **GoodReads Setup:**
-   - Config → GoodReads API → Get API key from goodreads.com/api
+   - Config â†’ GoodReads API â†’ Get API key from goodreads.com/api
    - Import reading list
 
 5. **Add Author:**
@@ -152,3 +152,4 @@ Lazy Librarian is the book automation tool offering:
 - Choose based on preference
 
 Lazy Librarian automates your book and magazine collection!
+

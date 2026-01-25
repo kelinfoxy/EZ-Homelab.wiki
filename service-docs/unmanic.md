@@ -1,4 +1,4 @@
-# Unmanic - Library Optimization
+﻿# Unmanic - Library Optimization
 
 ## Table of Contents
 - [Overview](#overview)
@@ -54,19 +54,19 @@ Unmanic is a library optimizer designed to automate file management and transcod
 
 ```
 New File Added to Library
-        ↓
+        â†“
 Unmanic Detects File (File Watcher)
-        ↓
+        â†“
 Applies Configured Plugins
-        ↓
+        â†“
 Queues for Processing
-        ↓
+        â†“
 Worker Processes File
-        ↓
+        â†“
 Output File Created
-        ↓
+        â†“
 Replaces Original
-        ↓
+        â†“
 Library Optimized
 ```
 
@@ -176,16 +176,16 @@ unmanic:
    - Domain: `https://unmanic.yourdomain.com`
 
 3. **Add Library:**
-   - Settings → Libraries → Add Library
+   - Settings â†’ Libraries â†’ Add Library
    - Path: `/library/movies`
    - Enable file watcher
 
 4. **Install Plugins:**
-   - Plugins → Install desired plugins
+   - Plugins â†’ Install desired plugins
    - Configure plugin settings
 
 5. **Configure Workers:**
-   - Settings → Workers
+   - Settings â†’ Workers
    - Set worker count based on resources
 
 ### Popular Plugins
@@ -210,16 +210,16 @@ unmanic:
    - Downscale 4K to 1080p if needed
 
 **Install:**
-- Plugins → Search → Install
+- Plugins â†’ Search â†’ Install
 - Configure in Library settings
 
 ### Library Configuration
 
-**Settings → Libraries → Select Library:**
+**Settings â†’ Libraries â†’ Select Library:**
 
 **General:**
-- Enable file watcher: ✓
-- Enable inotify: ✓ (real-time)
+- Enable file watcher: âœ“
+- Enable inotify: âœ“ (real-time)
 - Scan interval: 30 minutes (backup to file watcher)
 
 **Plugins:**
@@ -234,7 +234,7 @@ unmanic:
 
 ### Worker Configuration
 
-**Settings → Workers:**
+**Settings â†’ Workers:**
 
 **Worker Count:**
 - 1-2 for GPU encoding
@@ -252,16 +252,16 @@ unmanic:
 
 ```bash
 # Check file watcher
-# Settings → Libraries → Check "Enable file watcher"
+# Settings â†’ Libraries â†’ Check "Enable file watcher"
 
 # Check logs
 docker logs unmanic | tail -50
 
 # Manual trigger
-# Dashboard → Rescan Library
+# Dashboard â†’ Rescan Library
 
 # Check queue
-# Dashboard → Should show pending tasks
+# Dashboard â†’ Should show pending tasks
 
 # Verify permissions
 docker exec unmanic ls -la /library/movies/
@@ -271,7 +271,7 @@ docker exec unmanic ls -la /library/movies/
 
 ```bash
 # Check worker logs
-# Dashboard → Workers → View logs
+# Dashboard â†’ Workers â†’ View logs
 
 # Check temp space
 df -h /tmp/unmanic/
@@ -292,13 +292,13 @@ docker exec unmanic ls /dev/dri/
 
 ```bash
 # Reduce worker count
-# Settings → Workers → Decrease count
+# Settings â†’ Workers â†’ Decrease count
 
 # Check active workers
 docker stats unmanic
 
 # Pause processing
-# Dashboard → Pause button
+# Dashboard â†’ Pause button
 
 # Schedule processing
 # Process during off-hours only
@@ -336,3 +336,4 @@ Unmanic is the library optimizer offering:
 - Works great with Sonarr/Radarr
 
 Unmanic keeps your library optimized automatically!
+

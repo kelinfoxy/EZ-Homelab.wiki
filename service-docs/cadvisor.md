@@ -1,4 +1,4 @@
-# cAdvisor - Container Metrics
+﻿# cAdvisor - Container Metrics
 
 ## Table of Contents
 - [Overview](#overview)
@@ -136,3 +136,4 @@ cAdvisor provides container metrics offering:
 - Low overhead
 
 cAdvisor monitors all your containers!
+

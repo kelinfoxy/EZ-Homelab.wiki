@@ -1,4 +1,4 @@
-# Backrest - Comprehensive Backup Solution
+﻿# Backrest - Comprehensive Backup Solution
 
 **Category:** Backup & Recovery
 
@@ -60,7 +60,7 @@ Restic (latest: v0.18.1) is a modern, open-source backup program written in Go. 
 Repositories store your backups. Create one for your main backup location.
 
 #### Create Repository
-1. Go to **Repos** → **Add Repo**
+1. Go to **Repos** â†’ **Add Repo**
 2. **Name**: `main-backup-repo`
 3. **Storage**: Choose backend (Local, SFTP, S3, etc.)
 4. **Password**: Set strong encryption password
@@ -124,14 +124,14 @@ Plans define what, when, and how to back up.
 ```
 
 ### Running Backups
-- **Manual**: Plans → Select plan → **Run Backup Now**
+- **Manual**: Plans â†’ Select plan â†’ **Run Backup Now**
 - **Scheduled**: Runs automatically per plan schedule
 - **Monitor**: Check **Logs** tab for status and errors
 
 ### Restoring Data
-1. Go to **Repos** → Select repo → **Snapshots**
-2. Choose snapshot → **Restore**
-3. Select paths/files → Set target directory
+1. Go to **Repos** â†’ Select repo â†’ **Snapshots**
+2. Choose snapshot â†’ **Restore**
+3. Select paths/files â†’ Set target directory
 4. Run restore operation
 
 ## Best Practices
@@ -242,3 +242,4 @@ Configure webhooks in Backrest settings for backup status alerts.
 ---
 
 **Backrest provides enterprise-grade backup capabilities with an intuitive web interface, making it the perfect default backup solution for AI-Homelab.**
+
