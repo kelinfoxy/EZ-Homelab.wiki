@@ -45,8 +45,8 @@ sudo usermod -aG sudo $USER
 
 ```bash
 cd ~
-git clone https://github.com/kelinfoxy/AI-Homelab.git
-cd AI-Homelab
+git clone https://github.com/kelinfoxy/EZ-Homelab.git
+cd EZ-Homelab
 ```
 
 ## Step 4: Configure Environment
@@ -208,9 +208,9 @@ docker network create network-name
 If manual setup works, you can switch to the automated scripts for future updates:
 
 ```bash
-# Just run the deploy script
-cd ~/AI-Homelab
-sudo ./scripts/deploy-homelab.sh
+# Just run the unified script
+cd ~/EZ-Homelab
+sudo ./scripts/ez-homelab.sh
 ```
 
 The deploy script is idempotent - it won't break existing configurations.

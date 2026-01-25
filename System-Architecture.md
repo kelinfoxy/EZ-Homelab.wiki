@@ -130,12 +130,12 @@ The foundation that everything else depends on:
 ## Deployment Model
 
 ### Automated Setup
-1. **System Preparation**: `setup-homelab.sh`
+1. **System Preparation**: `ez-homelab.sh`
    - Docker installation
    - System configuration
    - Authelia secrets generation
 
-2. **Service Deployment**: `deploy-homelab.sh`
+2. **Unified Setup and Deployment**: `ez-homelab.sh`
    - Core stack deployment
    - Infrastructure services
    - Dashboard configuration

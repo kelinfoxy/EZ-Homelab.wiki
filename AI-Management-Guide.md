@@ -7,7 +7,7 @@ The EZ-Homelab is designed for **AI-assisted management** using GitHub Copilot i
 ## AI Assistant Capabilities
 
 ### 🤖 Copilot Integration
-The AI assistant is specifically trained on the AI-Homelab architecture and can:
+The AI assistant is specifically trained on the EZ-Homelab architecture and can:
 
 - **Deploy Services**: Generate Docker Compose configurations
 - **Configure Networks**: Set up proper network routing
@@ -296,4 +296,4 @@ AI Response:
 - **Cost Optimization**: Resource usage analysis
 
 The EZ-Homelab's AI-first design makes complex homelab management accessible to users of all skill levels while maintaining production-ready reliability and security.</content>
-<parameter name="filePath">c:\Users\kelin\Documents\Apps\GitHub\AI-Homelab\wiki\AI-Management-Guide.md
+<parameter name="filePath">c:\Users\kelin\Documents\Apps\GitHub\EZ-Homelab\wiki\AI-Management-Guide.md

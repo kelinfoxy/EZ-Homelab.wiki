@@ -20,8 +20,8 @@ For most users, the automated setup script handles everything from system prepar
       sudo apt update && sudo apt upgrade -y && sudo apt install git
 3. **Clone the repository**:
    ```bash
-   git clone https://github.com/kelinfoxy/AI-Homelab.git
-   cd AI-Homelab
+   git clone https://github.com/kelinfoxy/EZ-Homelab.git
+   cd EZ-Homelab
 4. **Configure environment**:
    ```bash
    cp .env.example .env
@@ -37,7 +37,7 @@ For most users, the automated setup script handles everything from system prepar
 
 5. **Run the setup script:**
    ```bash
-   sudo ./scripts/setup-homelab.sh
+   sudo ./scripts/ez-homelab.sh
    ```
 
    The script will:
@@ -55,12 +55,7 @@ For most users, the automated setup script handles everything from system prepar
 
    **Important:** If NVIDIA drivers were installed, reboot your system now before continuing.
 
-6. **Deploy homelab**:
-   ```bash
-   sudo ./scripts/deploy-homelab.sh
-   ```
-
-   **The deploy script automatically:**
+   **The unified script automatically:**
    - Creates Docker networks
    - Configures Traefik with your email and domain
    - **Obtains wildcard SSL certificate** (*.yourdomain.duckdns.org) via DNS challenge
@@ -80,7 +75,7 @@ For most users, the automated setup script handles everything from system prepar
 
 ## What the Setup Script Does
 
-The `setup-homelab.sh` script is a comprehensive first-run configuration tool:
+The `ez-homelab.sh` script is a comprehensive first-run configuration tool:
 
 **System Preparation:**
 - ✅ Pre-flight checks (internet connectivity, disk space 50GB+)

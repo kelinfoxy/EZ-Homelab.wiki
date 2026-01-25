@@ -56,8 +56,7 @@ git clone https://github.com/kelinfoxy/EZ-Homelab.git
 cd EZ-Homelab
 cp .env.example .env
 nano .env  # Configure your domain and tokens
-sudo ./scripts/setup-homelab.sh
-sudo ./scripts/deploy-homelab.sh
+sudo ./scripts/ez-homelab.sh
 ```
 
 **Access your homelab:**
