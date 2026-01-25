@@ -22,25 +22,28 @@ This wiki serves as the **single source of truth** for the EZ-Homelab project, c
 
 ### 🏗️ Architecture Overview
 
-The EZ-Homelab uses a layered architecture:
+The EZ-Homelab uses docker compsoe stacks:
 
-1. **Core Infrastructure** (Deploy First)
+1. **Core Stack** (Deploy First)
+
+   >Deploy on only 1 server in your homelab
+
    - DuckDNS: Dynamic DNS with wildcard SSL
    - Traefik: Reverse proxy with automatic HTTPS
    - Authelia: Single Sign-On authentication
-   - Gluetun: VPN client for secure downloads
    - Sablier: Lazy loading for resource efficiency
 
-2. **Service Layers**
+2. **Service Stacks**
    - Infrastructure: Management and monitoring tools
    - Dashboards: Homepage and Homarr interfaces
    - Media: Plex, Jellyfin, and automation tools
    - Productivity: Nextcloud, Gitea, documentation tools
-   - Home Automation: Home Assistant ecosystem
+   - Home Assistant: with popular addons
    - Monitoring: Grafana, Prometheus, alerting
    - Transcoders: Tdarr, Unmanic for media processing
    - Wikis: DokuWiki, BookStack, MediaWiki platforms
    - Utilities: Backup, security, and development tools
+   - VPN: Gluetun and downloaders
 
 ## 🚀 Quick Start
 
