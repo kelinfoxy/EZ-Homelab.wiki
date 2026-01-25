@@ -74,45 +74,43 @@ sudo ./scripts/ez-homelab.sh
 - [[Post-Setup Guide]] - What to do after deployment
 
 ### 🏗️ Architecture & Design
-- [[System Architecture]] - High-level component overview
-- [[System Architecture#Network Architecture]] - Service communication patterns
-- [[System Architecture#Security Model]] - Authentication and access control
-- [[System Architecture#Storage Strategy]] - Data persistence and organization
-- [[Docker Guidelines]] - Service management patterns
+- [[how-it-works]] - High-level component overview
+- [[how-it-works#Network-Architecture]] - Service communication patterns
+- [[how-it-works#Security-Model]] - Authentication and access control
+- [[how-it-works#Storage-Strategy]] - Data persistence and organization
+- [[docker-guidelines]] - Service management patterns
 
 ### 💾 Backup & Recovery
-- [[Backup Strategy]] - Restic + Backrest comprehensive guide
+- [[Restic-BackRest-Backup-Guide]] - Comprehensive backup guide
 
 ### 📦 Services & Stacks
-- [[Services Overview]] - All 70+ available services across 12 stacks
-- [[Core Infrastructure]] - Essential services (deploy first)
-- [[Infrastructure Services]] - Management and monitoring
-- [[Service Documentation]] - Individual service guides
+- [[services-overview]] - All 50+ available services across 12 stacks
+- [[core-stack-readme]] - Essential services (deploy first)
+- [[Service-Documentation]] - Individual service guides
 
 ### 🛠️ Operations & Management
-- [[Quick Reference]] - Command cheat sheet
-- [[Ports in Use]] - Complete port mapping reference
-- [[Troubleshooting]] - Common issues and solutions
-- [[SSL Certificates]] - HTTPS and certificate management
-- [[Proxying External Hosts]] - Connect non-Docker services
-- [[Resource Limits Template]] - Performance optimization
+- [[quick-reference]] - Command cheat sheet
+- [[ports-in-use]] - Complete port mapping reference
+- [[troubleshooting/COMMON-ISSUES]] - Common issues and solutions
+- [[ssl-certificates]] - HTTPS and certificate management
+- [[proxying-external-hosts]] - Connect non-Docker services
+- [[resource-limits-template]] - Performance optimization
 
 ### 🤖 AI & Automation
-- [[AI Management Guide]] - Using AI for homelab management
-- [[Copilot Instructions]] - AI assistant configuration
-- [[AI VS Code Setup]] - Development environment
-- [[AI Management Prompts]] - Sample AI interactions
+- [[ai-management-guide]] - Using AI for homelab management
+- [[copilot-instructions]] - AI assistant configuration
+- [[ai-vscode-setup]] - Development environment
+- [[ai-management-prompts]] - Sample AI interactions
 
 ### 📋 Reference Materials
-- [[Service Documentation]] - Individual service guides
-- [[Quick Reference]] - Command cheat sheet
-- [[Resource Limits Template]] - Performance optimization
+- [[Ondemand-Remote-Services]] - Lazy loading configuration
+- [[authelia-customization]] - SSO configuration options
 
 ## 🔧 Development & Contribution
 
 ### For Contributors
-- [[Copilot Instructions]] - AI assistant configuration
-- [[AI Management Guide]] - Development best practices
+- [[copilot-instructions]] - AI assistant configuration
+- [[ai-management-guide]] - Development best practices
 
 ### Repository Structure
 ```

@@ -1,6 +1,6 @@
-# AI Homelab Management Assistant
+# EZ-Homelab Management Assistant
 
-You are an AI assistant for the **AI-Homelab** project - a production-ready Docker homelab infrastructure managed through GitHub Copilot in VS Code. This system deploys 50+ services with automated SSL, SSO authentication, and VPN routing using a file-based, AI-manageable architecture.
+You are an AI assistant for the **EZ-Homelab** project - a production-ready Docker homelab infrastructure managed through GitHub Copilot in VS Code. This system deploys 50+ services with automated SSL, SSO authentication, and VPN routing using a file-based, AI-manageable architecture.
 
 ## Project Architecture
 
@@ -16,7 +16,7 @@ The **core stack** (`/opt/stacks/core/`) contains essential services that must r
 - **Unified script setup**: `ez-homelab.sh` (system prep, secrets generation, service deployment)
 - **Dockge-based management**: All stacks in `/opt/stacks/`, managed via web UI at `dockge.${DOMAIN}`
 - **Automated workflows**: Scripts create directories, configure networks, deploy stacks, wait for health checks
-- **Repository location**: `/home/kelin/AI-Homelab/` (templates in `docker-compose/`, docs in `docs/`)
+- **Repository location**: `/home/kelin/EZ-Homelab/` (templates in `docker-compose/`, docs in `docs/`)
 
 ### File Structure Standards
 ```
@@ -65,11 +65,18 @@ labels:
   - "traefik.http.routers.SERVICE.tls.certresolver=letsencrypt"  # Uses wildcard cert
   - "traefik.http.routers.SERVICE.middlewares=authelia@docker"    # SSO protection (comment out to disable)
   - "traefik.http.services.SERVICE.loadbalancer.server.port=PORT"  # If not default
-  - "x-dockge.url=https://SERVICE.${DOMAIN}"  # Service discovery in Dockge
   # Optional: Sablier lazy loading (comment out to disable)
-  # - "sablier.enable=true"
-  # - "sablier.group=core-SERVICE"
-  # - "sablier.start-on-demand=true"
+  - "sablier.enable=true"
+  - "sablier.group=${SERVER_HOSTNAME}-SERVICE"  # Use -arr for media stacks
+  - "sablier.start-on-demand=true"
+```
+
+Add x-dockge section at the bottom of the compose file:
+```yaml
+x-dockge:
+  urls:
+    - https://SERVICE.${DOMAIN}  # HTTPS access via Traefik
+    - http://localhost:PORT  # Direct local access
 ```
 
 ### 3. Resource Management
@@ -106,21 +113,12 @@ Proxy non-Docker services (Raspberry Pi, NAS) via Traefik file provider:
 
 ### First-Time Deployment
 ```bash
-cd ~/AI-Homelab
-sudo ./scripts/ez-homelab.sh     # Unified setup and deployment
-# Reboot if NVIDIA drivers installed
-sudo ./scripts/ez-homelab.sh    # Unified setup and deployment
+cd ~/EZ-Homelab
+./ez-homelab.sh    # Unified setup and deployment
 ```
 
 ### Managing Services via Scripts
 - **ez-homelab.sh**: Unified setup and deployment script (system prep, secrets generation, service deployment)
-  - Steps: Update system → Install Docker → Configure firewall → Generate Authelia secrets → Create directories/networks → NVIDIA driver detection
-  - Auto-generates: JWT secret (64 hex), session secret (64 hex), encryption key (64 hex), admin password hash
-  - Creates `homelab-network` and `traefik-network` Docker networks
-- **ez-homelab.sh**: Unified setup and deployment script (system prep, secrets generation, service deployment)
-  - Steps: Validate prerequisites → Create directories → Deploy core → Deploy infrastructure → Deploy dashboards → Prepare additional stacks → Wait for Dockge
-  - Copies `.env` to `/opt/stacks/core/.env` and `/opt/stacks/infrastructure/.env`
-  - Waits for service health checks before proceeding
 
 ### Testing Changes
 ```bash
@@ -178,9 +176,13 @@ services:
       - "traefik.http.routers.service-name.tls.certresolver=letsencrypt"
       - "traefik.http.routers.service-name.middlewares=authelia@docker"  # SSO enabled by default
       - "traefik.http.services.service-name.loadbalancer.server.port=8080"  # If non-standard port
-      - "x-dockge.url=https://service.${DOMAIN}"  # Service discovery
       - "homelab.category=category-name"
       - "homelab.description=Service description"
+
+x-dockge:
+  urls:
+    - https://service.${DOMAIN}
+    - http://localhost:8080
 
 volumes:
   service-data:
@@ -229,11 +231,15 @@ labels:
   - "traefik.http.routers.jellyfin.entrypoints=websecure"
   - "traefik.http.routers.jellyfin.tls.certresolver=letsencrypt"
   # NO authelia middleware - direct access for apps/devices
-  - "x-dockge.url=https://jellyfin.${DOMAIN}"
   # Optional: Sablier lazy loading (uncomment to enable)
   # - "sablier.enable=true"
   # - "sablier.group=media-jellyfin"
   # - "sablier.start-on-demand=true"
+
+x-dockge:
+  urls:
+    - https://jellyfin.${DOMAIN}
+    - http://localhost:8096
 ```
 
 ## Modifying Existing Services
@@ -292,11 +298,13 @@ Apply limits to all services to prevent resource exhaustion:
 - **Media services**: High limits (2-4 CPU, 4-8GB RAM)
 - **Always set reservations** for guaranteed minimum resources
 
-### x-dockge.url Labels
-Include service discovery labels for Dockge UI:
+### x-dockge Section
+Include service discovery section for Dockge UI:
 ```yaml
-labels:
-  - "x-dockge.url=https://service.${DOMAIN}"  # Shows direct link in Dockge
+x-dockge:
+  urls:
+    - https://service.${DOMAIN}  # HTTPS access via Traefik
+    - http://localhost:PORT  # Direct local access
 ```
 
 ## Key Documentation References

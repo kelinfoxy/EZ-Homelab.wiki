@@ -2,45 +2,42 @@
 
 ## 🚀 Getting Started
 - [[Home]] - Wiki overview and navigation
-- [[Getting-Started-Guide]] - Complete setup instructions
-- [[Environment-Configuration]] - Required settings and tokens
-- [[Automated-Setup]] - One-click deployment process
-- [[Manual-Setup]] - Step-by-step manual installation
-- [[Post-Setup-Guide]] - After deployment configuration
-- [[AI-Management-Guide]] - Using AI for homelab management
+- [[getting-started]] - Complete setup instructions
+- [[env-configuration]] - Required settings and tokens
+- [[automated-setup]] - One-click deployment process
+- [[manual-setup]] - Step-by-step manual installation
+- [[post-setup]] - After deployment configuration
+- [[ai-management-guide]] - Using AI for homelab management
 
 ## 🏗️ Architecture & Design
-- [[System-Architecture]] - High-level component overview
-- [Network Architecture](System-Architecture#Network-Architecture) - Service communication patterns
-- [Security Model](System-Architecture#Security-Model) - Authentication and access control
-- [Storage Strategy](System-Architecture#Storage-Strategy) - Data persistence and organization
-- [[Docker-Guidelines]] - Service management patterns
-- [[Ports-in-Use]] - Complete port mapping reference
+- [[how-it-works]] - High-level component overview
+- [Network Architecture](how-it-works#Network-Architecture) - Service communication patterns
+- [Security Model](how-it-works#Security-Model) - Authentication and access control
+- [Storage Strategy](how-it-works#Storage-Strategy) - Data persistence and organization
+- [[docker-guidelines]] - Service management patterns
+- [[ports-in-use]] - Complete port mapping reference
 
 ## 📦 Services & Stacks
-- [[Services-Overview]] - All available services catalog
-- [[Core-Infrastructure]] - Essential services (deploy first)
-- [[Infrastructure-Services]] - Management and monitoring
+- [[services-overview]] - All available services catalog
+- [[core-stack-readme]] - Essential services (deploy first)
 - [[Service-Documentation]] - Individual service guides
 
 ## 🛠️ Operations & Management
-- [[Quick-Reference]] - Command cheat sheet
-- [[Backup-Strategy]] - Restic + Backrest comprehensive guide
-- [[SSL-Certificates]] - HTTPS and certificate management
-- [[Proxying-External-Hosts]] - Connect non-Docker services
-- [[Resource-Limits-Template]] - Performance optimization
+- [[quick-reference]] - Command cheat sheet
+- [[Restic-BackRest-Backup-Guide]] - Comprehensive backup guide
+- [[ssl-certificates]] - HTTPS and certificate management
+- [[proxying-external-hosts]] - Connect non-Docker services
+- [[resource-limits-template]] - Performance optimization
 - [[troubleshooting/COMMON-ISSUES]] - Common issues and solutions
 
 ## 🤖 AI & Automation
-- [[Copilot-Instructions]] - AI assistant configuration
-- [[AI-VS-Code-Setup]] - Development environment
-- [[AI-Management-Prompts]] - Sample AI interactions
+- [[copilot-instructions]] - AI assistant configuration
+- [[ai-vscode-setup]] - Development environment
+- [[ai-management-prompts]] - Sample AI interactions
 
 ## 📋 Additional Resources
-- [[How-It-Works]] - System architecture explanation
-- [[On-Demand-Remote-Services]] - Lazy loading configuration
-- [[Authelia-Customization]] - SSO configuration options
-- [[Core-Stack-README]] - Core infrastructure details
+- [[Ondemand-Remote-Services]] - Lazy loading configuration
+- [[authelia-customization]] - SSO configuration options
 
 ## 📚 External Links
 - [GitHub Repository](https://github.com/kelinfoxy/EZ-Homelab)
