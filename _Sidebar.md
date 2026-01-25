@@ -27,18 +27,18 @@
 - [[Quick Reference]] - Command cheat sheet
 - [[Backup Strategy]] - Restic + Backrest comprehensive guide
 - [[SSL Certificates]] - HTTPS and certificate management
-- [[Proxying External Hosts]] - Connect non-Docker services
+- [[Proxying-External-Hosts]] - Connect non-Docker services
 - [[Resource Limits Template]] - Performance optimization
 - [[Troubleshooting]] - Common issues and solutions
 
 ## 🤖 AI & Automation
 - [[Copilot Instructions]] - AI assistant configuration
-- [[AI VS Code Setup]] - Development environment
-- [[AI Management Prompts]] - Sample AI interactions
+- [[AI-VS-Code-Setup]] - Development environment
+- [[AI-Management-Prompts]] - Sample AI interactions
 
 ## 📋 Additional Resources
 - [[How It Works]] - System architecture explanation
-- [[On Demand Remote Services]] - Lazy loading configuration
+- [[On-Demand-Remote-Services]] - Lazy loading configuration
 - [[Authelia Customization]] - SSO configuration options
 - [[Core Stack README]] - Core infrastructure details
 

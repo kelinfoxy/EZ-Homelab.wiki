@@ -16,7 +16,7 @@ This wiki serves as the **single source of truth** for the EZ-Homelab project, c
 
 - **Production-Ready**: Automated SSL, SSO authentication, and VPN routing
 - **AI-Manageable**: File-based architecture designed for AI assistance
-- **Comprehensive**: 70+ services across 10 categories
+- **Comprehensive**: 70+ services across 12 stacks
 - **Secure by Default**: Authelia SSO protection with bypass options
 - **Easy Management**: Dockge web UI for visual stack management
 
@@ -38,7 +38,9 @@ The EZ-Homelab uses a layered architecture:
    - Productivity: Nextcloud, Gitea, documentation tools
    - Home Automation: Home Assistant ecosystem
    - Monitoring: Grafana, Prometheus, alerting
-   - Development: GitLab, Jupyter, VS Code server
+   - Transcoders: Tdarr, Unmanic for media processing
+   - Wikis: DokuWiki, BookStack, MediaWiki platforms
+   - Utilities: Backup, security, and development tools
 
 ## 🚀 Quick Start
 
@@ -83,7 +85,7 @@ sudo ./scripts/deploy-homelab.sh
 - [[Backup Strategy]] - Restic + Backrest comprehensive guide
 
 ### 📦 Services & Stacks
-- [[Services Overview]] - All 70+ available services
+- [[Services Overview]] - All 70+ available services across 12 stacks
 - [[Core Infrastructure]] - Essential services (deploy first)
 - [[Infrastructure Services]] - Management and monitoring
 - [[Service Documentation]] - Individual service guides
@@ -133,7 +135,7 @@ EZ-Homelab/
 ## 📈 Project Status
 
 - **Version**: 1.0.0 (Production Ready)
-- **Services**: 70+ services across 10 categories
+- **Services**: 70+ services across 12 stacks
 - **Architecture**: File-based, AI-manageable
 - **Management**: Dockge web UI
 - **Security**: Authelia SSO with VPN routing
