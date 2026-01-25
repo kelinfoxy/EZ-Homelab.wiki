@@ -1,4 +1,4 @@
-﻿# Post-Setup Next Steps
+# Post-Setup Next Steps
 
 Congratulations! Your AI-powered homelab is now running. Here's what to do next.
 
@@ -137,4 +137,4 @@ docker compose up -d --build service-name
 4. **Add external services** via Traefik proxying
 5. **Use AI assistance** for custom configurations
 
-Happy homelabbing! ðŸš€
+Happy homelabbing! 🚀

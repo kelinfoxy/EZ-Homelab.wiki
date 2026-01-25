@@ -1,4 +1,4 @@
-﻿# How Your AI Homelab Works
+# How Your AI Homelab Works
 
 Welcome to your AI-powered homelab! This guide explains how all the components work together to create a production-ready, self-managing infrastructure. Don't worry if it seems complex at first - the AI assistant handles most of the technical details for you.
 
@@ -16,41 +16,41 @@ Everything runs in **containers** - like lightweight virtual machines - that are
 
 ## Core Components
 
-### ðŸ  **Homepage Dashboard** (`https://home.yourdomain.duckdns.org`)
+### 🏠 **Homepage Dashboard** (`https://home.yourdomain.duckdns.org`)
 Your central hub for accessing all services. Think of it as the "start menu" for your homelab.
 - **What it does**: Shows all your deployed services with quick links
 - **AI Integration**: The AI can automatically add new services and configure widgets
 - **Customization**: Add weather, system stats, and service-specific widgets
 - **Configuration**: [docker-compose/dashboards/](docker-compose/dashboards/) | [service-docs/homepage.md](service-docs/homepage.md)
 
-### ðŸ³ **Dockge** (`https://dockge.yourdomain.duckdns.org`)
+### 🐳 **Dockge** (`https://dockge.yourdomain.duckdns.org`)
 Your primary management interface for deploying and managing services.
 - **What it does**: Web-based Docker Compose manager
 - **Stacks**: Groups services into logical units (media, monitoring, productivity)
 - **One-Click Deploy**: Upload compose files and deploy instantly
 - **Configuration**: [docker-compose/infrastructure/](docker-compose/infrastructure/) | [service-docs/dockge.md](service-docs/dockge.md)
 
-### ðŸ” **Authelia** (`https://auth.yourdomain.duckdns.org`)
+### 🔐 **Authelia** (`https://auth.yourdomain.duckdns.org`)
 Your security gatekeeper that protects sensitive services.
 - **What it does**: Single sign-on (SSO) authentication
 - **Security**: Two-factor authentication, session management
 - **Smart Bypass**: Automatically bypasses auth for media apps (Plex, Jellyfin)
 - **Configuration**: [docker-compose/core/](docker-compose/core/) | [service-docs/authelia.md](service-docs/authelia.md)
 
-### ðŸŒ **Traefik** (`https://traefik.yourdomain.duckdns.org`)
+### 🌐 **Traefik** (`https://traefik.yourdomain.duckdns.org`)
 Your intelligent traffic director and SSL certificate manager.
 - **What it does**: Reverse proxy that routes web traffic to the right services
 - **SSL**: Automatically obtains and renews free HTTPS certificates
 - **Labels**: Services "advertise" themselves to Traefik via Docker labels
 - **Configuration**: [docker-compose/core/](docker-compose/core/) | [service-docs/traefik.md](service-docs/traefik.md)
 
-### ðŸ¦† **DuckDNS**
+### 🦆 **DuckDNS**
 Your dynamic DNS service that gives your homelab a consistent domain name.
 - **What it does**: Updates `yourdomain.duckdns.org` to point to your home IP
 - **Integration**: Works with Traefik to get wildcard SSL certificates
 - **Configuration**: [docker-compose/core/](docker-compose/core/) | [service-docs/duckdns.md](service-docs/duckdns.md)
 
-### ðŸ›¡ï¸ **Gluetun (VPN)**
+### 🛡️ **Gluetun (VPN)**
 Your download traffic protector.
 - **What it does**: Routes torrent and download traffic through VPN
 - **Security**: Prevents ISP throttling and hides your IP for downloads

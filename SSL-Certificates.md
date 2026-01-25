@@ -1,4 +1,4 @@
-﻿# SSL Certificates with Let's Encrypt and DuckDNS
+# SSL Certificates with Let's Encrypt and DuckDNS
 
 Your homelab uses **Let's Encrypt** to automatically provide free SSL certificates for all your services. This ensures secure HTTPS connections without manual certificate management.
 
@@ -16,7 +16,7 @@ Your homelab uses **Let's Encrypt** to automatically provide free SSL certificat
 
 **DuckDNS** handles dynamic DNS updates, while **Let's Encrypt** provides certificates:
 
-- **DuckDNS**: Updates your public IP â†’ domain mapping every 5 minutes
+- **DuckDNS**: Updates your public IP → domain mapping every 5 minutes
 - **Let's Encrypt**: Issues trusted SSL certificates via ACME protocol
 - **DNS Challenge**: Proves domain ownership by setting TXT records
 
@@ -146,8 +146,8 @@ echo | openssl s_client -connect yourdomain.duckdns.org:443 -servername any-subd
 1. Log into your router's admin interface (usually 192.168.1.1)
 2. Find the "Port Forwarding" or "NAT" section
 3. Create forwarding rules:
-   - **External Port**: 80 â†’ **Internal IP**: your-server-ip **Internal Port**: 80
-   - **External Port**: 443 â†’ **Internal IP**: your-server-ip **Internal Port**: 443
+   - **External Port**: 80 → **Internal IP**: your-server-ip **Internal Port**: 80
+   - **External Port**: 443 → **Internal IP**: your-server-ip **Internal Port**: 443
 4. Protocol: TCP for both
 5. Save changes
 

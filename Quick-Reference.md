@@ -1,4 +1,4 @@
-﻿# Quick Reference Guide
+# Quick Reference Guide
 
 ## Stack Overview
 
@@ -589,4 +589,3 @@ sudo systemctl stop docker
 sudo rm -rf /var/lib/docker
 sudo systemctl start docker
 ```
-

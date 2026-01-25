@@ -1,4 +1,4 @@
-﻿# AI Management Guide
+# AI Management Guide
 
 ## Overview
 
@@ -6,7 +6,7 @@ The EZ-Homelab is designed for **AI-assisted management** using GitHub Copilot i
 
 ## AI Assistant Capabilities
 
-### ðŸ¤– Copilot Integration
+### 🤖 Copilot Integration
 The AI assistant is specifically trained on the EZ-Homelab architecture and can:
 
 - **Deploy Services**: Generate Docker Compose configurations
@@ -16,7 +16,7 @@ The AI assistant is specifically trained on the EZ-Homelab architecture and can:
 - **Update Services**: Handle version updates and migrations
 - **Create Documentation**: Generate service-specific guides
 
-### ðŸŽ¯ AI-First Design
+### 🎯 AI-First Design
 The entire system is built with AI management in mind:
 
 - **File-Based Configuration**: All settings in editable YAML files
@@ -105,16 +105,16 @@ The AI assistant follows these core principles:
 ### File Structure Standards
 ```
 docker-compose/          # Service templates
-â”œâ”€â”€ core/               # Core infrastructure
-â”œâ”€â”€ infrastructure/     # Management tools
-â”œâ”€â”€ media/             # Media services
-â””â”€â”€ ...
+├── core/               # Core infrastructure
+├── infrastructure/     # Management tools
+├── media/             # Media services
+└── ...
 
 /opt/stacks/           # Runtime deployments
-â”œâ”€â”€ core/             # Essential services
-â”œâ”€â”€ infrastructure/   # Management stack
-â”œâ”€â”€ media/            # Media stack
-â””â”€â”€ ...
+├── core/             # Essential services
+├── infrastructure/   # Management stack
+├── media/            # Media stack
+└── ...
 ```
 
 ### Critical Operational Principles

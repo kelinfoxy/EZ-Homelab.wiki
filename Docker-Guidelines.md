@@ -1,4 +1,4 @@
-﻿# Docker Service Management Guidelines
+# Docker Service Management Guidelines
 
 ## Overview
 
@@ -52,23 +52,23 @@ All stacks live in `/opt/stacks/stack-name/`:
 
 ```
 /opt/stacks/
-â”œâ”€â”€ traefik/
-â”‚   â”œâ”€â”€ docker-compose.yml
-â”‚   â”œâ”€â”€ traefik.yml           # Static config
-â”‚   â”œâ”€â”€ dynamic/              # Dynamic routes
-â”‚   â”‚   â”œâ”€â”€ routes.yml
-â”‚   â”‚   â””â”€â”€ external.yml      # External host proxying
-â”‚   â”œâ”€â”€ acme.json            # SSL certificates (chmod 600)
-â”‚   â””â”€â”€ .env
-â”œâ”€â”€ authelia/
-â”‚   â”œâ”€â”€ docker-compose.yml
-â”‚   â”œâ”€â”€ configuration.yml     # Authelia settings
-â”‚   â”œâ”€â”€ users_database.yml    # User accounts
-â”‚   â””â”€â”€ .env
-â”œâ”€â”€ media/
-â”‚   â”œâ”€â”€ docker-compose.yml
-â”‚   â””â”€â”€ .env
-â””â”€â”€ ...
+├── traefik/
+│   ├── docker-compose.yml
+│   ├── traefik.yml           # Static config
+│   ├── dynamic/              # Dynamic routes
+│   │   ├── routes.yml
+│   │   └── external.yml      # External host proxying
+│   ├── acme.json            # SSL certificates (chmod 600)
+│   └── .env
+├── authelia/
+│   ├── docker-compose.yml
+│   ├── configuration.yml     # Authelia settings
+│   ├── users_database.yml    # User accounts
+│   └── .env
+├── media/
+│   ├── docker-compose.yml
+│   └── .env
+└── ...
 ```
 
 ### Why Dockge?
@@ -186,10 +186,10 @@ Create one YAML file per application server in `/opt/stacks/traefik/dynamic/`:
 
 ```
 /opt/stacks/traefik/dynamic/
-â”œâ”€â”€ server1.example.com.yml    # Services on server1
-â”œâ”€â”€ server2.example.com.yml    # Services on server2
-â”œâ”€â”€ shared-services.yml        # Common services
-â””â”€â”€ sablier.yml               # Sablier middlewares
+├── server1.example.com.yml    # Services on server1
+├── server2.example.com.yml    # Services on server2
+├── shared-services.yml        # Common services
+└── sablier.yml               # Sablier middlewares
 ```
 
 #### YAML File Structure
@@ -815,10 +815,10 @@ network_mode: "service:gluetun"
 ### Service Names
 
 Use lowercase with hyphens:
-- âœ… `plex-media-server`
-- âœ… `home-assistant`
-- âŒ `PlexMediaServer`
-- âŒ `home_assistant`
+- ✅ `plex-media-server`
+- ✅ `home-assistant`
+- ❌ `PlexMediaServer`
+- ❌ `home_assistant`
 
 ### Container Names
 
@@ -1018,10 +1018,10 @@ tmpfs:
 
 **Pin Specific Versions:**
 ```yaml
-# âœ… Good - Specific version
+# ✅ Good - Specific version
 image: nginx:1.25.3-alpine
 
-# âŒ Bad - Latest tag
+# ❌ Bad - Latest tag
 image: nginx:latest
 ```
 
@@ -1075,11 +1075,11 @@ id -g  # Gets your GID
 
 **Minimal Exposure:**
 ```yaml
-# âœ… Good - Only expose what's needed
+# ✅ Good - Only expose what's needed
 ports:
   - "127.0.0.1:8080:8080"  # Only accessible from localhost
 
-# âŒ Bad - Exposed to all interfaces
+# ❌ Bad - Exposed to all interfaces
 ports:
   - "8080:8080"
 ```
@@ -1324,7 +1324,7 @@ docker compose -f docker-compose/*.yml up -d
 #### Full System Reset (Nuclear Option)
 
 ```bash
-# âš ï¸ WARNING: This removes everything!
+# ⚠️ WARNING: This removes everything!
 # Backup first!
 
 # Stop all containers
@@ -1415,10 +1415,10 @@ Homepage configuration must be kept synchronized with deployed services. The AI 
    - **Available to Install**: Shows undeployed services from repository
 
 4. **Automatic Updates Required**: AI must update Homepage configs when:
-   - New service is deployed â†’ Add to appropriate stack section
-   - Service is removed â†’ Remove from stack section
-   - Domain/subdomain changes â†’ Update all affected href URLs
-   - Stack file is renamed â†’ Update section headers
+   - New service is deployed → Add to appropriate stack section
+   - Service is removed → Remove from stack section
+   - Domain/subdomain changes → Update all affected href URLs
+   - Stack file is renamed → Update section headers
 
 **Configuration Structure:**
 
@@ -1455,4 +1455,3 @@ Following these guidelines ensures:
 - Better security
 
 Remember: **Infrastructure as Code** means treating your Docker Compose files as critical documentation. Keep them clean, commented, and version-controlled.
-

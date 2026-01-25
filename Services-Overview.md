@@ -1,4 +1,4 @@
-﻿# Services Overview
+# Services Overview
 
 This document provides a comprehensive overview of all 50+ pre-configured services available in the AI-Homelab repository.
 
@@ -6,89 +6,89 @@ This document provides a comprehensive overview of all 50+ pre-configured servic
 
 | Stacks (12) | Services (50 + 6db) | SSO | Storage | Access URLs |
 |-------|----------|-----|---------|-------------|
-| **ðŸ”€ alternatives.yaml** (6 + 3 DBs) | | | | |
-| â”œâ”€ Dockge | Stack manager (PRIMARY) | âœ“ | /opt/stacks/alternatives | dockge.${DOMAIN} |
-| â”œâ”€ Portainer | Container management | âœ“ | /opt/stacks/alternatives | portainer.${DOMAIN} |
-| â”œâ”€ Authentik Server | SSO with web UI | âœ“ | /opt/stacks/alternatives | authentik.${DOMAIN} |
-| â”‚  â”œâ”€ authentik-worker | Background tasks | - | /opt/stacks/alternatives | No UI |
-| â”‚  â”œâ”€ authentik-db | PostgreSQL | - | /opt/stacks/alternatives | No UI |
-| â”‚  â””â”€ authentik-redis | Cache/messaging | - | /opt/stacks/alternatives | No UI |
-| â””â”€ Plex | Media server | âœ— | /mnt/media, /mnt/transcode | plex.${DOMAIN} |
-| **ðŸ“¦ core.yaml (4)** | **Deploy First** | | | |
-| â”œâ”€ DuckDNS | Dynamic DNS updater | - | /opt/stacks/core/duckdns | No UI |
-| â”œâ”€ Traefik | Reverse proxy + SSL | âœ“ | /opt/stacks/core/traefik | traefik.${DOMAIN} |
-| â”œâ”€ Authelia | SSO authentication | - | /opt/stacks/core/authelia | auth.${DOMAIN} |
-| â””â”€ Sablier | Lazy loading service | - | /opt/stacks/core/sablier | No UI |
-| **ðŸ“Š dashboards.yaml** (2) | | | | |
-| â”œâ”€ Homepage | App dashboard (AI cfg) | âœ“ | /opt/stacks/dashboards | home.${DOMAIN} |
-| â””â”€ Homarr | Modern dashboard | âœ“ | /opt/stacks/dashboards | homarr.${DOMAIN} |
-| **ðŸ  homeassistant.yaml** (7) | | | | |
-| â”œâ”€ Home Assistant | HA platform | âœ— | /opt/stacks/homeassistant | ha.${DOMAIN} |
-| â”œâ”€ ESPHome | ESP firmware mgr | âœ“ | /opt/stacks/homeassistant | esphome.${DOMAIN} |
-| â”œâ”€ TasmoAdmin | Tasmota device mgr | âœ“ | /opt/stacks/homeassistant | tasmoadmin.${DOMAIN} |
-| â”œâ”€ Node-RED | Automation flows | âœ“ | /opt/stacks/homeassistant | nodered.${DOMAIN} |
-| â”œâ”€ Mosquitto | MQTT broker | - | /opt/stacks/homeassistant | Ports 1883, 9001 |
-| â”œâ”€ Zigbee2MQTT | Zigbee bridge | âœ“ | /opt/stacks/homeassistant | zigbee2mqtt.${DOMAIN} |
-| â””â”€ MotionEye | Video surveillance | âœ“ | /opt/stacks/homeassistant, /mnt/surveillance | motioneye.${DOMAIN} |
-| **ðŸ”§ infrastructure.yaml** (6)** | | | | |
-| â”œâ”€ Pi-hole | DNS + Ad blocking | âœ“ | /opt/stacks/infrastructure | pihole.${DOMAIN} |
-| â”œâ”€ Watchtower | Auto container updates | - | /opt/stacks/infrastructure | No UI |
-| â”œâ”€ Dozzle | Docker log viewer | âœ“ | /opt/stacks/infrastructure | dozzle.${DOMAIN} |
-| â”œâ”€ Glances | System monitoring | âœ“ | /opt/stacks/infrastructure | glances.${DOMAIN} |
-| â”œâ”€ Code Server | VS Code in browser | âœ“ | /opt/stacks/infrastructure | code.${DOMAIN} |
-| â””â”€ Docker Proxy | Secure socket access | - | /opt/stacks/infrastructure | No UI |
-| **ðŸ“º media-management.yaml** (9) | | | | |
-| â”œâ”€ Sonarr | TV automation | âœ“ | /opt/stacks/media-management, /mnt/media | sonarr.${DOMAIN} |
-| â”œâ”€ Radarr | Movie automation | âœ“ | /opt/stacks/media-management, /mnt/media | radarr.${DOMAIN} |
-| â”œâ”€ Prowlarr | Indexer manager | âœ“ | /opt/stacks/media-management | prowlarr.${DOMAIN} |
-| â”œâ”€ Readarr | Ebooks/Audiobooks | âœ“ | /opt/stacks/media-management, /mnt/media | readarr.${DOMAIN} |
-| â”œâ”€ Lidarr | Music manager | âœ“ | /opt/stacks/media-management, /mnt/media | lidarr.${DOMAIN} |
-| â”œâ”€ Lazy Librarian | Book automation | âœ“ | /opt/stacks/media-management, /mnt/media | lazylibrarian.${DOMAIN} |
-| â”œâ”€ Mylar3 | Comic manager | âœ“ | /opt/stacks/media-management, /mnt/media | mylar.${DOMAIN} |
-| â”œâ”€ Jellyseerr | Media requests | âœ“ | /opt/stacks/media-management | jellyseerr.${DOMAIN} |
-| â””â”€ FlareSolverr | Cloudflare bypass | - | /opt/stacks/media-management | No UI |
-| **ðŸŽ¬ media.yaml** (2) | | | | |
-| â”œâ”€ Jellyfin | Media server (OSS) | âœ— | /mnt/media, /mnt/transcode | jellyfin.${DOMAIN} |
-| â””â”€ Calibre-Web | Ebook reader | âœ“ | /opt/stacks/media, /mnt/media | calibre.${DOMAIN} |
-| **ðŸ“ˆ monitoring.yaml** (8) | | | | |
-| â”œâ”€ Prometheus | Metrics collection | âœ“ | /opt/stacks/monitoring | prometheus.${DOMAIN} |
-| â”œâ”€ Grafana | Visualization | âœ“ | /opt/stacks/monitoring | grafana.${DOMAIN} |
-| â”œâ”€ Loki | Log aggregation | - | /opt/stacks/monitoring | Via Grafana |
-| â”œâ”€ Promtail | Log shipper | - | /opt/stacks/monitoring | No UI |
-| â”œâ”€ Node Exporter | Host metrics | - | /opt/stacks/monitoring | No UI |
-| â”œâ”€ cAdvisor | Container metrics | - | /opt/stacks/monitoring | Internal :8080 |
-| â””â”€ Uptime Kuma | Uptime monitoring | âœ“ | /opt/stacks/monitoring | status.${DOMAIN} |
-| **ðŸ’¼ productivity.yaml** (5 + 4 DBs) | | | | |
-| â”œâ”€ Nextcloud | File sync platform | âœ“ | /opt/stacks/productivity, /mnt/nextcloud | nextcloud.${DOMAIN} |
-| â”‚  â””â”€ nextcloud-db | MariaDB | - | /opt/stacks/productivity | No UI |
-| â”œâ”€ Mealie | Recipe manager | âœ— | /opt/stacks/productivity | mealie.${DOMAIN} |
-| â”œâ”€ WordPress | Blog platform | âœ— | /opt/stacks/productivity | blog.${DOMAIN} |
-| â”‚  â””â”€ wordpress-db | MariaDB | - | /opt/stacks/productivity | No UI |
-| â”œâ”€ Gitea | Git service | âœ“ | /opt/stacks/productivity, /mnt/git | git.${DOMAIN} |
-| â”‚  â””â”€ gitea-db | PostgreSQL | - | /opt/stacks/productivity | No UI |
-| â””â”€ Jupyter Lab | Notebooks | âœ“ | /opt/stacks/productivity | jupyter.${DOMAIN} |
-| **ðŸ”„ transcoders.yaml** (3) | | | | |
-| â”œâ”€ Tdarr Server | Transcoding server | âœ“ | /opt/stacks/transcoders, /mnt/transcode | tdarr.${DOMAIN} |
-| â”œâ”€ Tdarr Node | Transcoding worker | - | /mnt/transcode-cache | No UI |
-| â””â”€ Unmanic | Library optimizer | âœ“ | /opt/stacks/transcoders, /mnt/transcode | unmanic.${DOMAIN} |
-| **ðŸ› ï¸ utilities.yaml** (7) | | | | |
-| â”œâ”€ Vaultwarden | Password manager | âœ— | /opt/stacks/utilities | bitwarden.${DOMAIN} |
-| â”œâ”€ Backrest | Backup (restic) | âœ“ | /opt/stacks/utilities, /mnt/backups | backrest.${DOMAIN} |
-| â”œâ”€ Duplicati | Encrypted backups | âœ“ | /opt/stacks/utilities, /mnt/backups | duplicati.${DOMAIN} |
-| â”œâ”€ Code Server | VS Code in browser | âœ“ | /opt/stacks/utilities | code.${DOMAIN} |
-| â”œâ”€ Form.io | Form platform | âœ“ | /opt/stacks/utilities | forms.${DOMAIN} |
-| â”‚  â””â”€ formio-mongo | MongoDB | - | /opt/stacks/utilities | No UI |
-| â””â”€ Authelia-Redis | Session storage | - | /opt/stacks/utilities | No UI |
-| **ðŸ”’ vpn.yaml (2)** | **VPN Services** | | | |
-| â”œâ”€ Gluetun | VPN (Surfshark) | - | /opt/stacks/vpn/gluetun | No UI |
-| â””â”€ qBittorrent | Torrent (via VPN) | âœ“ | /mnt/downloads | qbit.${DOMAIN} |
-| **ðŸ“– wikis.yaml** (4) | | | | |
-| â”œâ”€ DokuWiki | File-based wiki | âœ“ | /opt/stacks/wikis | dokuwiki.${DOMAIN} |
-| â”œâ”€ BookStack | Documentation | âœ“ | /opt/stacks/wikis | docs.${DOMAIN} |
-| â”‚  â””â”€ bookstack-db | MariaDB | - | /opt/stacks/wikis | No UI |
-| â””â”€ MediaWiki | Wiki platform | âœ“ | /opt/stacks/wikis | mediawiki.${DOMAIN} |
+| **🔀 alternatives.yaml** (6 + 3 DBs) | | | | |
+| ├─ Dockge | Stack manager (PRIMARY) | ✓ | /opt/stacks/alternatives | dockge.${DOMAIN} |
+| ├─ Portainer | Container management | ✓ | /opt/stacks/alternatives | portainer.${DOMAIN} |
+| ├─ Authentik Server | SSO with web UI | ✓ | /opt/stacks/alternatives | authentik.${DOMAIN} |
+| │  ├─ authentik-worker | Background tasks | - | /opt/stacks/alternatives | No UI |
+| │  ├─ authentik-db | PostgreSQL | - | /opt/stacks/alternatives | No UI |
+| │  └─ authentik-redis | Cache/messaging | - | /opt/stacks/alternatives | No UI |
+| └─ Plex | Media server | ✗ | /mnt/media, /mnt/transcode | plex.${DOMAIN} |
+| **📦 core.yaml (4)** | **Deploy First** | | | |
+| ├─ DuckDNS | Dynamic DNS updater | - | /opt/stacks/core/duckdns | No UI |
+| ├─ Traefik | Reverse proxy + SSL | ✓ | /opt/stacks/core/traefik | traefik.${DOMAIN} |
+| ├─ Authelia | SSO authentication | - | /opt/stacks/core/authelia | auth.${DOMAIN} |
+| └─ Sablier | Lazy loading service | - | /opt/stacks/core/sablier | No UI |
+| **📊 dashboards.yaml** (2) | | | | |
+| ├─ Homepage | App dashboard (AI cfg) | ✓ | /opt/stacks/dashboards | home.${DOMAIN} |
+| └─ Homarr | Modern dashboard | ✓ | /opt/stacks/dashboards | homarr.${DOMAIN} |
+| **🏠 homeassistant.yaml** (7) | | | | |
+| ├─ Home Assistant | HA platform | ✗ | /opt/stacks/homeassistant | ha.${DOMAIN} |
+| ├─ ESPHome | ESP firmware mgr | ✓ | /opt/stacks/homeassistant | esphome.${DOMAIN} |
+| ├─ TasmoAdmin | Tasmota device mgr | ✓ | /opt/stacks/homeassistant | tasmoadmin.${DOMAIN} |
+| ├─ Node-RED | Automation flows | ✓ | /opt/stacks/homeassistant | nodered.${DOMAIN} |
+| ├─ Mosquitto | MQTT broker | - | /opt/stacks/homeassistant | Ports 1883, 9001 |
+| ├─ Zigbee2MQTT | Zigbee bridge | ✓ | /opt/stacks/homeassistant | zigbee2mqtt.${DOMAIN} |
+| └─ MotionEye | Video surveillance | ✓ | /opt/stacks/homeassistant, /mnt/surveillance | motioneye.${DOMAIN} |
+| **🔧 infrastructure.yaml** (6)** | | | | |
+| ├─ Pi-hole | DNS + Ad blocking | ✓ | /opt/stacks/infrastructure | pihole.${DOMAIN} |
+| ├─ Watchtower | Auto container updates | - | /opt/stacks/infrastructure | No UI |
+| ├─ Dozzle | Docker log viewer | ✓ | /opt/stacks/infrastructure | dozzle.${DOMAIN} |
+| ├─ Glances | System monitoring | ✓ | /opt/stacks/infrastructure | glances.${DOMAIN} |
+| ├─ Code Server | VS Code in browser | ✓ | /opt/stacks/infrastructure | code.${DOMAIN} |
+| └─ Docker Proxy | Secure socket access | - | /opt/stacks/infrastructure | No UI |
+| **📺 media-management.yaml** (9) | | | | |
+| ├─ Sonarr | TV automation | ✓ | /opt/stacks/media-management, /mnt/media | sonarr.${DOMAIN} |
+| ├─ Radarr | Movie automation | ✓ | /opt/stacks/media-management, /mnt/media | radarr.${DOMAIN} |
+| ├─ Prowlarr | Indexer manager | ✓ | /opt/stacks/media-management | prowlarr.${DOMAIN} |
+| ├─ Readarr | Ebooks/Audiobooks | ✓ | /opt/stacks/media-management, /mnt/media | readarr.${DOMAIN} |
+| ├─ Lidarr | Music manager | ✓ | /opt/stacks/media-management, /mnt/media | lidarr.${DOMAIN} |
+| ├─ Lazy Librarian | Book automation | ✓ | /opt/stacks/media-management, /mnt/media | lazylibrarian.${DOMAIN} |
+| ├─ Mylar3 | Comic manager | ✓ | /opt/stacks/media-management, /mnt/media | mylar.${DOMAIN} |
+| ├─ Jellyseerr | Media requests | ✓ | /opt/stacks/media-management | jellyseerr.${DOMAIN} |
+| └─ FlareSolverr | Cloudflare bypass | - | /opt/stacks/media-management | No UI |
+| **🎬 media.yaml** (2) | | | | |
+| ├─ Jellyfin | Media server (OSS) | ✗ | /mnt/media, /mnt/transcode | jellyfin.${DOMAIN} |
+| └─ Calibre-Web | Ebook reader | ✓ | /opt/stacks/media, /mnt/media | calibre.${DOMAIN} |
+| **📈 monitoring.yaml** (8) | | | | |
+| ├─ Prometheus | Metrics collection | ✓ | /opt/stacks/monitoring | prometheus.${DOMAIN} |
+| ├─ Grafana | Visualization | ✓ | /opt/stacks/monitoring | grafana.${DOMAIN} |
+| ├─ Loki | Log aggregation | - | /opt/stacks/monitoring | Via Grafana |
+| ├─ Promtail | Log shipper | - | /opt/stacks/monitoring | No UI |
+| ├─ Node Exporter | Host metrics | - | /opt/stacks/monitoring | No UI |
+| ├─ cAdvisor | Container metrics | - | /opt/stacks/monitoring | Internal :8080 |
+| └─ Uptime Kuma | Uptime monitoring | ✓ | /opt/stacks/monitoring | status.${DOMAIN} |
+| **💼 productivity.yaml** (5 + 4 DBs) | | | | |
+| ├─ Nextcloud | File sync platform | ✓ | /opt/stacks/productivity, /mnt/nextcloud | nextcloud.${DOMAIN} |
+| │  └─ nextcloud-db | MariaDB | - | /opt/stacks/productivity | No UI |
+| ├─ Mealie | Recipe manager | ✗ | /opt/stacks/productivity | mealie.${DOMAIN} |
+| ├─ WordPress | Blog platform | ✗ | /opt/stacks/productivity | blog.${DOMAIN} |
+| │  └─ wordpress-db | MariaDB | - | /opt/stacks/productivity | No UI |
+| ├─ Gitea | Git service | ✓ | /opt/stacks/productivity, /mnt/git | git.${DOMAIN} |
+| │  └─ gitea-db | PostgreSQL | - | /opt/stacks/productivity | No UI |
+| └─ Jupyter Lab | Notebooks | ✓ | /opt/stacks/productivity | jupyter.${DOMAIN} |
+| **🔄 transcoders.yaml** (3) | | | | |
+| ├─ Tdarr Server | Transcoding server | ✓ | /opt/stacks/transcoders, /mnt/transcode | tdarr.${DOMAIN} |
+| ├─ Tdarr Node | Transcoding worker | - | /mnt/transcode-cache | No UI |
+| └─ Unmanic | Library optimizer | ✓ | /opt/stacks/transcoders, /mnt/transcode | unmanic.${DOMAIN} |
+| **🛠️ utilities.yaml** (7) | | | | |
+| ├─ Vaultwarden | Password manager | ✗ | /opt/stacks/utilities | bitwarden.${DOMAIN} |
+| ├─ Backrest | Backup (restic) | ✓ | /opt/stacks/utilities, /mnt/backups | backrest.${DOMAIN} |
+| ├─ Duplicati | Encrypted backups | ✓ | /opt/stacks/utilities, /mnt/backups | duplicati.${DOMAIN} |
+| ├─ Code Server | VS Code in browser | ✓ | /opt/stacks/utilities | code.${DOMAIN} |
+| ├─ Form.io | Form platform | ✓ | /opt/stacks/utilities | forms.${DOMAIN} |
+| │  └─ formio-mongo | MongoDB | - | /opt/stacks/utilities | No UI |
+| └─ Authelia-Redis | Session storage | - | /opt/stacks/utilities | No UI |
+| **🔒 vpn.yaml (2)** | **VPN Services** | | | |
+| ├─ Gluetun | VPN (Surfshark) | - | /opt/stacks/vpn/gluetun | No UI |
+| └─ qBittorrent | Torrent (via VPN) | ✓ | /mnt/downloads | qbit.${DOMAIN} |
+| **📖 wikis.yaml** (4) | | | | |
+| ├─ DokuWiki | File-based wiki | ✓ | /opt/stacks/wikis | dokuwiki.${DOMAIN} |
+| ├─ BookStack | Documentation | ✓ | /opt/stacks/wikis | docs.${DOMAIN} |
+| │  └─ bookstack-db | MariaDB | - | /opt/stacks/wikis | No UI |
+| └─ MediaWiki | Wiki platform | ✓ | /opt/stacks/wikis | mediawiki.${DOMAIN} |
 
-**Legend:** âœ“ = Protected by SSO | âœ— = Bypasses SSO | - = No web UI
+**Legend:** ✓ = Protected by SSO | ✗ = Bypasses SSO | - = No web UI
 
 ## Quick Deployment Order
 
@@ -146,7 +146,7 @@ labels:
   - "traefik.http.routers.servicename.rule=Host(`servicename.${DOMAIN}`)"
   - "traefik.http.routers.servicename.entrypoints=websecure"
   - "traefik.http.routers.servicename.tls.certresolver=letsencrypt"
-  - "traefik.http.routers.servicename.middlewares=authelia@docker"  # â† Add this line
+  - "traefik.http.routers.servicename.middlewares=authelia@docker"  # ← Add this line
   - "traefik.http.services.servicename.loadbalancer.server.port=8080"
 ```
 
@@ -160,7 +160,7 @@ labels:
   - "traefik.http.routers.servicename.rule=Host(`servicename.${DOMAIN}`)"
   - "traefik.http.routers.servicename.entrypoints=websecure"
   - "traefik.http.routers.servicename.tls.certresolver=letsencrypt"
-  # - "traefik.http.routers.servicename.middlewares=authelia@docker"  # â† Commented out (not removed)
+  # - "traefik.http.routers.servicename.middlewares=authelia@docker"  # ← Commented out (not removed)
   - "traefik.http.services.servicename.loadbalancer.server.port=8080"
 ```
 
@@ -226,5 +226,4 @@ All configuration templates are available in `config-templates/`:
 - **Quick Reference**: See [docs/quick-reference.md](quick-reference.md) for common commands
 - **Proxying External Hosts**: See [docs/proxying-external-hosts.md](proxying-external-hosts.md) for Raspberry Pi, NAS, etc.
 - **AI Assistant**: Use GitHub Copilot in VS Code with `.github/copilot-instructions.md` for intelligent homelab management
-
 

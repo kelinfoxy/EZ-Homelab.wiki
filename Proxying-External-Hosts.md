@@ -1,4 +1,4 @@
-﻿# Proxying External Hosts with Traefik and Authelia
+# Proxying External Hosts with Traefik and Authelia
 
 This guide explains how to use Traefik and Authelia to proxy external services (like a Raspberry Pi running Home Assistant) through your domain with HTTPS and optional SSO protection.
 
@@ -345,5 +345,4 @@ docker logs traefik | grep ha-pi
 https://ha.yourdomain.duckdns.org
 ```
 
-Done! Your Raspberry Pi Home Assistant is now accessible via your domain with HTTPS. ðŸŽ‰
-
+Done! Your Raspberry Pi Home Assistant is now accessible via your domain with HTTPS. 🎉

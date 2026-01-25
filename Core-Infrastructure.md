@@ -1,227 +1,60 @@
-﻿# Core Infrastructure
+# Core Stack
 
-## Overview
+## The core stack contains the critical infrastructure for a homelab.
 
-The **Core Infrastructure** stack contains the essential services that must be deployed **first** and run continuously. These services form the foundation that all other services depend on.
+>There are always other options.  
+I chose these for easy of use and file based configuration (so AI can do it all)
 
-## Services Included
+>For a multi server homelab, only install core services on one server.   
 
-### ðŸ¦† DuckDNS
-**Purpose**: Dynamic DNS updates with wildcard SSL certificate support
+* DuckDNS with LetsEncrypt- Free subdomains and wildcard SSL Certificates
+* Authelia - Single Sign On (SSO) Authentication with optional 2 Factor Authentication
+* Traefik - Proxy Host Routing to access your services through your duckdns url
+* Sablier - Both a container and a Traefik plugin, enables ondemand services (saving resources and power)
 
-- **URL**: No web interface (background service)
-- **Function**: Updates DuckDNS with your IP address
-- **SSL**: Enables `*.yourdomain.duckdns.org` wildcard certificates
-- **Configuration**: Requires `DUCKDNS_TOKEN` and subdomain list
+## DuckDNS with LetsEncrypt
 
-### ðŸŒ Traefik
-**Purpose**: Reverse proxy with automatic HTTPS termination
+Get your free subdomain at http://www.duckdns.org 
 
-- **URL**: `https://traefik.yourdomain.duckdns.org`
-- **Function**: Routes all traffic to internal services
-- **SSL**: Automatic Let's Encrypt certificates via DNS challenge
-- **Configuration**: Label-based routing, middleware support
+>Copy your DuckDNS Token, you'll need to add that to the .env file
 
-### ðŸ” Authelia
-**Purpose**: Single Sign-On (SSO) authentication service
+DuckDNS service will keep your subdomain pointing to your IP address, even if it changes.
 
-- **URL**: `https://auth.yourdomain.duckdns.org`
-- **Function**: Centralized authentication for all services
-- **Features**: 2FA support, user management, access rules
-- **Configuration**: File-based users, auto-generated secrets
+LetsEncrypt service will generate 2 certificates, one for your duckdns subdomain, and one wildcard for the same domain.  
+The wildcard certificate is used by all the services. No need for an individual certificate per service.
 
-### ðŸ”’ Gluetun
-**Purpose**: VPN client for secure download routing
+Certificates will auto renew. This is a set it and forget service, no webui, no changes needed when adding a new service.
 
-- **URL**: No web interface (background service)
-- **Function**: Routes download traffic through VPN
-- **Providers**: Surfshark WireGuard/OpenVPN support
-- **Configuration**: `SURFSHARK_PRIVATE_KEY` required
+>It can take 2-5 minutes for the certificates to be generated and applied. Until then it will use a self signed certificate. You just need to accept the browser warnings. Once it's applied the browser warnings will go away.
 
-### âš¡ Sablier
-**Purpose**: Lazy loading service for on-demand container startup
+## Authelia
 
-- **URL**: `http://sablier.yourdomain.duckdns.org:10000`
-- **Function**: Starts containers only when accessed (saves resources)
-- **Integration**: Traefik middleware for automatic startup
-- **Configuration**: Group-based service management
+Provides Single Sign On (SSO) Authentication for your services.
 
-## Deployment Order
+>Some services you may not want behind SSO, like Jellyfin/Plex if you watch your media through an app on a smart TV, firestick or phone.
 
-### Critical Dependencies
-1. **DuckDNS** must start first (DNS updates)
-2. **Traefik** requires DuckDNS (SSL certificates)
-3. **Authelia** requires Traefik (web interface)
-4. **Gluetun** can start independently (VPN)
-5. **Sablier** requires Traefik (middleware integration)
+* Optional 2 Factor Authentication
+* Easy to enable/disable - Comment out 1 line in the compose file then bring the stack down and back up to disable (not restart)
+* Configured on a per service basis
+    * A public service (like wordpress) can bypass authelia login and let the service handle it's own authentication
+    * Admin services (like dockge/portainer) can use 2 Factor Authorization for an extra layer of security
 
-### Automated Deployment
-```bash
-# Core stack deploys in correct order
-cd /opt/stacks/core
-docker compose up -d
-```
+## Traefik
 
-## Network Configuration
+Provides proxy routing for your services so you can access them at a url like wordpress.my-subdoain.duckdns.org
 
-### Required Networks
-- **traefik-network**: All services connect here for routing
-- **homelab-network**: Internal service communication
+For services on a Remote Host, create a file in the traefik/dynamic folder like my-server-external-host.yml  
+Create 1 file per remote host.
 
-### Port Exposure
-- **80/443**: Traefik (external access only)
-- **8080**: Traefik dashboard (internal)
-- **10000**: Sablier (internal)
+## Sablier
 
-## Security Considerations
+Provides ondemand container management (start/pause/stop)
 
-### Authentication Flow
-1. User accesses `service.yourdomain.duckdns.org`
-2. Traefik routes to Authelia for authentication
-3. Authelia redirects back to service after login
-4. Service receives authenticated user context
+>Important: The stack must be up and the service stopped for Sablier to work.  
+Tip: If you have a lot of services, use a script to get the services to that state.
 
-### VPN Integration
-- Download services use `network_mode: "service:gluetun"`
-- All torrent/Usenet traffic routes through VPN
-- Prevents IP leaks and ISP throttling
+If a service is down and anything requests the url for that service, Sablier will start the service and redirect after a short delay (however long it takes the service to come up), usually less than 20 seconds.
 
-### Certificate Security
-- Wildcard certificate covers all subdomains
-- Automatic renewal via Let's Encrypt
-- DNS challenge prevents port 80 exposure
+Once the set inactivity period has elapsed, Sablier will pause or stop the container according to the settings.
 
-## Configuration Files
-
-### Environment Variables (.env)
-```bash
-# Domain and DNS
-DOMAIN=yourdomain.duckdns.org
-DUCKDNS_TOKEN=your-duckdns-token
-DUCKDNS_SUBDOMAINS=yourdomain
-
-# Authelia Secrets (auto-generated)
-AUTHELIA_JWT_SECRET=64-char-secret
-AUTHELIA_SESSION_SECRET=64-char-secret
-AUTHELIA_STORAGE_ENCRYPTION_KEY=64-char-secret
-
-# VPN (optional)
-SURFSHARK_PRIVATE_KEY=your-vpn-key
-```
-
-### Traefik Configuration
-- **Static**: `traefik.yml` (entrypoints, providers)
-- **Dynamic**: `dynamic/` directory (routes, middleware)
-- **Certificates**: `acme.json` (auto-managed)
-
-### Authelia Configuration
-- **Users**: `users_database.yml` (user accounts)
-- **Settings**: `configuration.yml` (authentication rules)
-- **Secrets**: Auto-generated during setup
-
-## Monitoring & Maintenance
-
-### Health Checks
-- **DuckDNS**: IP update verification
-- **Traefik**: Route configuration validation
-- **Authelia**: Authentication service status
-- **Gluetun**: VPN connection status
-- **Sablier**: Lazy loading functionality
-
-### Log Locations
-- **Traefik**: `/opt/stacks/core/traefik/logs/`
-- **Authelia**: Container logs via `docker logs authelia`
-- **Gluetun**: Connection status in container logs
-
-### Backup Requirements
-- **Configuration**: All YAML files in `/opt/stacks/core/`
-- **Certificates**: `acme.json` (contains private keys)
-- **User Database**: `users_database.yml` (contains hashed passwords)
-
-## Troubleshooting
-
-### Common Issues
-
-#### Traefik Not Routing
-```bash
-# Check Traefik logs
-docker logs traefik
-
-# Verify routes
-curl -k https://traefik.yourdomain.duckdns.org/api/http/routers
-```
-
-#### Authelia Authentication Failing
-```bash
-# Check configuration
-docker exec authelia authelia validate-config /config/configuration.yml
-
-# Verify user database
-docker exec authelia authelia validate-config /config/users_database.yml
-```
-
-#### VPN Connection Issues
-```bash
-# Check Gluetun status
-docker logs gluetun
-
-# Test VPN IP
-docker exec gluetun curl -s ifconfig.me
-```
-
-#### DNS Not Updating
-```bash
-# Check DuckDNS logs
-docker logs duckdns
-
-# Manual IP check
-curl https://www.duckdns.org/update?domains=yourdomain&token=YOUR_TOKEN&ip=
-```
-
-## Performance Optimization
-
-### Resource Limits
-```yaml
-# Recommended limits for core services
-duckdns:
-  cpus: '0.1'
-  memory: 64M
-
-traefik:
-  cpus: '0.5'
-  memory: 256M
-
-authelia:
-  cpus: '0.25'
-  memory: 128M
-
-gluetun:
-  cpus: '0.5'
-  memory: 256M
-
-sablier:
-  cpus: '0.1'
-  memory: 64M
-```
-
-### Scaling Considerations
-- **CPU**: Traefik may need more CPU with many services
-- **Memory**: Authelia caches user sessions
-- **Network**: VPN throughput affects download speeds
-
-## Integration Points
-
-### Service Dependencies
-All other stacks depend on core infrastructure:
-- **Infrastructure**: Requires Traefik for routing
-- **Dashboards**: Requires Authelia for authentication
-- **Media**: May use VPN routing through Gluetun
-- **All Services**: Use wildcard SSL certificates
-
-### External Access
-- **Port Forwarding**: Router must forward 80/443 to server
-- **Firewall**: Allow inbound 80/443 traffic
-- **DNS**: DuckDNS provides dynamic DNS resolution
-
-This core infrastructure provides a solid, secure foundation for your entire homelab ecosystem.</content>
-<parameter name="filePath">c:\Users\kelin\Documents\Apps\GitHub\AI-Homelab\wiki\Core-Infrastructure.md
+This saves resources and electricity. Allowing you have more services installed, configured, and ready to use even if the server is incapable of running all the services simultaniously. Great for single board computers, mini PCs, low resource systems, and your power bill. 

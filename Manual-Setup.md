@@ -1,4 +1,4 @@
-﻿# Manual Setup Guide
+# Manual Setup Guide
 
 If you prefer manual control or the automated script fails, follow these steps for manual installation.
 
@@ -45,8 +45,8 @@ sudo usermod -aG sudo $USER
 
 ```bash
 cd ~
-git clone https://github.com/kelinfoxy/EZ-Homelab.git
-cd EZ-Homelab
+git clone https://github.com/kelinfoxy/AI-Homelab.git
+cd AI-Homelab
 ```
 
 ## Step 4: Configure Environment
@@ -114,7 +114,7 @@ users:
 ```bash
 # Deploy core infrastructure
 sudo mkdir -p /opt/stacks/core
-cp docker-compose/core.yml /opt/stacks/core/docker-compose.yml
+cp docker-compose/core/docker-compose.yml /opt/stacks/core/docker-compose.yml
 cp -r config-templates/traefik /opt/stacks/core/
 cp .env /opt/stacks/core/
 
@@ -129,7 +129,7 @@ docker compose up -d
 
 ```bash
 sudo mkdir -p /opt/stacks/infrastructure
-cp docker-compose/infrastructure.yml /opt/stacks/infrastructure/docker-compose.yml
+cp docker-compose/infrastructure/docker-compose.yml /opt/stacks/infrastructure/docker-compose.yml
 cp .env /opt/stacks/infrastructure/
 cd /opt/stacks/infrastructure
 docker compose up -d
@@ -139,7 +139,7 @@ docker compose up -d
 
 ```bash
 sudo mkdir -p /opt/stacks/dashboards
-cp docker-compose/dashboards.yml /opt/stacks/dashboards/docker-compose.yml
+cp docker-compose/dashboards/docker-compose.yml /opt/stacks/dashboards/docker-compose.yml
 cp -r config-templates/homepage /opt/stacks/dashboards/
 cp .env /opt/stacks/dashboards/
 
@@ -205,13 +205,12 @@ docker network create network-name
 
 ## Switching to Automated
 
-If manual setup works, you can switch to the automated scripts for future updates:
+If manual setup works, you can switch to the unified automated script for future updates:
 
 ```bash
-# Just run the unified script
+# Just run the unified setup script
 cd ~/EZ-Homelab
-sudo ./scripts/ez-homelab.sh
+./scripts/ez-homelab.sh
 ```
 
-The deploy script is idempotent - it won't break existing configurations.
-
+The unified script is idempotent - it won't break existing configurations.

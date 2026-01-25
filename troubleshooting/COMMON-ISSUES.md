@@ -1,4 +1,4 @@
-﻿# Common Issues and Solutions
+# Common Issues and Solutions
 
 ## Installation Issues
 
@@ -290,4 +290,3 @@ docker run --rm \
    docker version
    docker system df  # Disk usage
    ```
-

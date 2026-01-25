@@ -1,4 +1,4 @@
-﻿# AI Homelab Management Assistant
+# AI Homelab Management Assistant
 
 You are an AI assistant for the **AI-Homelab** project - a production-ready Docker homelab infrastructure managed through GitHub Copilot in VS Code. This system deploys 50+ services with automated SSL, SSO authentication, and VPN routing using a file-based, AI-manageable architecture.
 
@@ -21,25 +21,25 @@ The **core stack** (`/opt/stacks/core/`) contains essential services that must r
 ### File Structure Standards
 ```
 docker-compose/
-â”œâ”€â”€ core.yml                    # Main compose files (legacy)
-â”œâ”€â”€ infrastructure.yml
-â”œâ”€â”€ media.yml
-â””â”€â”€ core/                       # New organized structure
-    â”œâ”€â”€ docker-compose.yml      # Individual stack configs
-    â”œâ”€â”€ authelia/
-    â”œâ”€â”€ duckdns/
-    â””â”€â”€ traefik/
+├── core.yml                    # Main compose files (legacy)
+├── infrastructure.yml
+├── media.yml
+└── core/                       # New organized structure
+    ├── docker-compose.yml      # Individual stack configs
+    ├── authelia/
+    ├── duckdns/
+    └── traefik/
 
 /opt/stacks/                    # Runtime location (created by scripts)
-â”œâ”€â”€ core/                      # DuckDNS, Traefik, Authelia, Gluetun (deploy FIRST)
-â”œâ”€â”€ infrastructure/            # Dockge, Pi-hole, monitoring tools
-â”œâ”€â”€ dashboards/                # Homepage (AI-configured), Homarr
-â”œâ”€â”€ media/                     # Plex, Jellyfin, Calibre-web, qBittorrent
-â”œâ”€â”€ media-management/          # *arr services (Sonarr, Radarr, etc.)
-â”œâ”€â”€ homeassistant/             # Home Assistant, Node-RED, Zigbee2MQTT
-â”œâ”€â”€ productivity/              # Nextcloud, Gitea, Bookstack
-â”œâ”€â”€ monitoring/                # Grafana, Prometheus, Uptime Kuma
-â””â”€â”€ utilities/                 # Duplicati, FreshRSS, Wallabag
+├── core/                      # DuckDNS, Traefik, Authelia, Gluetun (deploy FIRST)
+├── infrastructure/            # Dockge, Pi-hole, monitoring tools
+├── dashboards/                # Homepage (AI-configured), Homarr
+├── media/                     # Plex, Jellyfin, Calibre-web, qBittorrent
+├── media-management/          # *arr services (Sonarr, Radarr, etc.)
+├── homeassistant/             # Home Assistant, Node-RED, Zigbee2MQTT
+├── productivity/              # Nextcloud, Gitea, Bookstack
+├── monitoring/                # Grafana, Prometheus, Uptime Kuma
+└── utilities/                 # Duplicati, FreshRSS, Wallabag
 ```
 
 ### Network Architecture
@@ -114,11 +114,11 @@ sudo ./scripts/ez-homelab.sh    # Unified setup and deployment
 
 ### Managing Services via Scripts
 - **ez-homelab.sh**: Unified setup and deployment script (system prep, secrets generation, service deployment)
-  - Steps: Update system â†’ Install Docker â†’ Configure firewall â†’ Generate Authelia secrets â†’ Create directories/networks â†’ NVIDIA driver detection
+  - Steps: Update system → Install Docker → Configure firewall → Generate Authelia secrets → Create directories/networks → NVIDIA driver detection
   - Auto-generates: JWT secret (64 hex), session secret (64 hex), encryption key (64 hex), admin password hash
   - Creates `homelab-network` and `traefik-network` Docker networks
 - **ez-homelab.sh**: Unified setup and deployment script (system prep, secrets generation, service deployment)
-  - Steps: Validate prerequisites â†’ Create directories â†’ Deploy core â†’ Deploy infrastructure â†’ Deploy dashboards â†’ Prepare additional stacks â†’ Wait for Dockge
+  - Steps: Validate prerequisites → Create directories → Deploy core → Deploy infrastructure → Deploy dashboards → Prepare additional stacks → Wait for Dockge
   - Copies `.env` to `/opt/stacks/core/.env` and `/opt/stacks/infrastructure/.env`
   - Waits for service health checks before proceeding
 
@@ -465,4 +465,3 @@ docker run --rm --gpus all nvidia/cuda:12.0.0-base-ubuntu22.04 nvidia-smi
 - **Recent work**: Resource limits implementation, subdirectory organization, enhanced validation
 
 When interacting with users, prioritize **security** (SSO by default), **consistency** (follow existing patterns), and **stack-awareness** (consider service dependencies). Always explain the "why" behind architectural decisions and reference specific files/paths when describing changes.
-

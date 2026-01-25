@@ -1,199 +1,229 @@
-# Service Documentation
+# Services Overview
 
-## Overview
+This document provides a comprehensive overview of all 50+ pre-configured services available in the AI-Homelab repository.
 
-This section contains detailed documentation for all 50+ services available in the EZ-Homelab. Each service has its own documentation page with setup instructions, configuration options, and troubleshooting guides.
+## Services Overview
 
-## Service Categories
+| Stacks (12) | Services (50 + 6db) | SSO | Storage | Access URLs |
+|-------|----------|-----|---------|-------------|
+| **🔀 alternatives.yaml** (6 + 3 DBs) | | | | |
+| ├─ Dockge | Stack manager (PRIMARY) | ✓ | /opt/stacks/alternatives | dockge.${DOMAIN} |
+| ├─ Portainer | Container management | ✓ | /opt/stacks/alternatives | portainer.${DOMAIN} |
+| ├─ Authentik Server | SSO with web UI | ✓ | /opt/stacks/alternatives | authentik.${DOMAIN} |
+| │  ├─ authentik-worker | Background tasks | - | /opt/stacks/alternatives | No UI |
+| │  ├─ authentik-db | PostgreSQL | - | /opt/stacks/alternatives | No UI |
+| │  └─ authentik-redis | Cache/messaging | - | /opt/stacks/alternatives | No UI |
+| └─ Plex | Media server | ✗ | /mnt/media, /mnt/transcode | plex.${DOMAIN} |
+| **📦 core.yaml (4)** | **Deploy First** | | | |
+| ├─ DuckDNS | Dynamic DNS updater | - | /opt/stacks/core/duckdns | No UI |
+| ├─ Traefik | Reverse proxy + SSL | ✓ | /opt/stacks/core/traefik | traefik.${DOMAIN} |
+| ├─ Authelia | SSO authentication | - | /opt/stacks/core/authelia | auth.${DOMAIN} |
+| └─ Sablier | Lazy loading service | - | /opt/stacks/core/sablier | No UI |
+| **📊 dashboards.yaml** (2) | | | | |
+| ├─ Homepage | App dashboard (AI cfg) | ✓ | /opt/stacks/dashboards | home.${DOMAIN} |
+| └─ Homarr | Modern dashboard | ✓ | /opt/stacks/dashboards | homarr.${DOMAIN} |
+| **🏠 homeassistant.yaml** (7) | | | | |
+| ├─ Home Assistant | HA platform | ✗ | /opt/stacks/homeassistant | ha.${DOMAIN} |
+| ├─ ESPHome | ESP firmware mgr | ✓ | /opt/stacks/homeassistant | esphome.${DOMAIN} |
+| ├─ TasmoAdmin | Tasmota device mgr | ✓ | /opt/stacks/homeassistant | tasmoadmin.${DOMAIN} |
+| ├─ Node-RED | Automation flows | ✓ | /opt/stacks/homeassistant | nodered.${DOMAIN} |
+| ├─ Mosquitto | MQTT broker | - | /opt/stacks/homeassistant | Ports 1883, 9001 |
+| ├─ Zigbee2MQTT | Zigbee bridge | ✓ | /opt/stacks/homeassistant | zigbee2mqtt.${DOMAIN} |
+| └─ MotionEye | Video surveillance | ✓ | /opt/stacks/homeassistant, /mnt/surveillance | motioneye.${DOMAIN} |
+| **🔧 infrastructure.yaml** (6)** | | | | |
+| ├─ Pi-hole | DNS + Ad blocking | ✓ | /opt/stacks/infrastructure | pihole.${DOMAIN} |
+| ├─ Watchtower | Auto container updates | - | /opt/stacks/infrastructure | No UI |
+| ├─ Dozzle | Docker log viewer | ✓ | /opt/stacks/infrastructure | dozzle.${DOMAIN} |
+| ├─ Glances | System monitoring | ✓ | /opt/stacks/infrastructure | glances.${DOMAIN} |
+| ├─ Code Server | VS Code in browser | ✓ | /opt/stacks/infrastructure | code.${DOMAIN} |
+| └─ Docker Proxy | Secure socket access | - | /opt/stacks/infrastructure | No UI |
+| **📺 media-management.yaml** (9) | | | | |
+| ├─ Sonarr | TV automation | ✓ | /opt/stacks/media-management, /mnt/media | sonarr.${DOMAIN} |
+| ├─ Radarr | Movie automation | ✓ | /opt/stacks/media-management, /mnt/media | radarr.${DOMAIN} |
+| ├─ Prowlarr | Indexer manager | ✓ | /opt/stacks/media-management | prowlarr.${DOMAIN} |
+| ├─ Readarr | Ebooks/Audiobooks | ✓ | /opt/stacks/media-management, /mnt/media | readarr.${DOMAIN} |
+| ├─ Lidarr | Music manager | ✓ | /opt/stacks/media-management, /mnt/media | lidarr.${DOMAIN} |
+| ├─ Lazy Librarian | Book automation | ✓ | /opt/stacks/media-management, /mnt/media | lazylibrarian.${DOMAIN} |
+| ├─ Mylar3 | Comic manager | ✓ | /opt/stacks/media-management, /mnt/media | mylar.${DOMAIN} |
+| ├─ Jellyseerr | Media requests | ✓ | /opt/stacks/media-management | jellyseerr.${DOMAIN} |
+| └─ FlareSolverr | Cloudflare bypass | - | /opt/stacks/media-management | No UI |
+| **🎬 media.yaml** (2) | | | | |
+| ├─ Jellyfin | Media server (OSS) | ✗ | /mnt/media, /mnt/transcode | jellyfin.${DOMAIN} |
+| └─ Calibre-Web | Ebook reader | ✓ | /opt/stacks/media, /mnt/media | calibre.${DOMAIN} |
+| **📈 monitoring.yaml** (8) | | | | |
+| ├─ Prometheus | Metrics collection | ✓ | /opt/stacks/monitoring | prometheus.${DOMAIN} |
+| ├─ Grafana | Visualization | ✓ | /opt/stacks/monitoring | grafana.${DOMAIN} |
+| ├─ Loki | Log aggregation | - | /opt/stacks/monitoring | Via Grafana |
+| ├─ Promtail | Log shipper | - | /opt/stacks/monitoring | No UI |
+| ├─ Node Exporter | Host metrics | - | /opt/stacks/monitoring | No UI |
+| ├─ cAdvisor | Container metrics | - | /opt/stacks/monitoring | Internal :8080 |
+| └─ Uptime Kuma | Uptime monitoring | ✓ | /opt/stacks/monitoring | status.${DOMAIN} |
+| **💼 productivity.yaml** (5 + 4 DBs) | | | | |
+| ├─ Nextcloud | File sync platform | ✓ | /opt/stacks/productivity, /mnt/nextcloud | nextcloud.${DOMAIN} |
+| │  └─ nextcloud-db | MariaDB | - | /opt/stacks/productivity | No UI |
+| ├─ Mealie | Recipe manager | ✗ | /opt/stacks/productivity | mealie.${DOMAIN} |
+| ├─ WordPress | Blog platform | ✗ | /opt/stacks/productivity | blog.${DOMAIN} |
+| │  └─ wordpress-db | MariaDB | - | /opt/stacks/productivity | No UI |
+| ├─ Gitea | Git service | ✓ | /opt/stacks/productivity, /mnt/git | git.${DOMAIN} |
+| │  └─ gitea-db | PostgreSQL | - | /opt/stacks/productivity | No UI |
+| └─ Jupyter Lab | Notebooks | ✓ | /opt/stacks/productivity | jupyter.${DOMAIN} |
+| **🔄 transcoders.yaml** (3) | | | | |
+| ├─ Tdarr Server | Transcoding server | ✓ | /opt/stacks/transcoders, /mnt/transcode | tdarr.${DOMAIN} |
+| ├─ Tdarr Node | Transcoding worker | - | /mnt/transcode-cache | No UI |
+| └─ Unmanic | Library optimizer | ✓ | /opt/stacks/transcoders, /mnt/transcode | unmanic.${DOMAIN} |
+| **🛠️ utilities.yaml** (7) | | | | |
+| ├─ Vaultwarden | Password manager | ✗ | /opt/stacks/utilities | bitwarden.${DOMAIN} |
+| ├─ Backrest | Backup (restic) | ✓ | /opt/stacks/utilities, /mnt/backups | backrest.${DOMAIN} |
+| ├─ Duplicati | Encrypted backups | ✓ | /opt/stacks/utilities, /mnt/backups | duplicati.${DOMAIN} |
+| ├─ Code Server | VS Code in browser | ✓ | /opt/stacks/utilities | code.${DOMAIN} |
+| ├─ Form.io | Form platform | ✓ | /opt/stacks/utilities | forms.${DOMAIN} |
+| │  └─ formio-mongo | MongoDB | - | /opt/stacks/utilities | No UI |
+| └─ Authelia-Redis | Session storage | - | /opt/stacks/utilities | No UI |
+| **🔒 vpn.yaml (2)** | **VPN Services** | | | |
+| ├─ Gluetun | VPN (Surfshark) | - | /opt/stacks/vpn/gluetun | No UI |
+| └─ qBittorrent | Torrent (via VPN) | ✓ | /mnt/downloads | qbit.${DOMAIN} |
+| **📖 wikis.yaml** (4) | | | | |
+| ├─ DokuWiki | File-based wiki | ✓ | /opt/stacks/wikis | dokuwiki.${DOMAIN} |
+| ├─ BookStack | Documentation | ✓ | /opt/stacks/wikis | docs.${DOMAIN} |
+| │  └─ bookstack-db | MariaDB | - | /opt/stacks/wikis | No UI |
+| └─ MediaWiki | Wiki platform | ✓ | /opt/stacks/wikis | mediawiki.${DOMAIN} |
 
-### Core Infrastructure (Essential - Deploy First)
-- [[service-docs/duckdns]] - Dynamic DNS with wildcard SSL
-- [[service-docs/traefik]] - Reverse proxy and SSL termination
-- [[service-docs/authelia]] - Single Sign-On authentication
-- [[service-docs/gluetun]] - VPN client for secure downloads
-- [[service-docs/sablier]] - Lazy loading service
+**Legend:** ✓ = Protected by SSO | ✗ = Bypasses SSO | - = No web UI
 
-### Infrastructure & Management
-- [[service-docs/dockge]] - Primary stack management UI
-- [[service-docs/portainer]] - Advanced container management
-- [[service-docs/authentik]] - Alternative SSO with web UI
-- [[service-docs/pihole]] - DNS and ad blocking
-- [[service-docs/dozzle]] - Real-time log viewer
-- [[Glances]] - System monitoring
-- [[Watchtower]] - Automatic updates
-- [[Docker Proxy]] - Secure Docker API access
+## Quick Deployment Order
 
-### Dashboards & Interfaces
-- [[Homepage]] - Service dashboard (AI-configurable)
-- [[Homarr]] - Modern dashboard alternative
+1. **Create Networks** (one-time setup)
+   ```bash
+   docker network create traefik-network
+   docker network create homelab-network
+   docker network create dockerproxy-network
+   ```
 
-### Media Services
-- [[Plex]] - Popular media server
-- [[Jellyfin]] - Open-source media streaming
-- [[Calibre-Web]] - Ebook reader and server
+2. **Deploy Core Stack** (required first)
+   ```bash
+   cd /opt/stacks/core/
+   docker compose up -d
+   ```
 
-### Media Management (*Arr Stack)
-- [[Sonarr]] - TV show automation
-- [[Radarr]] - Movie automation
-- [[Prowlarr]] - Indexer management
-- [[Readarr]] - Ebook/audiobook automation
-- [[Lidarr]] - Music management
-- [[Bazarr]] - Subtitle management
-- [[Mylar3]] - Comic book management
-- [[Lazy Librarian]] - Book automation
+3. **Deploy Infrastructure**
+   ```bash
+   cd /opt/stacks/infrastructure/
+   docker compose up -d
+   ```
 
-### Download Services
-- [[qBittorrent]] - Torrent client (VPN-routed)
-- [[FlareSolverr]] - Cloudflare bypass for indexers
+4. **Deploy Dashboards**
+   ```bash
+   cd /opt/stacks/dashboards/
+   docker compose up -d
+   ```
 
-### Home Automation
-- [[Home Assistant]] - Smart home platform
-- [[ESPHome]] - ESP device firmware
-- [[TasmoAdmin]] - Tasmota device management
-- [[Node-RED]] - Automation workflows
-- [[Mosquitto]] - MQTT broker
-- [[Zigbee2MQTT]] - Zigbee bridge
-- [[MotionEye]] - Video surveillance
+5. **Deploy Additional Stacks** (as needed)
+   - Alternatives: `/opt/stacks/alternatives/`
+   - Core: `/opt/stacks/core/` (deploy first)
+   - Dashboards: `/opt/stacks/dashboards/`
+   - Home Automation: `/opt/stacks/homeassistant/`
+   - Infrastructure: `/opt/stacks/infrastructure/`
+   - Media: `/opt/stacks/media/`
+   - Media Management: `/opt/stacks/media-management/`
+   - Monitoring: `/opt/stacks/monitoring/`
+   - Productivity: `/opt/stacks/productivity/`
+   - Transcoders: `/opt/stacks/transcoders/`
+   - Utilities: `/opt/stacks/utilities/`
+   - VPN: `/opt/stacks/vpn/`
+   - Wikis: `/opt/stacks/wikis/`
 
-### Productivity & Collaboration
-- [[Nextcloud]] - File sync and collaboration
-- [[Gitea]] - Git service
-- [[BookStack]] - Documentation platform
-- [[DokuWiki]] - Wiki platform
-- [[MediaWiki]] - Advanced wiki
-- [[WordPress]] - Blog platform
-- [[Form.io]] - Form builder
+## Toggling SSO (Authelia) On/Off
 
-### Development Tools
-- [[GitLab]] - Complete DevOps platform
-- [[PostgreSQL]] - SQL database
-- [[Redis]] - In-memory data store
-- [[pgAdmin]] - PostgreSQL management
-- [[Jupyter Lab]] - Interactive notebooks
-- [[Code Server]] - VS Code in browser
+You can easily enable or disable SSO protection for any service by modifying its Traefik labels in the docker-compose.yml file.
 
-### Monitoring & Observability
-- [[Prometheus]] - Metrics collection
-- [[Grafana]] - Visualization and dashboards
-- [[Loki]] - Log aggregation
-- [[Promtail]] - Log shipping
-- [[Node Exporter]] - System metrics
-- [[cAdvisor]] - Container metrics
-- [[Alertmanager]] - Alert management
-- [[Uptime Kuma]] - Uptime monitoring
+### To Enable SSO on a Service
 
-### Utilities & Tools
-- [[Vaultwarden]] - Password manager
-- [[Duplicati]] - Encrypted backups
-- [[Backrest]] - Restic backup UI
-- [[FreshRSS]] - RSS feed reader
-- [[Wallabag]] - Read-it-later service
-- [[Unmanic]] - Media optimization
-- [[Tdarr]] - Video transcoding
-- [[Jellyseerr]] - Media requests
+Add the Authelia middleware to the service's Traefik labels:
 
-## Documentation Structure
+```yaml
+labels:
+  - "traefik.enable=true"
+  - "traefik.http.routers.servicename.rule=Host(`servicename.${DOMAIN}`)"
+  - "traefik.http.routers.servicename.entrypoints=websecure"
+  - "traefik.http.routers.servicename.tls.certresolver=letsencrypt"
+  - "traefik.http.routers.servicename.middlewares=authelia@docker"  # ← Add this line
+  - "traefik.http.services.servicename.loadbalancer.server.port=8080"
+```
 
-Each service documentation page includes:
+### To Disable SSO on a Service
 
-### ðŸ“‹ Service Information
-- **Purpose**: What the service does
-- **URL**: Access URL after deployment
-- **Authentication**: SSO protection status
-- **Dependencies**: Required services or configurations
+Comment out (don't remove) the middleware line:
 
-### âš™ï¸ Configuration
-- **Environment Variables**: Required settings
-- **Volumes**: Data persistence configuration
-- **Networks**: Docker network connections
-- **Ports**: Internal port mappings
+```yaml
+labels:
+  - "traefik.enable=true"
+  - "traefik.http.routers.servicename.rule=Host(`servicename.${DOMAIN}`)"
+  - "traefik.http.routers.servicename.entrypoints=websecure"
+  - "traefik.http.routers.servicename.tls.certresolver=letsencrypt"
+  # - "traefik.http.routers.servicename.middlewares=authelia@docker"  # ← Commented out (not removed)
+  - "traefik.http.services.servicename.loadbalancer.server.port=8080"
+```
 
-### ðŸš€ Deployment
-- **Stack Location**: Where to deploy
-- **Compose File**: Docker Compose configuration
-- **Resource Limits**: Recommended CPU/memory limits
-- **Health Checks**: Service health verification
+After making changes, redeploy the service:
 
-### ðŸ”§ Management
-- **Updates**: How to update the service
-- **Backups**: Data backup procedures
-- **Monitoring**: Health check commands
-- **Logs**: Log location and viewing
+```bash
+# From inside the stack directory
+cd /opt/stacks/stack-name/
+docker compose up -d
 
-### ðŸ› Troubleshooting
-- **Common Issues**: Frequent problems and solutions
-- **Error Messages**: Specific error resolution
-- **Performance**: Optimization tips
-- **Recovery**: Service restoration procedures
+# Or from anywhere, using the full path
+docker compose -f /opt/stacks/stack-name/docker-compose.yml up -d
+```
 
-## Quick Reference
+**Stopping a Service:**
 
-### By Port Number
-- **3000**: Grafana, Homarr, Gitea
-- **3001**: Uptime Kuma
-- **5050**: pgAdmin
-- **5055**: Jellyseerr
-- **8080**: Code Server, Nextcloud, Traefik dashboard
-- **8081**: qBittorrent, MotionEye
-- **8083**: Calibre-Web
-- **8096**: Jellyfin
-- **8123**: Home Assistant, Zigbee2MQTT
-- **8200**: Duplicati
-- **8888**: Jupyter Lab
-- **8989**: Sonarr
-- **9090**: Prometheus
-- **9696**: Prowlarr
-- **9700**: FlareSolverr
+```bash
+# From inside the stack directory
+cd /opt/stacks/stack-name/
+docker compose down
 
-### By Category
-- **Media Streaming**: Plex (32400), Jellyfin (8096)
-- **Automation**: Sonarr (8989), Radarr (7878), Prowlarr (9696)
-- **Databases**: PostgreSQL (5432), MariaDB (3306), Redis (6379)
-- **Development**: GitLab (80/443), Gitea (3000), Code Server (8080)
-- **Monitoring**: Grafana (3000), Prometheus (9090), Uptime Kuma (3001)
+# Or from anywhere, using the full path
+docker compose -f /opt/stacks/stack-name/docker-compose.yml down
+```
 
-## Deployment Guidelines
+**Use Cases for Development/Production:**
+- **Security First**: All services start with SSO enabled by default for maximum security
+- **Development**: Keep SSO enabled to protect services during testing
+- **Production**: Disable SSO only for services needing direct app/API access (Plex, Jellyfin)
+- **Gradual Exposure**: Comment out SSO only when ready to expose a service
+- **Quick Toggle**: AI assistant can modify these labels automatically when you ask
 
-### Service Dependencies
-Some services require others to be running first:
+## Storage Recommendations
 
-**Required First:**
-- Core Infrastructure (DuckDNS, Traefik, Authelia)
+| Data Type | Recommended Location | Reason |
+|-----------|---------------------|--------|
+| Configuration files | `/opt/stacks/stack-name/` | Easy access, version control |
+| Small databases (< 10GB) | `/opt/stacks/stack-name/db/` | Manageable on system drive |
+| Media files (movies, TV, music) | `/mnt/media/` | Large, continuous growth |
+| Downloads | `/mnt/downloads/` | Temporary, high throughput |
+| Backups | `/mnt/backups/` | Large, separate from system |
+| Surveillance footage | `/mnt/surveillance/` | Continuous recording |
+| Large databases (> 10GB) | `/mnt/databases/` | Growth over time |
+| Transcoding cache | `/mnt/transcode-cache/` | High I/O, large temporary files |
+| Git repositories | `/mnt/git/` | Can grow large |
+| Nextcloud data | `/mnt/nextcloud/` | User files, photos |
 
-**Common Dependencies:**
-- **Databases**: PostgreSQL, MariaDB, Redis for data persistence
-- **VPN**: Gluetun for download services
-- **Reverse Proxy**: Traefik for all web services
-- **Authentication**: Authelia for SSO protection
+## Configuration Templates
 
-### Resource Requirements
-- **Lightweight** (< 256MB RAM): DNS, monitoring, authentication
-- **Standard** (256MB - 1GB RAM): Web apps, dashboards, simple services
-- **Heavy** (> 1GB RAM): Media servers, databases, development tools
-- **Specialized**: GPU-enabled services, high-I/O applications
+All configuration templates are available in `config-templates/`:
+- `traefik/` - Static and dynamic Traefik configuration
+- `authelia/` - Complete Authelia setup with user database
+- `homepage/` - Dashboard services, widgets, and Docker integration
+- `prometheus/` - Metrics scrape configurations
+- `loki/` - Log aggregation settings
+- `promtail/` - Log shipping configuration
+- `redis/` - Redis server configuration
 
-### Network Security
-- **SSO Protected**: Most services require Authelia authentication
-- **Bypass Allowed**: Media services (Plex, Jellyfin) for app access
-- **VPN Routed**: Download services for IP protection
-- **Internal Only**: Databases and supporting services
+## Additional Resources
 
-## Finding Service Documentation
+- **Getting Started**: See [docs/getting-started.md](getting-started.md) for detailed deployment
+- **Docker Guidelines**: See [docs/docker-guidelines.md](docker-guidelines.md) for management patterns
+- **Quick Reference**: See [docs/quick-reference.md](quick-reference.md) for common commands
+- **Proxying External Hosts**: See [docs/proxying-external-hosts.md](proxying-external-hosts.md) for Raspberry Pi, NAS, etc.
+- **AI Assistant**: Use GitHub Copilot in VS Code with `.github/copilot-instructions.md` for intelligent homelab management
 
-### By Service Name
-Use the alphabetical list above or search for the specific service.
-
-### By Function
-- **Want to stream media?** â†’ [[Plex]], [[Jellyfin]]
-- **Need automation?** â†’ [[Sonarr]], [[Radarr]], [[Prowlarr]]
-- **File sharing?** â†’ [[Nextcloud]], [[Gitea]]
-- **Monitoring?** â†’ [[Grafana]], [[Prometheus]], [[Uptime Kuma]]
-- **Development?** â†’ [[GitLab]], [[Code Server]], [[Jupyter Lab]]
-
-### By Complexity
-- **Beginner**: Homepage, Dozzle, Glances
-- **Intermediate**: Nextcloud, Gitea, BookStack
-- **Advanced**: GitLab, Home Assistant, Prometheus
-
-Each service page provides complete setup instructions and is designed to work with the EZ-Homelab's file-based, AI-manageable architecture.</content>
-<parameter name="filePath">c:\Users\kelin\Documents\Apps\GitHub\AI-Homelab\wiki\Service-Documentation.md
