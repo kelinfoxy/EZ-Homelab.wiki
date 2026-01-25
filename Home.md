@@ -73,11 +73,11 @@ sudo ./scripts/ez-homelab.sh
 ## 📚 Documentation Structure
 
 ### 🏁 Getting Started
-- [[Getting Started Guide]] - Complete setup and deployment
-- [[Environment Configuration]] - Required settings and tokens
-- [[Automated Setup]] - One-click deployment process
-- [[Manual Setup]] - Step-by-step manual installation
-- [[Post-Setup Guide]] - What to do after deployment
+- [[getting-started]] - Complete setup and deployment
+- [[env-configuration]] - Required settings and tokens
+- [[automated-setup]] - One-click deployment process
+- [[manual-setup]] - Step-by-step manual installation
+- [[post-setup]] - What to do after deployment
 
 ### 🏗️ Architecture & Design
 - [[how-it-works]] - High-level component overview
@@ -103,7 +103,6 @@ sudo ./scripts/ez-homelab.sh
 - [[resource-limits-template]] - Performance optimization
 
 ### 🤖 AI & Automation
-- [[ai-management-guide]] - Using AI for homelab management
 - [[copilot-instructions]] - AI assistant configuration
 - [[ai-vscode-setup]] - Development environment
 - [[ai-management-prompts]] - Sample AI interactions
@@ -116,7 +115,6 @@ sudo ./scripts/ez-homelab.sh
 
 ### For Contributors
 - [[copilot-instructions]] - AI assistant configuration
-- [[ai-management-guide]] - Development best practices
 
 ### Repository Structure
 ```
@@ -138,7 +136,7 @@ EZ-Homelab/
 ## 📈 Project Status
 
 - **Version**: 1.0.0 (Production Ready)
-- **Services**: 70+ services across 12 stacks
+- **Services**: 50+ services across 12 stacks
 - **Architecture**: File-based, AI-manageable
 - **Management**: Dockge web UI
 - **Security**: Authelia SSO with VPN routing

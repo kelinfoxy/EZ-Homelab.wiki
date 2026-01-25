@@ -7,7 +7,6 @@
 - [[automated-setup]] - One-click deployment process
 - [[manual-setup]] - Step-by-step manual installation
 - [[post-setup]] - After deployment configuration
-- [[ai-management-guide]] - Using AI for homelab management
 
 ## 🏗️ Architecture & Design
 - [[how-it-works]] - High-level component overview
