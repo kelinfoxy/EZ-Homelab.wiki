@@ -23,7 +23,7 @@ This directory contains the **complete wiki documentation** for the EZ-Homelab p
 - **`SSL-Certificates.md`** - HTTPS and certificate management
 
 ### Services & Documentation
-- **`Services-Overview.md`** - All 70+ services catalog
+- **`Services-Overview.md`** - All 50+ services catalog
 - **`Service-Documentation.md`** - Individual service guides index
 - **`service-docs/`** - Individual service documentation files
 - **`Core-Infrastructure.md`** - Essential services guide
@@ -53,7 +53,7 @@ This directory contains the **complete wiki documentation** for the EZ-Homelab p
 This wiki serves as the **authoritative source of truth** for the EZ-Homelab project, containing:
 
 - ✅ **Complete Documentation** - All setup guides, configuration options, and troubleshooting
-- ✅ **Service Catalog** - Detailed information for all 70+ available services
+- ✅ **Service Catalog** - Detailed information for all 50+ available services
 - ✅ **Architecture Guides** - System design, network configuration, and security models
 - ✅ **AI Integration** - Copilot instructions and AI management capabilities
 - ✅ **Operational Guides** - Backup strategies, monitoring, and maintenance
@@ -120,7 +120,7 @@ When contributing to the wiki:
 ## 📊 Wiki Statistics
 
 - **Total Pages**: 25+ main pages
-- **Service Docs**: 70+ individual service guides
+- **Service Docs**: 50+ individual service guides
 - **Categories**: 10 service categories
 - **Topics Covered**: Setup, configuration, troubleshooting, architecture
 - **Last Updated**: January 21, 2026

@@ -98,7 +98,7 @@ The AI assistant follows these core principles:
 
 ### Project Architecture Understanding
 - **Core Infrastructure**: DuckDNS, Traefik, Authelia, Gluetun, Sablier (deploy first)
-- **Service Categories**: 10 categories with 70+ services
+- **Service Categories**: 12 stacks with 50+ services
 - **Network Model**: traefik-network primary, VPN routing for downloads
 - **Security Model**: Authelia SSO by default, explicit bypasses
 

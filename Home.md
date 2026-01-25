@@ -16,7 +16,7 @@ This wiki serves as the **single source of truth** for the EZ-Homelab project, c
 
 - **Production-Ready**: Automated SSL, SSO authentication, and VPN routing
 - **AI-Manageable**: File-based architecture designed for AI assistance
-- **Comprehensive**: 70+ services across 12 stacks
+- **Comprehensive**: 50+ services across 12 stacks
 - **Secure by Default**: Authelia SSO protection with bypass options
 - **Easy Management**: Dockge web UI for visual stack management
 

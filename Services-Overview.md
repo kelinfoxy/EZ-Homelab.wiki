@@ -4,7 +4,7 @@ This document provides a comprehensive overview of all 50+ pre-configured servic
 
 ## Services Overview
 
-| Stacks (12) | Services (70 + 6db) | SSO | Storage | Access URLs |
+| Stacks (12) | Services (50 + 6db) | SSO | Storage | Access URLs |
 |-------|----------|-----|---------|-------------|
 | **🔀 alternatives.yaml** (6 + 3 DBs) | | | | |
 | ├─ Dockge | Stack manager (PRIMARY) | ✓ | /opt/stacks/alternatives | dockge.${DOMAIN} |
