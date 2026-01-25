@@ -11,13 +11,15 @@ Your homelab uses separate stacks for organization:
 - **`dashboards.yml`** - Dashboard services (Homepage, Homarr) - 2 services
 
 **Available in Dockge (deploy as needed):**
-- **`media.yml`** - Media services (Plex, Jellyfin, Sonarr, Radarr, Prowlarr, qBittorrent)
-- **`media-extended.yml`** - Additional media tools (Readarr, Lidarr, Mylar, Calibre)
+- **`media.yml`** - Media services (Jellyfin, Calibre-Web)
+- **`media-management.yml`** - Media automation (Sonarr, Radarr, Prowlarr, *arr services)
+- **`transcoders.yml`** - Transcoding services (Tdarr, Unmanic)
+- **`wikis.yml`** - Wiki platforms (DokuWiki, BookStack, MediaWiki)
 - **`homeassistant.yml`** - Home automation (Home Assistant, Node-RED, Zigbee2MQTT, ESPHome)
-- **`productivity.yml`** - Productivity apps (Nextcloud, Gitea, Bookstack, Outline, Excalidraw)
+- **`productivity.yml`** - Productivity apps (Nextcloud, Gitea, Mealie, WordPress)
 - **`monitoring.yml`** - Monitoring stack (Grafana, Prometheus, Uptime Kuma, Netdata)
-- **`utilities.yml`** - Utility services (Duplicati, Code Server, FreshRSS, Wallabag)
-- **`alternatives.yml`** - Alternative tools (Portainer, Authentik)
+- **`utilities.yml`** - Utility services (Vaultwarden, Backrest, Duplicati, Form.io)
+- **`alternatives.yml`** - Alternative tools (Portainer, Authentik, Plex)
 
 > All stacks can be modified by the AI to suit your preferences.
 
@@ -26,8 +28,7 @@ Your homelab uses separate stacks for organization:
 For detailed information about the deployment scripts, their features, and usage, see [scripts/README.md](../scripts/README.md).
 
 **Quick summary:**
-- `setup-homelab.sh` - First-run system setup and Authelia configuration
-- `deploy-homelab.sh` - Deploy all core services and prepare additional stacks
+- `ez-homelab.sh` - Unified setup and deployment script (system prep, secrets generation, service deployment)
 - `reset-test-environment.sh` - Testing/development only - removes all deployed services
 - `reset-ondemand-services.sh` - Reload services for Sablier lazy loading
 
@@ -206,14 +207,15 @@ docker image prune -a
 - **9696**: Prowlarr
 - **8081**: qBittorrent
 
-### Extended Media (media-extended.yml)
+### Media Management (media-management.yml)
 - **8787**: Readarr
 - **8686**: Lidarr
 - **5299**: Lazy Librarian
 - **8090**: Mylar3
-- **8083**: Calibre-Web
 - **5055**: Jellyseerr
 - **9697**: FlareSolverr
+
+### Transcoders (transcoders.yml)
 - **7889**: Tdarr Server
 - **8265**: Unmanic
 
@@ -251,10 +253,6 @@ docker image prune -a
 - **8443**: Code Server
 - **5000**: Form.io
 - **3001**: Uptime Kuma
-
-### Development (development.yml)
-- **8929**: GitLab
-- **5432**: PostgreSQL
 - **6379**: Redis
 - **5050**: pgAdmin
 - **8888**: Jupyter Lab
@@ -495,7 +493,7 @@ deploy:
 
 ### Create a new stack
 1. Create directory: `mkdir /opt/stacks/new-stack`
-2. Copy compose file: `cp docker-compose/template.yml /opt/stacks/new-stack/docker-compose.yml`
+2. Copy compose file: `cp docker-compose/core/docker-compose.yml /opt/stacks/new-stack/docker-compose.yml`
 3. Copy env: `cp .env /opt/stacks/new-stack/`
 4. Edit configuration
 5. Deploy: `cd /opt/stacks/new-stack && docker compose up -d`
@@ -534,15 +532,10 @@ deploy:
 ### Minimal setup
 ```bash
 # Clone and configure
-git clone https://github.com/kelinfoxy/AI-Homelab.git
-cd AI-Homelab
-sudo ./scripts/setup-homelab.sh
-cp .env.example .env
-nano .env
-
-# Deploy core only
-mkdir -p /opt/stacks/core
-cp docker-compose/core.yml /opt/stacks/core/docker-compose.yml
+git clone https://github.com/kelinfoxy/EZ-Homelab.git
+cd EZ-Homelab
+./scripts/ez-homelab.sh
+```
 cp -r config-templates/traefik /opt/stacks/core/
 cp -r config-templates/authelia /opt/stacks/core/
 cp .env /opt/stacks/core/
@@ -554,9 +547,9 @@ cd /opt/stacks/core && docker compose up -d
 # After core is running, deploy all stacks
 # Use Dockge UI at https://dockge.yourdomain.duckdns.org
 # Or deploy manually:
-docker compose -f docker-compose/infrastructure.yml up -d
-docker compose -f docker-compose/dashboards.yml up -d
-docker compose -f docker-compose/media.yml up -d
+cd /opt/stacks/infrastructure && docker compose up -d
+cd /opt/stacks/dashboards && docker compose up -d
+cd /opt/stacks/media && docker compose up -d
 # etc.
 ```
 
