@@ -1,23 +1,30 @@
-# AI-Homelab Documentation
+# EZ-Homelab Wiki
 
-Welcome to the AI-Homelab documentation! This is your comprehensive guide to deploying and managing a production-ready homelab infrastructure with 50+ pre-configured services.
+This GitHub Wiki contains community-contributed content, examples, and user experiences for the EZ-Homelab project.
 
-## 📚 Documentation Structure
+## 📖 About This Wiki
 
-### 🚀 Getting Started
-- **[Quick Start Guide](getting-started.md)** - Step-by-step setup for new users
-- **[Prerequisites & Requirements](env-configuration.md)** - What you need before starting
-- **[First Deployment](getting-started.md#setup-options)** - Automated setup process
+- **Community-Driven**: User-generated guides, troubleshooting tips, and real-world examples
+- **Collaborative**: Anyone can contribute improvements and additions
+- **Complementary**: Works alongside the official documentation in the main repository
 
-### 🏗️ Architecture & Design
-- **[System Architecture](docker-guidelines.md#philosophy)** - High-level overview of components
-- **[Network Architecture](docker-guidelines.md#network-architecture)** - How services communicate
-- **[Security Model](docker-guidelines.md#security-best-practices)** - Authentication, SSL, and access control
-- **[Storage Strategy](docker-guidelines.md#volume-management)** - Data persistence and organization
+## 📚 Official Documentation
 
-### 💾 Backup & Recovery
-- **[Backup Strategy](Restic-BackRest-Backup-Guide.md)** - Comprehensive Restic + Backrest guide (default strategy)
-- **[Backrest Service](service-docs/backrest.md)** - Web UI for backup management
+For authoritative setup guides, technical references, and core documentation, visit the [main repository docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs).
+
+Key official documents:
+- [Getting Started](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/getting-started.md)
+- [Services Overview](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/services-overview.md)
+- [Docker Guidelines](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/docker-guidelines.md)
+
+## 🌐 Community Content
+
+Contribute your homelab experiences, custom configurations, and helpful tips!
+
+- [Home](Home.md) - Wiki landing page
+- [Community Examples](community-examples.md) - User stories and setups
+- [Troubleshooting Tips](troubleshooting-tips.md) - Common issues and solutions
+- [Advanced Setups](advanced-setups.md) - Custom configurations and integrations
 
 ### 📦 Services & Stacks
 

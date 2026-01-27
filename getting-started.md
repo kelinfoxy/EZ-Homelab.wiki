@@ -1,23 +1,10 @@
 # Getting Started Guide
 
-Welcome to your AI-powered homelab! This guide will walk you through setting up your production-ready infrastructure with Dockge, Traefik, Authelia, and [50+ services](services-overview.md).
+This page has been moved to the official documentation.
 
-## Getting Started Checklist
-- [ ] Clone this repository to your home folder
-- [ ] Configure `.env` file with your domain and tokens ([see prerequisites](env-configuration.md))
-- [ ] Forward ports 80 and 443 from your router to your server
-- [ ] Run unified setup script (generates Authelia secrets and admin user, deploys services) ([ez-homelab.sh](../scripts/ez-homelab.sh))
-- [ ] Access Dockge web UI (`https://dockge.${DOMAIN}`)
-- [ ] Set up 2FA with Authelia ([Authelia setup guide](service-docs/authelia.md))
-- [ ] (optional) Deploy additional stacks as needed via Dockge ([services overview](services-overview.md))
-- [ ] Configure and use VS Code with Github Copilot to manage the server ([AI management](.github/copilot-instructions.md) | [Example prompts](ai-management-prompts.md))
+**📖 Official Getting Started Guide**: [View in main repository](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/getting-started.md)
 
-## Setup Options
-
-Choose the setup method that works best for you:
-
-### 🚀 Automated Setup (Recommended)
-For most users, the automated scripts handle everything. See [Automated Setup Guide](automated-setup.md) for step-by-step instructions.
+For community discussions and examples, see the [Community Content](Home.md#community-content) section.
 
 ### 🔧 Manual Setup
 If you prefer manual control or the automated script fails, see the [Manual Setup Guide](manual-setup.md) for detailed instructions.

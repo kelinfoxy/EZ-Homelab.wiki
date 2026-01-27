@@ -1,6 +1,6 @@
 # EZ-Homelab Wiki
 
-Welcome to the **EZ-Homelab Wiki** - the complete guide for deploying and managing a production-ready homelab server with SSO, Reverse Proxy, DuckNS & LetsEncrypt.  
+Welcome to the **EZ-Homelab Wiki** - community-driven guides and examples for deploying and managing a production-ready homelab server with SSO, Reverse Proxy, DuckNS & LetsEncrypt.  
 
 Deploy a secure homelab in Minutes!
 
@@ -10,7 +10,58 @@ Deploy a secure homelab in Minutes!
 
 ## 📖 Wiki Overview
 
-This wiki serves as the **single source of truth** for the EZ-Homelab project, containing all documentation, guides, and reference materials needed to deploy and manage your homelab infrastructure.
+This wiki contains **community-contributed content**, examples, and user experiences for the EZ-Homelab project. For official documentation, setup guides, and technical references, see the [main repository docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs).
+
+### 🎯 Key Features
+
+- **Production-Ready**: Automated SSL, SSO authentication, and VPN routing
+- **AI-Manageable**: File-based architecture designed for AI assistance
+- **Comprehensive**: 50+ services across 12 stacks
+- **Secure by Default**: Authelia SSO protection with bypass options
+- **Easy Management**: Dockge web UI for visual stack management
+
+### 🏗️ Architecture Overview
+
+The EZ-Homelab uses docker compose stacks:
+
+1. **Core Stack** (Deploy First)
+
+   >Deploy on only 1 server in your homelab
+
+   - DuckDNS: Dynamic DNS with wildcard SSL
+   - Traefik: Reverse proxy with automatic HTTPS
+   - Authelia: Single Sign-On authentication
+   - Sablier: Lazy loading for resource efficiency
+
+2. **Service Stacks**
+   - Infrastructure: Management and monitoring tools
+   - Dashboards: Homepage and Homarr interfaces
+   - Media: Plex, Jellyfin, and automation tools
+   - Productivity: Nextcloud, Gitea, documentation tools
+   - Home Assistant: with popular addons
+   - Monitoring: Grafana, Prometheus, alerting
+   - Transcoders: Tdarr, Unmanic for media processing
+   - Wikis: DokuWiki, BookStack, MediaWiki platforms
+   - Utilities: Backup, security, and development tools
+   - VPN: Gluetun and downloaders
+
+## 📚 Official Documentation
+
+For authoritative guides and technical documentation, visit the [main repository docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs):
+
+- [Getting Started Guide](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/getting-started.md)
+- [Docker Guidelines](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/docker-guidelines.md)
+- [Services Overview](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/services-overview.md)
+- [Proxying External Hosts](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/proxying-external-hosts.md)
+- [Quick Reference](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/quick-reference.md)
+
+## 🌐 Community Content
+
+This section contains user-contributed guides, custom configurations, and real-world examples. Help improve this wiki by adding your experiences!
+
+- [Community Examples](community-examples.md) (placeholder - add your content)
+- [Troubleshooting Tips](troubleshooting-tips.md) (placeholder)
+- [Advanced Setups](advanced-setups.md) (placeholder)
 
 ### 🎯 Key Features
 

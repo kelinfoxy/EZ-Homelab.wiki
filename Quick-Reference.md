@@ -1,8 +1,10 @@
 # Quick Reference Guide
 
-## Stack Overview
+This page has been moved to the official documentation.
 
-Your homelab uses separate stacks for organization:
+**📖 Official Quick Reference**: [View in main repository](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/quick-reference.md)
+
+For community quick tips and commands, see the [Community Content](Home.md#community-content) section.
 
 **Deployed by default (12 containers):**
 - **`core.yml`** - Essential infrastructure (Traefik, Authelia, DuckDNS, Gluetun) - 4 services

@@ -1,20 +1,10 @@
 # Services Overview
 
-This document provides a comprehensive overview of all 50+ pre-configured services available in the AI-Homelab repository.
+This page has been moved to the official documentation.
 
-## Services Overview
+**📖 Official Services Overview**: [View in main repository](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/services-overview.md)
 
-| Stacks (12) | Services (50 + 6db) | SSO | Storage | Access URLs |
-|-------|----------|-----|---------|-------------|
-| **🔀 alternatives.yaml** (6 + 3 DBs) | | | | |
-| ├─ Dockge | Stack manager (PRIMARY) | ✓ | /opt/stacks/alternatives | dockge.${DOMAIN} |
-| ├─ Portainer | Container management | ✓ | /opt/stacks/alternatives | portainer.${DOMAIN} |
-| ├─ Authentik Server | SSO with web UI | ✓ | /opt/stacks/alternatives | authentik.${DOMAIN} |
-| │  ├─ authentik-worker | Background tasks | - | /opt/stacks/alternatives | No UI |
-| │  ├─ authentik-db | PostgreSQL | - | /opt/stacks/alternatives | No UI |
-| │  └─ authentik-redis | Cache/messaging | - | /opt/stacks/alternatives | No UI |
-| └─ Plex | Media server | ✗ | /mnt/media, /mnt/transcode | plex.${DOMAIN} |
-| **📦 core.yaml (4)** | **Deploy First** | | | |
+For community service configurations and examples, see the [Community Content](Home.md#community-content) section.
 | ├─ DuckDNS | Dynamic DNS updater | - | /opt/stacks/core/duckdns | No UI |
 | ├─ Traefik | Reverse proxy + SSL | ✓ | /opt/stacks/core/traefik | traefik.${DOMAIN} |
 | ├─ Authelia | SSO authentication | - | /opt/stacks/core/authelia | auth.${DOMAIN} |

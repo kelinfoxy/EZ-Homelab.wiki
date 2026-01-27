@@ -1,8 +1,10 @@
 # Docker Service Management Guidelines
 
-## Overview
+This page has been moved to the official documentation.
 
-This document provides comprehensive guidelines for managing Docker services in your AI-powered homelab using Dockge, Traefik, and Authelia. These guidelines ensure consistency, maintainability, and reliability across your entire infrastructure.
+**📖 Official Docker Guidelines**: [View in main repository](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/docker-guidelines.md)
+
+For community Docker tips and examples, see the [Community Content](Home.md#community-content) section.
 
 ## Table of Contents
 

@@ -1,38 +1,21 @@
 # EZ-Homelab Wiki Navigation
 
-## 🚀 Getting Started
-- [[Home]] - Wiki overview and navigation
-- [[getting-started]] - Complete setup instructions
-- [[env-configuration]] - Required settings and tokens
-- [[automated-setup]] - One-click deployment process
-- [[manual-setup]] - Step-by-step manual installation
-- [[post-setup]] - After deployment configuration
+## 🏠 Wiki Home
+- [[Home]] - Wiki overview and community content
 
-## 🏗️ Architecture & Design
-- [[how-it-works]] - High-level component overview
-- [Network Architecture](how-it-works#Network-Architecture) - Service communication patterns
-- [Security Model](how-it-works#Security-Model) - Authentication and access control
-- [Storage Strategy](how-it-works#Storage-Strategy) - Data persistence and organization
-- [[docker-guidelines]] - Service management patterns
-- [[ports-in-use]] - Complete port mapping reference
+## 📚 Official Documentation
+*Links to authoritative docs in the main repository*
 
-## 📦 Services & Stacks
-- [[services-overview]] - All available services catalog
-- [[core-stack-readme]] - Essential services (deploy first)
-- [[Service-Documentation]] - Individual service guides
+- [Getting Started](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/getting-started.md)
+- [Docker Guidelines](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/docker-guidelines.md)
+- [Services Overview](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/services-overview.md)
+- [Quick Reference](https://github.com/kelinfoxy/EZ-Homelab/blob/main/docs/quick-reference.md)
+- [All Docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs)
 
-## 🛠️ Operations & Management
-- [[quick-reference]] - Command cheat sheet
-- [[Restic-BackRest-Backup-Guide]] - Comprehensive backup guide
-- [[ssl-certificates]] - HTTPS and certificate management
-- [[proxying-external-hosts]] - Connect non-Docker services
-- [[resource-limits-template]] - Performance optimization
-- [[troubleshooting/COMMON-ISSUES]] - Common issues and solutions
-
-## 🤖 AI & Automation
-- [[copilot-instructions]] - AI assistant configuration
-- [[ai-vscode-setup]] - Development environment
-- [[ai-management-prompts]] - Sample AI interactions
+## 🌐 Community Content
+- [[community-examples]] - User setups and configurations
+- [[troubleshooting-tips]] - Community troubleshooting
+- [[advanced-setups]] - Advanced configurations
 
 ## 📋 Additional Resources
 - [[Ondemand-Remote-Services]] - Lazy loading configuration
@@ -46,4 +29,4 @@
 - [DuckDNS](https://www.duckdns.org/)
 
 ---
-*This wiki serves as the single source of truth for the EZ-Homelab project.*
+*This wiki contains community-contributed content. For official documentation, see the main repository.*

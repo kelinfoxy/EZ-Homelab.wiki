@@ -1,13 +1,14 @@
 # EZ-Homelab Wiki Footer
 
 ## 📖 Quick Links
-- [[Home]] | [[Getting-Started-Guide]] | [[Services-Overview]]
-- [[Quick-Reference]] | [[troubleshooting/COMMON-ISSUES]] | [[AI-Management-Guide]]
+- [[Home]] | [Official Docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs)
+- [[community-examples]] | [[troubleshooting-tips]] | [[advanced-setups]]
 
 ## ❓ Need Help?
 - **Issues**: [GitHub Issues](https://github.com/kelinfoxy/EZ-Homelab/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/kelinfoxy/EZ-Homelab/discussions)
-- **Documentation**: This wiki is the primary source of truth
+- **Official Documentation**: [Main Repository Docs](https://github.com/kelinfoxy/EZ-Homelab/tree/main/docs)
+- **Community Wiki**: This wiki contains user-contributed content
 
 ## 📊 Project Status
 - **Version**: 1.0.0 (Production Ready)
